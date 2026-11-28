@@ -101,6 +101,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921805,2026-12-05T18:00:00+00:00,App State Mountaineers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926797,2026-12-05T18:00:00+00:00,Christendom Crusaders,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909529,2026-12-05T19:00:00+00:00,Wisconsin Badgers,Marquette Golden Eagles,Joe,Matt,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401911042,2026-12-05T19:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911822,2026-12-05T19:00:00+00:00,Furman Paladins,UNC Greensboro Spartans,Sam,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401919739,2026-12-05T19:00:00+00:00,Illinois State Redbirds,Chicago State Cougars,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401920908,2026-12-05T19:00:00+00:00,Yale Bulldogs,Delaware Blue Hens,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
@@ -113,7 +114,6 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401911042,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401921724,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
