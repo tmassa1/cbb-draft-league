@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401918961,2026-11-28T17:00:00+00:00,Elon Phoenix,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Final,72,96
 401920775,2026-11-28T18:00:00+00:00,Vermont Catamounts,Colgate Raiders,Racz,,Y,N,N/A,N/A,N/A,Final,58,63
-401920415,2026-11-28T19:00:00+00:00,The Citadel Bulldogs,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,40,38
-401920728,2026-11-28T19:00:00+00:00,Prairie View A&M Panthers,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Live,22,40
-401926796,2026-11-28T20:00:00+00:00,Liberty Flames,UNC Wilmington Seahawks,Will,Racz,Y,Y,UNCW -4.5,N/A,N/A,Upcoming,0,0
+401920415,2026-11-28T19:00:00+00:00,The Citadel Bulldogs,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,43,46
+401920728,2026-11-28T19:00:00+00:00,Prairie View A&M Panthers,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Live,22,42
+401926796,2026-11-28T20:00:00+00:00,Liberty Flames,UNC Wilmington Seahawks,Will,Racz,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401917954,2026-11-28T21:00:00+00:00,Austin Peay Governors,Furman Paladins,,Sam,N,Y,FUR -6.5,N/A,N/A,Upcoming,0,0
 401925033,2026-11-28T21:00:00+00:00,McNeese Cowboys,Louisiana Ragin' Cajuns,Aaron,,Y,N,MCN -7.5,N/A,N/A,Upcoming,0,0
 401911459,2026-11-28T22:00:00+00:00,Cal Poly Humboldt Lumberjacks,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -15,7 +15,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920536,2026-11-29T03:30:00+00:00,Louisville Cardinals,Creighton Bluejays,BFO,,Y,N,LOU -6.5,N/A,N/A,Upcoming,0,0
 401911189,2026-11-29T18:00:00+00:00,Memphis Tigers,Dayton Flyers,Sam,Max,Y,Y,MEM -6.5,N/A,N/A,Upcoming,0,0
 401924745,2026-11-29T19:00:00+00:00,Quinnipiac Bobcats,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401924898,2026-11-29T19:00:00+00:00,Utah State Aggies,New Mexico Lobos,Sam,Joe,Y,Y,USU -4.5,N/A,N/A,Upcoming,0,0
+401924898,2026-11-29T19:00:00+00:00,Utah State Aggies,New Mexico Lobos,Sam,Joe,Y,Y,USU -3.5,N/A,N/A,Upcoming,0,0
 401926815,2026-11-29T19:00:00+00:00,Howard Bison,Charleston Cougars,Jack,Miles,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401924823,2026-11-29T19:30:00+00:00,Vermont Catamounts,Hofstra Pride,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401922254,2026-11-29T20:00:00+00:00,West Florida Argonauts,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
