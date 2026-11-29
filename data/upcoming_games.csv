@@ -1,10 +1,10 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401911189,2026-11-29T18:00:00+00:00,Memphis Tigers,Dayton Flyers,Sam,Max,Y,Y,N/A,N/A,N/A,Live,58,61
-401924745,2026-11-29T19:00:00+00:00,Quinnipiac Bobcats,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,24,33
+401911189,2026-11-29T18:00:00+00:00,Memphis Tigers,Dayton Flyers,Sam,Max,Y,Y,N/A,N/A,N/A,Live,58,66
+401924745,2026-11-29T19:00:00+00:00,Quinnipiac Bobcats,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,35,35
 401924898,2026-11-29T19:00:00+00:00,Utah State Aggies,New Mexico Lobos,Sam,Joe,Y,Y,N/A,N/A,N/A,Live,35,43
-401926815,2026-11-29T19:00:00+00:00,Howard Bison,Charleston Cougars,Jack,Miles,Y,Y,N/A,N/A,N/A,Live,35,36
-401924823,2026-11-29T19:30:00+00:00,Vermont Catamounts,Hofstra Pride,Racz,,Y,N,N/A,N/A,N/A,Live,19,32
-401922254,2026-11-29T20:00:00+00:00,West Florida Argonauts,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,2,3
+401926815,2026-11-29T19:00:00+00:00,Howard Bison,Charleston Cougars,Jack,Miles,Y,Y,N/A,N/A,N/A,Live,41,36
+401924823,2026-11-29T19:30:00+00:00,Vermont Catamounts,Hofstra Pride,Racz,,Y,N,N/A,N/A,N/A,Live,24,37
+401922254,2026-11-29T20:00:00+00:00,West Florida Argonauts,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,5,5
 401911255,2026-11-29T20:30:00+00:00,South Florida Bulls,Saint Louis Billikens,Will,Will,Y,Y,SLU -6.5,N/A,N/A,Upcoming,0,0
 401920965,2026-11-29T21:00:00+00:00,Morehead State Eagles,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -13.5,N/A,N/A,Upcoming,0,0
 401922232,2026-11-29T21:00:00+00:00,Queens University Royals,Houston Cougars,,Trevor,N,Y,HOU -35.5,N/A,N/A,Upcoming,0,0
