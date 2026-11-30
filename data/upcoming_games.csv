@@ -7,7 +7,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,MIZ -5.5,N/A,N/A,Upcoming,0,0
-401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,AUB -4.5,N/A,N/A,Upcoming,0,0
 401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921187,2026-12-02T00:00:00+00:00,Kutztown Golden Bears,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921874,2026-12-02T00:00:00+00:00,Iowa Hawkeyes,Purdue Boilermakers,BFO,Sam,Y,Y,PUR -1.5,N/A,N/A,Upcoming,0,0
