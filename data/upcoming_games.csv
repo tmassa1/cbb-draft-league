@@ -10,7 +10,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,MICH -39.5,N/A,N/A,Upcoming,0,0
 401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,FUR -3.5,N/A,N/A,Upcoming,0,0
-401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,MARQ -33.5,N/A,N/A,Upcoming,0,0
+401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,MARQ -34.5,N/A,N/A,Upcoming,0,0
 401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,ARK -1.5,N/A,N/A,Upcoming,0,0
 401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,WKU -7.5,N/A,N/A,Upcoming,0,0
 401909790,2026-12-02T01:00:00+00:00,Northern Iowa Panthers,Kansas Jayhawks,,Miles,N,Y,KU -28.5,N/A,N/A,Upcoming,0,0
@@ -42,7 +42,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917921,2026-12-03T01:00:00+00:00,Central Arkansas Bears,Houston Cougars,,Trevor,N,Y,HOU -33.5,N/A,N/A,Upcoming,0,0
 401919738,2026-12-03T01:00:00+00:00,Chicago State Cougars,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401925822,2026-12-03T01:00:00+00:00,Charleston Cougars,Charlotte 49ers,Miles,,Y,N,CLT -5.5,N/A,N/A,Upcoming,0,0
-401926070,2026-12-03T01:00:00+00:00,Illinois State Redbirds,Eastern Illinois Panthers,Aaron,,Y,N,ILST -18.5,N/A,N/A,Upcoming,0,0
+401926070,2026-12-03T01:00:00+00:00,Illinois State Redbirds,Eastern Illinois Panthers,Aaron,,Y,N,ILST -17.5,N/A,N/A,Upcoming,0,0
 401921878,2026-12-03T01:30:00+00:00,Ohio State Buckeyes,Nebraska Cornhuskers,,Will,N,Y,NEB -8.5,N/A,N/A,Upcoming,0,0
 401906763,2026-12-03T02:15:00+00:00,Alabama Crimson Tide,Miami Hurricanes,Trevor,Aaron,Y,Y,MIA -6.5,N/A,N/A,Upcoming,0,0
 401911460,2026-12-03T03:00:00+00:00,Pacific Tigers,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
