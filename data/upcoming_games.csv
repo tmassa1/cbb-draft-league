@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920687,2026-11-30T23:30:00+00:00,Rider Broncs,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Live,39,79
-401919034,2026-12-01T00:30:00+00:00,Southeast Missouri State Redhawks,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Live,25,38
-401929596,2026-12-01T00:30:00+00:00,Champion Christian Tigers,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,26,36
-401927383,2026-12-01T01:00:00+00:00,Washington State Cougars,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,9,7
+401920687,2026-11-30T23:30:00+00:00,Rider Broncs,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Live,41,81
+401919034,2026-12-01T00:30:00+00:00,Southeast Missouri State Redhawks,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Live,28,40
+401929596,2026-12-01T00:30:00+00:00,Champion Christian Tigers,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,26,40
+401927383,2026-12-01T01:00:00+00:00,Washington State Cougars,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,14,15
 401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,SJU -28.5,N/A,N/A,Upcoming,0,0
 401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,VILL -9.5,N/A,N/A,Upcoming,0,0
 401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,TENN -5.5,N/A,N/A,Upcoming,0,0
