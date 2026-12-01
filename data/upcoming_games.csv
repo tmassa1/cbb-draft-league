@@ -36,7 +36,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921749,2026-12-03T00:00:00+00:00,Monmouth Hawks,Cincinnati Bearcats,,Racz,N,Y,CIN -25.5,N/A,N/A,Upcoming,0,0
 401920430,2026-12-03T00:15:00+00:00,Kentucky Wildcats,Virginia Cavaliers,Jack,Justin,Y,Y,UVA -13.5,N/A,N/A,Upcoming,0,0
 401921647,2026-12-03T00:15:00+00:00,Vanderbilt Commodores,Notre Dame Fighting Irish,BFO,,Y,N,VAN -7.5,N/A,N/A,Upcoming,0,0
-401919022,2026-12-03T00:30:00+00:00,Samford Bulldogs,UAB Blazers,Carson,,Y,N,UAB -4.5,N/A,N/A,Upcoming,0,0
+401919022,2026-12-03T00:30:00+00:00,Samford Bulldogs,UAB Blazers,Carson,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911256,2026-12-03T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911401,2026-12-03T01:00:00+00:00,Grand Canyon Lopes,Oklahoma State Cowboys,Racz,,Y,N,OKST -6.5,N/A,N/A,Upcoming,0,0
 401917921,2026-12-03T01:00:00+00:00,Central Arkansas Bears,Houston Cougars,,Trevor,N,Y,HOU -33.5,N/A,N/A,Upcoming,0,0
