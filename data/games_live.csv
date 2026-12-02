@@ -621,6 +621,8 @@ game_id,date,team,opponent,result,phase,source
 401918077,2026-12-01,Auburn,Clemson Tigers,W,regular,espn
 401918962,2026-12-01,NC State,South Carolina Gamecocks,L,regular,espn
 401920683,2026-12-01,St. John's,Columbia Lions,W,regular,espn
+401920762,2026-12-01,Belmont,Western Kentucky Hilltoppers,L,regular,espn
+401920762,2026-12-01,Western Kentucky,Belmont Bruins,W,regular,espn
 401921187,2026-12-01,Penn,Kutztown Golden Bears,W,regular,espn
 401921778,2026-12-01,Villanova,Temple Owls,W,regular,espn
 401921874,2026-12-01,Iowa,Purdue Boilermakers,W,regular,espn
