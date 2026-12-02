@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Final,57,92
 401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Final,82,76
-401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,N/A,N/A,N/A,Live,68,83
+401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,N/A,N/A,N/A,Live,75,87
 401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,N/A,N/A,N/A,Final,74,61
 401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,N/A,N/A,N/A,Final,76,51
 401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Final,72,68
@@ -10,19 +10,19 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Final,67,90
 401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Final,66,108
 401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,N/A,N/A,N/A,Final,70,76
-401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Live,44,73
-401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,N/A,N/A,N/A,Live,66,68
-401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,N/A,N/A,N/A,Live,60,61
-401909790,2026-12-02T01:00:00+00:00,Northern Iowa Panthers,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,28,38
-401921873,2026-12-02T01:00:00+00:00,Rutgers Scarlet Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,39,45
-401925689,2026-12-02T01:00:00+00:00,Alcorn State Braves,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Live,25,50
-401906808,2026-12-02T02:00:00+00:00,Syracuse Orange,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,15,10
-401906870,2026-12-02T02:00:00+00:00,Texas Longhorns,Louisville Cardinals,Jack,BFO,Y,Y,N/A,N/A,N/A,Live,10,6
-401909744,2026-12-02T02:00:00+00:00,LSU New Orleans Privateers,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Live,14,27
-401920383,2026-12-02T02:00:00+00:00,Ole Miss Rebels,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Live,11,10
-401921876,2026-12-02T02:00:00+00:00,Wisconsin Badgers,Northwestern Wildcats,Joe,,Y,N,N/A,N/A,N/A,Live,15,11
+401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Final,47,73
+401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,N/A,N/A,N/A,Live,71,70
+401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,N/A,N/A,N/A,Live,60,66
+401909790,2026-12-02T01:00:00+00:00,Northern Iowa Panthers,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,30,42
+401921873,2026-12-02T01:00:00+00:00,Rutgers Scarlet Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,41,52
+401925689,2026-12-02T01:00:00+00:00,Alcorn State Braves,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Live,25,57
+401906808,2026-12-02T02:00:00+00:00,Syracuse Orange,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,20,10
+401906870,2026-12-02T02:00:00+00:00,Texas Longhorns,Louisville Cardinals,Jack,BFO,Y,Y,N/A,N/A,N/A,Live,13,8
+401909744,2026-12-02T02:00:00+00:00,LSU New Orleans Privateers,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Live,19,33
+401920383,2026-12-02T02:00:00+00:00,Ole Miss Rebels,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Live,23,15
+401921876,2026-12-02T02:00:00+00:00,Wisconsin Badgers,Northwestern Wildcats,Joe,,Y,N,N/A,N/A,N/A,Live,20,18
 401906775,2026-12-02T02:30:00+00:00,Duke Blue Devils,Florida Gators,Racz,Joe,Y,Y,FLA -3.5,N/A,N/A,Upcoming,0,0
-401917554,2026-12-02T02:30:00+00:00,Hofstra Pride,Saint Mary's Gaels,,Jack,N,Y,SMC -23.5,N/A,N/A,Upcoming,0,0
+401917554,2026-12-02T02:30:00+00:00,Hofstra Pride,Saint Mary's Gaels,,Jack,N,Y,SMC -22.5,N/A,N/A,Upcoming,0,0
 401921875,2026-12-02T03:00:00+00:00,Oregon Ducks,UCLA Bruins,,Justin,N,Y,UCLA -11.5,N/A,N/A,Upcoming,0,0
 401918989,2026-12-02T17:00:00+00:00,Jackson State Tigers,Memphis Tigers,,Sam,N,Y,MEM -27.5,N/A,N/A,Upcoming,0,0
 401921877,2026-12-02T23:30:00+00:00,Minnesota Golden Gophers,Michigan State Spartans,,Matt,N,Y,MSU -8.5,N/A,N/A,Upcoming,0,0
