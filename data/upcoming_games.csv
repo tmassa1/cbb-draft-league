@@ -1,15 +1,15 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Live,15,32
-401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Live,25,23
+401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Live,18,33
+401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Live,35,25
 401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,TENN -5.5,N/A,N/A,Upcoming,0,0
-401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,MIZ -7.5,N/A,N/A,Upcoming,0,0
-401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,AUB -2.5,N/A,N/A,Upcoming,0,0
-401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,NCSU -8.5,N/A,N/A,Upcoming,0,0
-401921187,2026-12-02T00:00:00+00:00,Kutztown Golden Bears,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401921874,2026-12-02T00:00:00+00:00,Iowa Hawkeyes,Purdue Boilermakers,BFO,Sam,Y,Y,PUR -2.5,N/A,N/A,Upcoming,0,0
-401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,MICH -40.5,N/A,N/A,Upcoming,0,0
-401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,FUR -2.5,N/A,N/A,Upcoming,0,0
+401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,N/A,N/A,N/A,Live,0,6
+401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,N/A,N/A,N/A,Live,6,3
+401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,2,7
+401921187,2026-12-02T00:00:00+00:00,Kutztown Golden Bears,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,6,2
+401921874,2026-12-02T00:00:00+00:00,Iowa Hawkeyes,Purdue Boilermakers,BFO,Sam,Y,Y,N/A,N/A,N/A,Live,2,0
+401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Live,2,5
+401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,2,7
+401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,N/A,N/A,N/A,Live,3,3
 401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,MARQ -33.5,N/A,N/A,Upcoming,0,0
 401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,ARK -1.5,N/A,N/A,Upcoming,0,0
 401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,WKU -7.5,N/A,N/A,Upcoming,0,0
