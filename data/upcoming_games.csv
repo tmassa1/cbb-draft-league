@@ -1,21 +1,21 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Live,39,76
-401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Live,64,56
+401920683,2026-12-01T23:30:00+00:00,Columbia Lions,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Live,43,79
+401921778,2026-12-01T23:30:00+00:00,Villanova Wildcats,Temple Owls,Joe,,Y,N,N/A,N/A,N/A,Live,65,58
 401906854,2026-12-02T00:00:00+00:00,Florida State Seminoles,Tennessee Volunteers,Joe,Carson,Y,Y,N/A,N/A,N/A,Live,39,49
-401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,N/A,N/A,N/A,Live,38,34
-401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,N/A,N/A,N/A,Live,35,30
-401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,35,26
-401921187,2026-12-02T00:00:00+00:00,Kutztown Golden Bears,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,31,62
-401921874,2026-12-02T00:00:00+00:00,Iowa Hawkeyes,Purdue Boilermakers,BFO,Sam,Y,Y,N/A,N/A,N/A,Live,33,41
-401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Live,38,39
-401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,33,55
-401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,N/A,N/A,N/A,Live,34,45
-401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Live,11,30
-401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,N/A,N/A,N/A,Live,30,25
-401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,N/A,N/A,N/A,Live,25,22
-401909790,2026-12-02T01:00:00+00:00,Northern Iowa Panthers,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,0,2
-401921873,2026-12-02T01:00:00+00:00,Rutgers Scarlet Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,2,4
-401925689,2026-12-02T01:00:00+00:00,Alcorn State Braves,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Live,4,4
+401909710,2026-12-02T00:00:00+00:00,Pittsburgh Panthers,Missouri Tigers,,Racz,N,Y,N/A,N/A,N/A,Live,45,37
+401918077,2026-12-02T00:00:00+00:00,Auburn Tigers,Clemson Tigers,Trevor,,Y,N,N/A,N/A,N/A,Live,42,32
+401918962,2026-12-02T00:00:00+00:00,South Carolina Gamecocks,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,44,30
+401921187,2026-12-02T00:00:00+00:00,Kutztown Golden Bears,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,33,68
+401921874,2026-12-02T00:00:00+00:00,Iowa Hawkeyes,Purdue Boilermakers,BFO,Sam,Y,Y,N/A,N/A,N/A,Live,41,41
+401925734,2026-12-02T00:00:00+00:00,Mississippi Valley State Delta Devils,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Live,41,49
+401926107,2026-12-02T00:00:00+00:00,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,38,60
+401926114,2026-12-02T00:00:00+00:00,Furman Paladins,Troy Trojans,Sam,,Y,N,N/A,N/A,N/A,Live,35,51
+401909528,2026-12-02T00:30:00+00:00,Wagner Seahawks,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Live,15,32
+401912712,2026-12-02T00:30:00+00:00,Arkansas Razorbacks,North Carolina Tar Heels,Carson,Max,Y,Y,N/A,N/A,N/A,Live,33,27
+401920762,2026-12-02T00:30:00+00:00,Belmont Bruins,Western Kentucky Hilltoppers,BFO,Trevor,Y,Y,N/A,N/A,N/A,Live,29,24
+401909790,2026-12-02T01:00:00+00:00,Northern Iowa Panthers,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,3,5
+401921873,2026-12-02T01:00:00+00:00,Rutgers Scarlet Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,2,6
+401925689,2026-12-02T01:00:00+00:00,Alcorn State Braves,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Live,6,13
 401906808,2026-12-02T02:00:00+00:00,Syracuse Orange,Oklahoma Sooners,,Justin,N,Y,OU -5.5,N/A,N/A,Upcoming,0,0
 401906870,2026-12-02T02:00:00+00:00,Texas Longhorns,Louisville Cardinals,Jack,BFO,Y,Y,LOU -5.5,N/A,N/A,Upcoming,0,0
 401909744,2026-12-02T02:00:00+00:00,LSU New Orleans Privateers,Arizona Wildcats,,Will,N,Y,ARIZ -37.5,N/A,N/A,Upcoming,0,0
