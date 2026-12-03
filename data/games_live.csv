@@ -648,6 +648,8 @@ game_id,date,team,opponent,result,phase,source
 401909546,2026-12-02,Xavier,Texas Southern Tigers,W,regular,espn
 401911033,2026-12-02,Akron,Ball State Cardinals,W,regular,espn
 401911034,2026-12-02,Miami (OH),Central Michigan Chippewas,W,regular,espn
+401911256,2026-12-02,Saint Louis,Arkansas-Pine Bluff Golden Lions,W,regular,espn
+401911401,2026-12-02,Grand Canyon,Oklahoma State Cowboys,L,regular,espn
 401917921,2026-12-02,Houston,Central Arkansas Bears,W,regular,espn
 401918989,2026-12-02,Memphis,Jackson State Tigers,W,regular,espn
 401918997,2026-12-02,South Florida,West Florida Argonauts,W,regular,espn
@@ -660,4 +662,5 @@ game_id,date,team,opponent,result,phase,source
 401921647,2026-12-02,Vanderbilt,Notre Dame Fighting Irish,W,regular,espn
 401921749,2026-12-02,Cincinnati,Monmouth Hawks,W,regular,espn
 401921877,2026-12-02,Michigan State,Minnesota Golden Gophers,W,regular,espn
+401925822,2026-12-02,Charleston,Charlotte 49ers,L,regular,espn
 401926070,2026-12-02,Illinois State,Eastern Illinois Panthers,W,regular,espn
