@@ -652,6 +652,8 @@ game_id,date,team,opponent,result,phase,source
 401918997,2026-12-02,South Florida,West Florida Argonauts,W,regular,espn
 401919022,2026-12-02,Samford,UAB Blazers,W,regular,espn
 401920078,2026-12-02,High Point,George Mason Patriots,W,regular,espn
+401920430,2026-12-02,Kentucky,Virginia Cavaliers,W,regular,espn
+401920430,2026-12-02,Virginia,Kentucky Wildcats,L,regular,espn
 401920860,2026-12-02,UNC Wilmington,Marshall Thundering Herd,W,regular,espn
 401921268,2026-12-02,Dayton,Loyola Maryland Greyhounds,W,regular,espn
 401921647,2026-12-02,Vanderbilt,Notre Dame Fighting Irish,W,regular,espn
