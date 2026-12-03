@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401916292,2026-12-03T23:00:00+00:00,Western Illinois Leathernecks,Indiana Hoosiers,,Aaron,N,Y,IU -37.5,N/A,N/A,Upcoming,0,0
 401920696,2026-12-03T23:00:00+00:00,Princeton Tigers,Vermont Catamounts,,Racz,N,Y,PRIN -1.5,N/A,N/A,Upcoming,0,0
-401920203,2026-12-04T00:00:00+00:00,Coppin State Eagles,VCU Rams,,Trevor,N,Y,VCU -32.5,N/A,N/A,Upcoming,0,0
+401920203,2026-12-04T00:00:00+00:00,Coppin State Eagles,VCU Rams,,Trevor,N,Y,VCU -31.5,N/A,N/A,Upcoming,0,0
 401911526,2026-12-04T01:00:00+00:00,UC Davis Aggies,North Dakota State Bison,,Sam,N,Y,NDSU -4.5,N/A,N/A,Upcoming,0,0
 401928391,2026-12-04T01:00:00+00:00,Grambling Tigers,Howard Bison,,Jack,N,Y,HOW -9.5,N/A,N/A,Upcoming,0,0
 401917378,2026-12-04T02:30:00+00:00,UC Santa Barbara Gauchos,Cal State Bakersfield Roadrunners,Max,,Y,N,UCSB -10.5,N/A,N/A,Upcoming,0,0
