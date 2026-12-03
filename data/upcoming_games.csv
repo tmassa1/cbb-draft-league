@@ -12,14 +12,14 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920430,2026-12-03T00:15:00+00:00,Kentucky Wildcats,Virginia Cavaliers,Jack,Justin,Y,Y,N/A,N/A,N/A,Final,76,73
 401921647,2026-12-03T00:15:00+00:00,Vanderbilt Commodores,Notre Dame Fighting Irish,BFO,,Y,N,N/A,N/A,N/A,Final,82,67
 401919022,2026-12-03T00:30:00+00:00,Samford Bulldogs,UAB Blazers,Carson,,Y,N,N/A,N/A,N/A,Final,85,83
-401911256,2026-12-03T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,50,96
-401911401,2026-12-03T01:00:00+00:00,Grand Canyon Lopes,Oklahoma State Cowboys,Racz,,Y,N,N/A,N/A,N/A,Live,42,67
-401917921,2026-12-03T01:00:00+00:00,Central Arkansas Bears,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Live,36,73
-401919738,2026-12-03T01:00:00+00:00,Chicago State Cougars,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,39,72
-401925822,2026-12-03T01:00:00+00:00,Charleston Cougars,Charlotte 49ers,Miles,,Y,N,N/A,N/A,N/A,Live,49,55
-401926070,2026-12-03T01:00:00+00:00,Illinois State Redbirds,Eastern Illinois Panthers,Aaron,,Y,N,N/A,N/A,N/A,Live,74,55
-401921878,2026-12-03T01:30:00+00:00,Ohio State Buckeyes,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Live,59,53
-401906763,2026-12-03T02:15:00+00:00,Alabama Crimson Tide,Miami Hurricanes,Trevor,Aaron,Y,Y,N/A,N/A,N/A,Live,17,40
+401911256,2026-12-03T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,52,102
+401911401,2026-12-03T01:00:00+00:00,Grand Canyon Lopes,Oklahoma State Cowboys,Racz,,Y,N,N/A,N/A,N/A,Live,45,70
+401917921,2026-12-03T01:00:00+00:00,Central Arkansas Bears,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Live,38,77
+401919738,2026-12-03T01:00:00+00:00,Chicago State Cougars,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,42,73
+401925822,2026-12-03T01:00:00+00:00,Charleston Cougars,Charlotte 49ers,Miles,,Y,N,N/A,N/A,N/A,Live,53,59
+401926070,2026-12-03T01:00:00+00:00,Illinois State Redbirds,Eastern Illinois Panthers,Aaron,,Y,N,N/A,N/A,N/A,Final,74,57
+401921878,2026-12-03T01:30:00+00:00,Ohio State Buckeyes,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Live,62,56
+401906763,2026-12-03T02:15:00+00:00,Alabama Crimson Tide,Miami Hurricanes,Trevor,Aaron,Y,Y,N/A,N/A,N/A,Live,22,44
 401911460,2026-12-03T03:00:00+00:00,Pacific Tigers,Nevada Wolf Pack,,Justin,N,Y,NEV -12.5,N/A,N/A,Upcoming,0,0
 401917556,2026-12-03T03:00:00+00:00,Fresno State Bulldogs,Santa Clara Broncos,,Miles,N,Y,SCU -13.5,N/A,N/A,Upcoming,0,0
 401929187,2026-12-03T03:00:00+00:00,Eastern Oregon Mountaineers,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
