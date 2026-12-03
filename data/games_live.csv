@@ -645,6 +645,8 @@ game_id,date,team,opponent,result,phase,source
 401925734,2026-12-01,Michigan,Mississippi Valley State Delta Devils,W,regular,espn
 401926107,2026-12-01,East Tennessee State,Virginia Lynchburg Dragons,W,regular,espn
 401926114,2026-12-01,Furman,Troy Trojans,L,regular,espn
+401906763,2026-12-02,Alabama,Miami Hurricanes,L,regular,espn
+401906763,2026-12-02,Miami (FL),Alabama Crimson Tide,W,regular,espn
 401909546,2026-12-02,Xavier,Texas Southern Tigers,W,regular,espn
 401911033,2026-12-02,Akron,Ball State Cardinals,W,regular,espn
 401911034,2026-12-02,Miami (OH),Central Michigan Chippewas,W,regular,espn
