@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401909569,2026-12-05T00:00:00+00:00,Harvard Crimson,Duke Blue Devils,,Racz,N,Y,N/A,N/A,N/A,Live,30,42
-401913532,2026-12-05T00:00:00+00:00,UConn Huskies,Illinois Fighting Illini,Max,Aaron,Y,Y,N/A,N/A,N/A,Live,35,49
-401920416,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,26,51
+401913532,2026-12-05T00:00:00+00:00,UConn Huskies,Illinois Fighting Illini,Max,Aaron,Y,Y,N/A,N/A,N/A,Live,37,51
+401920416,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,31,55
 401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -1.5,N/A,N/A,Upcoming,0,0
 401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
 401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -2.5,N/A,N/A,Upcoming,0,0
@@ -19,22 +19,22 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,UNM -18.5,N/A,N/A,Upcoming,0,0
 401925758,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan State Spartans,Miles,Matt,Y,Y,MSU -23.5,N/A,N/A,Upcoming,0,0
 401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,OKST -6.5,N/A,N/A,Upcoming,0,0
-401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -15.5,N/A,N/A,Upcoming,0,0
+401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -14.5,N/A,N/A,Upcoming,0,0
 401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,USC -4.5,N/A,N/A,Upcoming,0,0
 401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,ARK -22.5,N/A,N/A,Upcoming,0,0
 401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,WVU -7.5,N/A,N/A,Upcoming,0,0
 401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,SDSU -8.5,N/A,N/A,Upcoming,0,0
 401929279,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,,Aaron,N,Y,TEM -1.5,N/A,N/A,Upcoming,0,0
 401911042,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,M-OH -6.5,N/A,N/A,Upcoming,0,0
-401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,TNTC -7.5,N/A,N/A,Upcoming,0,0
+401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,TNTC -8.5,N/A,N/A,Upcoming,0,0
 401921724,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401925704,2026-12-05T22:30:00+00:00,Texas State Bobcats,Houston Cougars,,Trevor,N,Y,HOU -22.5,N/A,N/A,Upcoming,0,0
 401922033,2026-12-05T23:30:00+00:00,Montana Grizzlies,Utah State Aggies,,Sam,N,Y,USU -25.5,N/A,N/A,Upcoming,0,0
-401919035,2026-12-06T00:00:00+00:00,Boise State Broncos,Wichita State Shockers,,Will,N,Y,WICH -5.5,N/A,N/A,Upcoming,0,0
+401919035,2026-12-06T00:00:00+00:00,Boise State Broncos,Wichita State Shockers,,Will,N,Y,WICH -6.5,N/A,N/A,Upcoming,0,0
 401926865,2026-12-06T00:00:00+00:00,Valparaiso Beacons,UNC Wilmington Seahawks,,Racz,N,Y,UNCW -5.5,N/A,N/A,Upcoming,0,0
 401929280,2026-12-06T00:30:00+00:00,Saint Joseph's Hawks,Villanova Wildcats,,Joe,N,Y,VILL -9.5,N/A,N/A,Upcoming,0,0
-401909547,2026-12-06T01:00:00+00:00,Xavier Musketeers,Cincinnati Bearcats,Jack,Racz,Y,Y,CIN -5.5,N/A,N/A,Upcoming,0,0
+401909547,2026-12-06T01:00:00+00:00,Xavier Musketeers,Cincinnati Bearcats,Jack,Racz,Y,Y,CIN -4.5,N/A,N/A,Upcoming,0,0
 401909777,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,Sam,Justin,Y,Y,ISU -6.5,N/A,N/A,Upcoming,0,0
 401911350,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Lopes,Miles,Racz,Y,Y,GCU -7.5,N/A,N/A,Upcoming,0,0
 401920763,2026-12-06T01:00:00+00:00,Middle Tennessee Blue Raiders,Belmont Bruins,,BFO,N,Y,BEL -6.5,N/A,N/A,Upcoming,0,0
