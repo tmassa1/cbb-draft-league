@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909569,2026-12-05T00:00:00+00:00,Harvard Crimson,Duke Blue Devils,,Racz,N,Y,N/A,N/A,N/A,Live,15,16
-401913532,2026-12-05T00:00:00+00:00,UConn Huskies,Illinois Fighting Illini,Max,Aaron,Y,Y,N/A,N/A,N/A,Live,22,29
-401920416,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,15,22
+401909569,2026-12-05T00:00:00+00:00,Harvard Crimson,Duke Blue Devils,,Racz,N,Y,N/A,N/A,N/A,Live,18,21
+401913532,2026-12-05T00:00:00+00:00,UConn Huskies,Illinois Fighting Illini,Max,Aaron,Y,Y,N/A,N/A,N/A,Live,22,34
+401920416,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,15,27
 401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -1.5,N/A,N/A,Upcoming,0,0
 401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
 401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -2.5,N/A,N/A,Upcoming,0,0
