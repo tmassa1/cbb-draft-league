@@ -16,11 +16,11 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Final,64,72
 401925758,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan State Spartans,Miles,Matt,Y,Y,N/A,N/A,N/A,Final,67,77
 401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,N/A,N/A,N/A,Final,65,87
-401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,57,91
-401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,N/A,N/A,N/A,Live,70,62
-401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Live,66,70
-401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,N/A,N/A,N/A,Live,38,43
-401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,32,52
+401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Final,57,91
+401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,N/A,N/A,N/A,Live,74,66
+401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Live,69,75
+401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,N/A,N/A,N/A,Live,43,45
+401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,36,56
 401929279,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,49,47
 401911042,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,N/A,N/A,N/A,Live,40,34
 401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,N/A,N/A,N/A,Live,39,35
