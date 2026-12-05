@@ -1,6 +1,6 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -2.5,N/A,N/A,Upcoming,0,0
-401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -11.5,N/A,N/A,Upcoming,0,0
+401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
 401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,BAY -9.5,N/A,N/A,Upcoming,0,0
 401918951,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,BFO,Sam,Y,Y,LOU -3.5,N/A,N/A,Upcoming,0,0
@@ -18,7 +18,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,OKST -7.5,N/A,N/A,Upcoming,0,0
 401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -14.5,N/A,N/A,Upcoming,0,0
 401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,USC -5.5,N/A,N/A,Upcoming,0,0
-401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,ARK -23.5,N/A,N/A,Upcoming,0,0
+401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,ARK -22.5,N/A,N/A,Upcoming,0,0
 401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,WVU -7.5,N/A,N/A,Upcoming,0,0
 401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,SDSU -8.5,N/A,N/A,Upcoming,0,0
 401929279,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,,Aaron,N,Y,TEM -2.5,N/A,N/A,Upcoming,0,0
