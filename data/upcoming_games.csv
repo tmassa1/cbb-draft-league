@@ -19,15 +19,15 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Final,57,91
 401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,N/A,N/A,N/A,Final,81,75
 401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Final,69,80
-401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,N/A,N/A,N/A,Live,57,60
-401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,62,87
-401929279,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,85,82
+401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,N/A,N/A,N/A,Live,59,62
+401924914,2026-12-05T21:30:00+00:00,UNLV Rebels,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Final,62,87
+401929279,2026-12-05T21:45:00+00:00,Temple Owls,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,88,87
 401911042,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,N/A,N/A,N/A,Live,62,65
-401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,N/A,N/A,N/A,Live,72,60
-401921724,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Live,50,91
-401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,61,76
-401925704,2026-12-05T22:30:00+00:00,Texas State Bobcats,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Live,28,31
-401922033,2026-12-05T23:30:00+00:00,Montana Grizzlies,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,3,12
+401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,N/A,N/A,N/A,Live,76,69
+401921724,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Live,56,95
+401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,66,78
+401925704,2026-12-05T22:30:00+00:00,Texas State Bobcats,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Live,28,35
+401922033,2026-12-05T23:30:00+00:00,Montana Grizzlies,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,6,20
 401919035,2026-12-06T00:00:00+00:00,Boise State Broncos,Wichita State Shockers,,Will,N,Y,WICH -4.5,N/A,N/A,Upcoming,0,0
 401926865,2026-12-06T00:00:00+00:00,Valparaiso Beacons,UNC Wilmington Seahawks,,Racz,N,Y,UNCW -5.5,N/A,N/A,Upcoming,0,0
 401929280,2026-12-06T00:30:00+00:00,Villanova Wildcats,Saint Joseph's Hawks,Joe,,Y,N,VILL -9.5,N/A,N/A,Upcoming,0,0
