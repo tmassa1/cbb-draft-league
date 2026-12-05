@@ -685,6 +685,7 @@ game_id,date,team,opponent,result,phase,source
 401913532,2026-12-04,UConn,Illinois Fighting Illini,L,regular,espn
 401920416,2026-12-04,High Point,Wagner Seahawks,W,regular,espn
 401906809,2026-12-05,Oklahoma,Arizona State Sun Devils,L,regular,espn
+401909497,2026-12-05,Nebraska,Creighton Bluejays,W,regular,espn
 401909700,2026-12-05,Dayton,Florida State Seminoles,L,regular,espn
 401909700,2026-12-05,Florida State,Dayton Flyers,W,regular,espn
 401909745,2026-12-05,Arizona,St. John's Red Storm,L,regular,espn
@@ -693,4 +694,5 @@ game_id,date,team,opponent,result,phase,source
 401909754,2026-12-05,Memphis,Baylor Bears,L,regular,espn
 401918951,2026-12-05,Louisville,Michigan Wolverines,L,regular,espn
 401918951,2026-12-05,Michigan,Louisville Cardinals,W,regular,espn
+401921805,2026-12-05,Kentucky,App State Mountaineers,W,regular,espn
 401926797,2026-12-05,Liberty,Christendom Crusaders,W,regular,espn
