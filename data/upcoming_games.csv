@@ -8,15 +8,15 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911821,2026-12-05T18:00:00+00:00,East Tennessee State Buccaneers,VMI Keydets,Carson,,Y,N,N/A,N/A,N/A,Final,70,68
 401921805,2026-12-05T18:00:00+00:00,App State Mountaineers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Final,65,76
 401926797,2026-12-05T18:00:00+00:00,Christendom Crusaders,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,49,91
-401909529,2026-12-05T19:00:00+00:00,Wisconsin Badgers,Marquette Golden Eagles,Joe,Matt,Y,Y,N/A,N/A,N/A,Live,44,71
-401911822,2026-12-05T19:00:00+00:00,Furman Paladins,UNC Greensboro Spartans,Sam,,Y,N,N/A,N/A,N/A,Live,62,60
-401919739,2026-12-05T19:00:00+00:00,Illinois State Redbirds,Chicago State Cougars,Aaron,,Y,N,N/A,N/A,N/A,Live,33,48
-401920908,2026-12-05T19:00:00+00:00,Yale Bulldogs,Delaware Blue Hens,Joe,,Y,N,N/A,N/A,N/A,Live,53,74
-401927370,2026-12-05T19:00:00+00:00,Western Kentucky Hilltoppers,Evansville Purple Aces,Trevor,,Y,N,N/A,N/A,N/A,Live,49,64
-401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Live,29,42
-401925758,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan State Spartans,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,41,47
-401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,N/A,N/A,N/A,Live,13,22
-401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -14.5,N/A,N/A,Upcoming,0,0
+401909529,2026-12-05T19:00:00+00:00,Wisconsin Badgers,Marquette Golden Eagles,Joe,Matt,Y,Y,N/A,N/A,N/A,Live,46,77
+401911822,2026-12-05T19:00:00+00:00,Furman Paladins,UNC Greensboro Spartans,Sam,,Y,N,N/A,N/A,N/A,Live,65,62
+401919739,2026-12-05T19:00:00+00:00,Illinois State Redbirds,Chicago State Cougars,Aaron,,Y,N,N/A,N/A,N/A,Live,35,48
+401920908,2026-12-05T19:00:00+00:00,Yale Bulldogs,Delaware Blue Hens,Joe,,Y,N,N/A,N/A,N/A,Live,58,76
+401927370,2026-12-05T19:00:00+00:00,Western Kentucky Hilltoppers,Evansville Purple Aces,Trevor,,Y,N,N/A,N/A,N/A,Live,51,69
+401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Live,32,44
+401925758,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan State Spartans,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,46,51
+401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,N/A,N/A,N/A,Live,19,29
+401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -15.5,N/A,N/A,Upcoming,0,0
 401921880,2026-12-05T21:00:00+00:00,USC Trojans,Oregon Ducks,Max,,Y,N,USC -5.5,N/A,N/A,Upcoming,0,0
 401929374,2026-12-05T21:00:00+00:00,Oral Roberts Golden Eagles,Arkansas Razorbacks,,Carson,N,Y,ARK -22.5,N/A,N/A,Upcoming,0,0
 401920384,2026-12-05T21:30:00+00:00,Virginia Tech Hokies,West Virginia Mountaineers,BFO,,Y,N,WVU -7.5,N/A,N/A,Upcoming,0,0
