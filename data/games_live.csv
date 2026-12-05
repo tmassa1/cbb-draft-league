@@ -681,4 +681,6 @@ game_id,date,team,opponent,result,phase,source
 401920696,2026-12-03,Vermont,Princeton Tigers,L,regular,espn
 401928391,2026-12-03,Howard,Grambling Tigers,W,regular,espn
 401909569,2026-12-04,Duke,Harvard Crimson,W,regular,espn
+401913532,2026-12-04,Illinois,UConn Huskies,W,regular,espn
+401913532,2026-12-04,UConn,Illinois Fighting Illini,L,regular,espn
 401920416,2026-12-04,High Point,Wagner Seahawks,W,regular,espn
