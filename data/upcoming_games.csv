@@ -1,13 +1,13 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,42,37
-401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,N/A,N/A,N/A,Live,52,66
-401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,N/A,N/A,N/A,Live,48,44
-401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,N/A,N/A,N/A,Live,46,57
-401918951,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,BFO,Sam,Y,Y,N/A,N/A,N/A,Live,46,61
-401909497,2026-12-05T18:00:00+00:00,Nebraska Cornhuskers,Creighton Bluejays,Will,,Y,N,N/A,N/A,N/A,Live,33,29
-401911821,2026-12-05T18:00:00+00:00,East Tennessee State Buccaneers,VMI Keydets,Carson,,Y,N,N/A,N/A,N/A,Live,24,28
-401921805,2026-12-05T18:00:00+00:00,App State Mountaineers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,25,31
-401926797,2026-12-05T18:00:00+00:00,Christendom Crusaders,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Live,15,46
+401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,47,39
+401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,N/A,N/A,N/A,Live,58,73
+401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,N/A,N/A,N/A,Live,50,44
+401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,N/A,N/A,N/A,Live,48,59
+401918951,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,BFO,Sam,Y,Y,N/A,N/A,N/A,Live,50,68
+401909497,2026-12-05T18:00:00+00:00,Nebraska Cornhuskers,Creighton Bluejays,Will,,Y,N,N/A,N/A,N/A,Live,34,29
+401911821,2026-12-05T18:00:00+00:00,East Tennessee State Buccaneers,VMI Keydets,Carson,,Y,N,N/A,N/A,N/A,Live,27,28
+401921805,2026-12-05T18:00:00+00:00,App State Mountaineers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,28,32
+401926797,2026-12-05T18:00:00+00:00,Christendom Crusaders,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Live,20,48
 401909529,2026-12-05T19:00:00+00:00,Wisconsin Badgers,Marquette Golden Eagles,Joe,Matt,Y,Y,MARQ -6.5,N/A,N/A,Upcoming,0,0
 401911822,2026-12-05T19:00:00+00:00,Furman Paladins,UNC Greensboro Spartans,Sam,,Y,N,FUR -6.5,N/A,N/A,Upcoming,0,0
 401919739,2026-12-05T19:00:00+00:00,Illinois State Redbirds,Chicago State Cougars,Aaron,,Y,N,ILST -15.5,N/A,N/A,Upcoming,0,0
