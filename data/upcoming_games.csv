@@ -1,5 +1,5 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -1.5,N/A,N/A,Upcoming,0,0
+401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -2.5,N/A,N/A,Upcoming,0,0
 401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
 401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,BAY -10.5,N/A,N/A,Upcoming,0,0
@@ -25,7 +25,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911042,2026-12-05T22:00:00+00:00,Miami (OH) RedHawks,Buffalo Bulls,BFO,,Y,N,M-OH -6.5,N/A,N/A,Upcoming,0,0
 401911824,2026-12-05T22:00:00+00:00,Samford Bulldogs,Tennessee Tech Golden Eagles,Carson,,Y,N,TNTC -8.5,N/A,N/A,Upcoming,0,0
 401921724,2026-12-05T22:00:00+00:00,Stetson Hatters,Miami Hurricanes,,Aaron,N,Y,MIA -35.5,N/A,N/A,Upcoming,0,0
-401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,MCN -10.5,N/A,N/A,Upcoming,0,0
+401924956,2026-12-05T22:00:00+00:00,Houston Christian Huskies,McNeese Cowboys,,Aaron,N,Y,MCN -11.5,N/A,N/A,Upcoming,0,0
 401925704,2026-12-05T22:30:00+00:00,Texas State Bobcats,Houston Cougars,,Trevor,N,Y,HOU -22.5,N/A,N/A,Upcoming,0,0
 401922033,2026-12-05T23:30:00+00:00,Montana Grizzlies,Utah State Aggies,,Sam,N,Y,USU -25.5,N/A,N/A,Upcoming,0,0
 401919035,2026-12-06T00:00:00+00:00,Boise State Broncos,Wichita State Shockers,,Will,N,Y,WICH -4.5,N/A,N/A,Upcoming,0,0
@@ -35,7 +35,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909777,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,Sam,Justin,Y,Y,ISU -8.5,N/A,N/A,Upcoming,0,0
 401911350,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Lopes,Miles,Racz,Y,Y,GCU -7.5,N/A,N/A,Upcoming,0,0
 401920763,2026-12-06T01:00:00+00:00,Middle Tennessee Blue Raiders,Belmont Bruins,,BFO,N,Y,BEL -5.5,N/A,N/A,Upcoming,0,0
-401929290,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,,Jack,N,Y,HOW -7.5,N/A,N/A,Upcoming,0,0
+401929290,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,,Jack,N,Y,HOW -6.5,N/A,N/A,Upcoming,0,0
 401917380,2026-12-06T02:00:00+00:00,Cal Poly Mustangs,UC Santa Barbara Gauchos,,Max,N,Y,UCSB -10.5,N/A,N/A,Upcoming,0,0
 401917384,2026-12-06T03:00:00+00:00,UC San Diego Tritons,UC Irvine Anteaters,Justin,Trevor,Y,Y,UCI -7.5,N/A,N/A,Upcoming,0,0
 401926138,2026-12-06T04:30:00+00:00,Gonzaga Bulldogs,UCLA Bruins,Jack,Justin,Y,Y,UCLA -1.5,N/A,N/A,Upcoming,0,0
