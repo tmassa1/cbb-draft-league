@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -1.5,N/A,N/A,Upcoming,0,0
 401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
-401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -2.5,N/A,N/A,Upcoming,0,0
+401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,BAY -10.5,N/A,N/A,Upcoming,0,0
 401918951,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,BFO,Sam,Y,Y,LOU -4.5,N/A,N/A,Upcoming,0,0
 401909497,2026-12-05T18:00:00+00:00,Nebraska Cornhuskers,Creighton Bluejays,Will,,Y,N,CREI -1.5,N/A,N/A,Upcoming,0,0
@@ -13,7 +13,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919739,2026-12-05T19:00:00+00:00,Illinois State Redbirds,Chicago State Cougars,Aaron,,Y,N,ILST -13.5,N/A,N/A,Upcoming,0,0
 401920908,2026-12-05T19:00:00+00:00,Yale Bulldogs,Delaware Blue Hens,Joe,,Y,N,YALE -1.5,N/A,N/A,Upcoming,0,0
 401927370,2026-12-05T19:00:00+00:00,Western Kentucky Hilltoppers,Evansville Purple Aces,Trevor,,Y,N,WKU -9.5,N/A,N/A,Upcoming,0,0
-401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,UNM -19.5,N/A,N/A,Upcoming,0,0
+401924899,2026-12-05T19:15:00+00:00,New Mexico State Aggies,New Mexico Lobos,,Joe,N,Y,UNM -20.5,N/A,N/A,Upcoming,0,0
 401925758,2026-12-05T19:30:00+00:00,Drake Bulldogs,Michigan State Spartans,Miles,Matt,Y,Y,MSU -23.5,N/A,N/A,Upcoming,0,0
 401917558,2026-12-05T20:15:00+00:00,Saint Mary's Gaels,Oklahoma State Cowboys,Jack,,Y,N,OKST -7.5,N/A,N/A,Upcoming,0,0
 401920738,2026-12-05T21:00:00+00:00,Northwestern Wildcats,BYU Cougars,,Miles,N,Y,BYU -14.5,N/A,N/A,Upcoming,0,0
