@@ -4,7 +4,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920416,2026-12-05T00:00:00+00:00,Wagner Seahawks,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Final,46,79
 401906809,2026-12-05T17:00:00+00:00,Arizona State Sun Devils,Oklahoma Sooners,,Justin,N,Y,ASU -1.5,N/A,N/A,Upcoming,0,0
 401909700,2026-12-05T17:00:00+00:00,Dayton Flyers,Florida State Seminoles,Max,Joe,Y,Y,FSU -10.5,N/A,N/A,Upcoming,0,0
-401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -2.5,N/A,N/A,Upcoming,0,0
+401909745,2026-12-05T17:00:00+00:00,Arizona Wildcats,St. John's Red Storm,Will,Miles,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401909754,2026-12-05T17:00:00+00:00,Memphis Tigers,Baylor Bears,Sam,Carson,Y,Y,BAY -10.5,N/A,N/A,Upcoming,0,0
 401918951,2026-12-05T17:00:00+00:00,Louisville Cardinals,Michigan Wolverines,BFO,Sam,Y,Y,LOU -5.5,N/A,N/A,Upcoming,0,0
 401909497,2026-12-05T18:00:00+00:00,Nebraska Cornhuskers,Creighton Bluejays,Will,,Y,N,CREI -1.5,N/A,N/A,Upcoming,0,0
@@ -35,7 +35,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926865,2026-12-06T00:00:00+00:00,Valparaiso Beacons,UNC Wilmington Seahawks,,Racz,N,Y,UNCW -6.5,N/A,N/A,Upcoming,0,0
 401929280,2026-12-06T00:30:00+00:00,Saint Joseph's Hawks,Villanova Wildcats,,Joe,N,Y,VILL -9.5,N/A,N/A,Upcoming,0,0
 401909547,2026-12-06T01:00:00+00:00,Xavier Musketeers,Cincinnati Bearcats,Jack,Racz,Y,Y,CIN -4.5,N/A,N/A,Upcoming,0,0
-401909777,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,Sam,Justin,Y,Y,ISU -6.5,N/A,N/A,Upcoming,0,0
+401909777,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,Sam,Justin,Y,Y,ISU -7.5,N/A,N/A,Upcoming,0,0
 401911350,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Lopes,Miles,Racz,Y,Y,GCU -7.5,N/A,N/A,Upcoming,0,0
 401920763,2026-12-06T01:00:00+00:00,Middle Tennessee Blue Raiders,Belmont Bruins,,BFO,N,Y,BEL -6.5,N/A,N/A,Upcoming,0,0
 401929290,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,,Jack,N,Y,HOW -5.5,N/A,N/A,Upcoming,0,0
