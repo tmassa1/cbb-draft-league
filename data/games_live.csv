@@ -688,6 +688,8 @@ game_id,date,team,opponent,result,phase,source
 401909497,2026-12-05,Nebraska,Creighton Bluejays,W,regular,espn
 401909529,2026-12-05,Marquette,Wisconsin Badgers,W,regular,espn
 401909529,2026-12-05,Wisconsin,Marquette Golden Eagles,L,regular,espn
+401909547,2026-12-05,Cincinnati,Xavier Musketeers,W,regular,espn
+401909547,2026-12-05,Xavier,Cincinnati Bearcats,L,regular,espn
 401909700,2026-12-05,Dayton,Florida State Seminoles,L,regular,espn
 401909700,2026-12-05,Florida State,Dayton Flyers,W,regular,espn
 401909745,2026-12-05,Arizona,St. John's Red Storm,L,regular,espn
