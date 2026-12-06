@@ -1,6 +1,6 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401906776,2026-12-06T17:00:00+00:00,Vermont Catamounts,Florida Gators,Racz,Joe,Y,Y,FLA -32.5,N/A,N/A,Upcoming,0,0
-401911257,2026-12-06T19:00:00+00:00,Southeast Missouri State Redhawks,Saint Louis Billikens,,Will,N,Y,SLU -24.5,N/A,N/A,Upcoming,0,0
+401911257,2026-12-06T19:00:00+00:00,Southeast Missouri State Redhawks,Saint Louis Billikens,,Will,N,Y,SLU -23.5,N/A,N/A,Upcoming,0,0
 401920417,2026-12-06T19:00:00+00:00,William Peace Pacers,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401925776,2026-12-06T19:00:00+00:00,Davidson Wildcats,Charleston Cougars,,Miles,N,Y,DAV -1.5,N/A,N/A,Upcoming,0,0
 401902284,2026-12-06T20:00:00+00:00,Butler Bulldogs,North Carolina Tar Heels,,Max,N,Y,UNC -6.5,N/A,N/A,Upcoming,0,0
@@ -8,7 +8,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920800,2026-12-06T21:00:00+00:00,Eastern Kentucky Colonels,Auburn Tigers,,Trevor,N,Y,AUB -30.5,N/A,N/A,Upcoming,0,0
 401929364,2026-12-06T21:00:00+00:00,North Dakota State Bison,Washington State Cougars,Sam,,Y,N,WSU -10.5,N/A,N/A,Upcoming,0,0
 401909791,2026-12-06T22:00:00+00:00,Kansas Jayhawks,Missouri Tigers,Miles,Racz,Y,Y,KU -6.5,N/A,N/A,Upcoming,0,0
-401906855,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,Matt,Carson,Y,Y,TENN -4.5,N/A,N/A,Upcoming,0,0
+401906855,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,Matt,Carson,Y,Y,TENN -5.5,N/A,N/A,Upcoming,0,0
 401918059,2026-12-07T01:00:00+00:00,Vanderbilt Commodores,California Golden Bears,BFO,,Y,N,VAN -9.5,N/A,N/A,Upcoming,0,0
 401920204,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921188,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
