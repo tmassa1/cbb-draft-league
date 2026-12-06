@@ -33,11 +33,11 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401929280,2026-12-06T00:30:00+00:00,Villanova Wildcats,Saint Joseph's Hawks,Joe,,Y,N,N/A,N/A,N/A,Final,74,68
 401909547,2026-12-06T01:00:00+00:00,Xavier Musketeers,Cincinnati Bearcats,Jack,Racz,Y,Y,N/A,N/A,N/A,Final,81,95
 401909777,2026-12-06T01:00:00+00:00,Purdue Boilermakers,Iowa State Cyclones,Sam,Justin,Y,Y,N/A,N/A,N/A,Final,43,69
-401911350,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Lopes,Miles,Racz,Y,Y,N/A,N/A,N/A,Live,70,75
+401911350,2026-12-06T01:00:00+00:00,Santa Clara Broncos,Grand Canyon Lopes,Miles,Racz,Y,Y,N/A,N/A,N/A,Live,72,77
 401920763,2026-12-06T01:00:00+00:00,Middle Tennessee Blue Raiders,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Final,65,71
-401929290,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Live,49,43
-401917380,2026-12-06T02:00:00+00:00,Cal Poly Mustangs,UC Santa Barbara Gauchos,,Max,N,Y,N/A,N/A,N/A,Live,33,53
-401917384,2026-12-06T03:00:00+00:00,UC San Diego Tritons,UC Irvine Anteaters,Justin,Trevor,Y,Y,N/A,N/A,N/A,Live,7,6
+401929290,2026-12-06T01:30:00+00:00,Hampton Pirates,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Live,51,48
+401917380,2026-12-06T02:00:00+00:00,Cal Poly Mustangs,UC Santa Barbara Gauchos,,Max,N,Y,N/A,N/A,N/A,Live,36,53
+401917384,2026-12-06T03:00:00+00:00,UC San Diego Tritons,UC Irvine Anteaters,Justin,Trevor,Y,Y,N/A,N/A,N/A,Live,15,13
 401926138,2026-12-06T04:30:00+00:00,Gonzaga Bulldogs,UCLA Bruins,Jack,Justin,Y,Y,UCLA -1.5,N/A,N/A,Upcoming,0,0
 401906776,2026-12-06T17:00:00+00:00,Vermont Catamounts,Florida Gators,Racz,Joe,Y,Y,FLA -33.5,N/A,N/A,Upcoming,0,0
 401911257,2026-12-06T19:00:00+00:00,Southeast Missouri State Redhawks,Saint Louis Billikens,,Will,N,Y,SLU -24.5,N/A,N/A,Upcoming,0,0
