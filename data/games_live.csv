@@ -694,6 +694,8 @@ game_id,date,team,opponent,result,phase,source
 401909745,2026-12-05,St. John's,Arizona Wildcats,W,regular,espn
 401909754,2026-12-05,Baylor,Memphis Tigers,W,regular,espn
 401909754,2026-12-05,Memphis,Baylor Bears,L,regular,espn
+401909777,2026-12-05,Iowa State,Purdue Boilermakers,W,regular,espn
+401909777,2026-12-05,Purdue,Iowa State Cyclones,L,regular,espn
 401911042,2026-12-05,Miami (OH),Buffalo Bulls,L,regular,espn
 401911821,2026-12-05,East Tennessee State,VMI Keydets,W,regular,espn
 401911822,2026-12-05,Furman,UNC Greensboro Spartans,W,regular,espn
@@ -720,4 +722,5 @@ game_id,date,team,opponent,result,phase,source
 401926865,2026-12-05,UNC Wilmington,Valparaiso Beacons,W,regular,espn
 401927370,2026-12-05,Western Kentucky,Evansville Purple Aces,L,regular,espn
 401929279,2026-12-05,Penn,Temple Owls,W,regular,espn
+401929280,2026-12-05,Villanova,Saint Joseph's Hawks,W,regular,espn
 401929374,2026-12-05,Arkansas,Oral Roberts Golden Eagles,W,regular,espn
