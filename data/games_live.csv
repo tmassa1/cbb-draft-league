@@ -704,6 +704,7 @@ game_id,date,team,opponent,result,phase,source
 401911821,2026-12-05,East Tennessee State,VMI Keydets,W,regular,espn
 401911822,2026-12-05,Furman,UNC Greensboro Spartans,W,regular,espn
 401911824,2026-12-05,Samford,Tennessee Tech Golden Eagles,L,regular,espn
+401917380,2026-12-05,UC Santa Barbara,Cal Poly Mustangs,W,regular,espn
 401917558,2026-12-05,Saint Mary's,Oklahoma State Cowboys,L,regular,espn
 401918951,2026-12-05,Louisville,Michigan Wolverines,L,regular,espn
 401918951,2026-12-05,Michigan,Louisville Cardinals,W,regular,espn
@@ -728,4 +729,5 @@ game_id,date,team,opponent,result,phase,source
 401927370,2026-12-05,Western Kentucky,Evansville Purple Aces,L,regular,espn
 401929279,2026-12-05,Penn,Temple Owls,W,regular,espn
 401929280,2026-12-05,Villanova,Saint Joseph's Hawks,W,regular,espn
+401929290,2026-12-05,Howard,Hampton Pirates,W,regular,espn
 401929374,2026-12-05,Arkansas,Oral Roberts Golden Eagles,W,regular,espn
