@@ -705,6 +705,8 @@ game_id,date,team,opponent,result,phase,source
 401911822,2026-12-05,Furman,UNC Greensboro Spartans,W,regular,espn
 401911824,2026-12-05,Samford,Tennessee Tech Golden Eagles,L,regular,espn
 401917380,2026-12-05,UC Santa Barbara,Cal Poly Mustangs,W,regular,espn
+401917384,2026-12-05,UC Irvine,UC San Diego Tritons,W,regular,espn
+401917384,2026-12-05,UC San Diego,UC Irvine Anteaters,L,regular,espn
 401917558,2026-12-05,Saint Mary's,Oklahoma State Cowboys,L,regular,espn
 401918951,2026-12-05,Louisville,Michigan Wolverines,L,regular,espn
 401918951,2026-12-05,Michigan,Louisville Cardinals,W,regular,espn
