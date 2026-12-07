@@ -8,7 +8,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920800,2026-12-06T21:00:00+00:00,Eastern Kentucky Colonels,Auburn Tigers,,Trevor,N,Y,N/A,N/A,N/A,Final,60,95
 401929364,2026-12-06T21:00:00+00:00,North Dakota State Bison,Washington State Cougars,Sam,,Y,N,N/A,N/A,N/A,Final,95,86
 401909791,2026-12-06T22:00:00+00:00,Kansas Jayhawks,Missouri Tigers,Miles,Racz,Y,Y,N/A,N/A,N/A,Final,97,64
-401906855,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,Matt,Carson,Y,Y,TENN -5.5,N/A,N/A,Upcoming,0,0
+401906855,2026-12-07T00:00:00+00:00,NC State Wolfpack,Tennessee Volunteers,Matt,Carson,Y,Y,N/A,N/A,N/A,Live,0,6
 401918059,2026-12-07T01:00:00+00:00,Vanderbilt Commodores,California Golden Bears,BFO,,Y,N,VAN -9.5,N/A,N/A,Upcoming,0,0
 401920204,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921188,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
