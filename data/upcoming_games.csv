@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401906764,2026-12-08T23:30:00+00:00,Alabama Crimson Tide,Houston Cougars,Trevor,Trevor,Y,Y,HOU -10.5,N/A,N/A,Upcoming,0,0
+401906764,2026-12-08T23:30:00+00:00,Alabama Crimson Tide,Houston Cougars,Trevor,Trevor,Y,Y,HOU -11.5,N/A,N/A,Upcoming,0,0
 401920684,2026-12-08T23:30:00+00:00,Wagner Seahawks,St. John's Red Storm,,Miles,N,Y,SJU -38.5,N/A,N/A,Upcoming,0,0
 401919024,2026-12-09T00:00:00+00:00,Belmont Bruins,UAB Blazers,BFO,,Y,N,UAB -7.5,N/A,N/A,Upcoming,0,0
 401920431,2026-12-09T00:00:00+00:00,Bethune-Cookman Wildcats,Virginia Cavaliers,,Justin,N,Y,UVA -31.5,N/A,N/A,Upcoming,0,0
-401920688,2026-12-09T00:00:00+00:00,Mississippi Valley State Delta Devils,UConn Huskies,,Max,N,Y,CONN -42.5,N/A,N/A,Upcoming,0,0
+401920688,2026-12-09T00:00:00+00:00,Mississippi Valley State Delta Devils,UConn Huskies,,Max,N,Y,CONN -41.5,N/A,N/A,Upcoming,0,0
 401921883,2026-12-09T00:00:00+00:00,Illinois Fighting Illini,Minnesota Golden Gophers,Aaron,,Y,N,ILL -11.5,N/A,N/A,Upcoming,0,0
 401926108,2026-12-09T00:00:00+00:00,Presbyterian Blue Hose,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -6.5,N/A,N/A,Upcoming,0,0
 401921135,2026-12-09T00:30:00+00:00,Omaha Mavericks,Texas Tech Red Raiders,,Matt,N,Y,TTU -32.5,N/A,N/A,Upcoming,0,0
