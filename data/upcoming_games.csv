@@ -2,8 +2,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920204,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Final,63,93
 401921188,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,Aaron,,Y,N,N/A,N/A,N/A,Final,82,75
 401921882,2026-12-08T00:00:00+00:00,Indiana Hoosiers,Iowa Hawkeyes,Aaron,BFO,Y,Y,N/A,N/A,N/A,Final,91,71
-401924994,2026-12-08T00:30:00+00:00,Incarnate Word Cardinals,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,58,64
-401906810,2026-12-08T02:00:00+00:00,Alabama State Hornets,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,14,8
+401924994,2026-12-08T00:30:00+00:00,Incarnate Word Cardinals,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,58,65
+401906810,2026-12-08T02:00:00+00:00,Alabama State Hornets,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,19,15
 401906764,2026-12-08T23:30:00+00:00,Alabama Crimson Tide,Houston Cougars,Trevor,Trevor,Y,Y,HOU -10.5,N/A,N/A,Upcoming,0,0
 401920684,2026-12-08T23:30:00+00:00,Wagner Seahawks,St. John's Red Storm,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401919024,2026-12-09T00:00:00+00:00,Belmont Bruins,UAB Blazers,BFO,,Y,N,UAB -5.5,N/A,N/A,Upcoming,0,0
