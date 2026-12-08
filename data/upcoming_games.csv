@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920204,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Live,43,58
-401921188,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,Aaron,,Y,N,N/A,N/A,N/A,Live,69,59
-401921882,2026-12-08T00:00:00+00:00,Indiana Hoosiers,Iowa Hawkeyes,Aaron,BFO,Y,Y,N/A,N/A,N/A,Live,64,46
+401920204,2026-12-08T00:00:00+00:00,North Carolina Central Eagles,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Live,45,65
+401921188,2026-12-08T00:00:00+00:00,Pennsylvania Quakers,Lafayette Leopards,Aaron,,Y,N,N/A,N/A,N/A,Live,71,61
+401921882,2026-12-08T00:00:00+00:00,Indiana Hoosiers,Iowa Hawkeyes,Aaron,BFO,Y,Y,N/A,N/A,N/A,Live,69,48
 401924994,2026-12-08T00:30:00+00:00,Incarnate Word Cardinals,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,29,26
 401906810,2026-12-08T02:00:00+00:00,Alabama State Hornets,Oklahoma Sooners,,Justin,N,Y,OU -23.5,N/A,N/A,Upcoming,0,0
 401906764,2026-12-08T23:30:00+00:00,Alabama Crimson Tide,Houston Cougars,Trevor,Trevor,Y,Y,HOU -10.5,N/A,N/A,Upcoming,0,0
