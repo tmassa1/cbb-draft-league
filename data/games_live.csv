@@ -750,3 +750,6 @@ game_id,date,team,opponent,result,phase,source
 401925776,2026-12-06,Charleston,Davidson Wildcats,L,regular,espn
 401929364,2026-12-06,North Dakota State,Washington State Cougars,W,regular,espn
 401920204,2026-12-07,VCU,North Carolina Central Eagles,W,regular,espn
+401921188,2026-12-07,Penn,Lafayette Leopards,W,regular,espn
+401921882,2026-12-07,Indiana,Iowa Hawkeyes,W,regular,espn
+401921882,2026-12-07,Iowa,Indiana Hoosiers,L,regular,espn
