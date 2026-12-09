@@ -758,6 +758,7 @@ game_id,date,team,opponent,result,phase,source
 401906764,2026-12-08,Alabama,Houston Cougars,L,regular,espn
 401906764,2026-12-08,Houston,Alabama Crimson Tide,W,regular,espn
 401906871,2026-12-08,Texas,Jackson State Tigers,W,regular,espn
+401911351,2026-12-08,Grand Canyon,Northwestern State Demons,W,regular,espn
 401919024,2026-12-08,Belmont,UAB Blazers,W,regular,espn
 401920431,2026-12-08,Virginia,Bethune-Cookman Wildcats,W,regular,espn
 401920684,2026-12-08,St. John's,Wagner Seahawks,W,regular,espn
@@ -766,6 +767,8 @@ game_id,date,team,opponent,result,phase,source
 401921806,2026-12-08,Kentucky,Bryant Bulldogs,W,regular,espn
 401921883,2026-12-08,Illinois,Minnesota Golden Gophers,W,regular,espn
 401921884,2026-12-08,Nebraska,Penn State Nittany Lions,W,regular,espn
+401921885,2026-12-08,Purdue,Wisconsin Badgers,W,regular,espn
+401921885,2026-12-08,Wisconsin,Purdue Boilermakers,L,regular,espn
 401922265,2026-12-08,North Dakota State,Idaho Vandals,L,regular,espn
 401926108,2026-12-08,East Tennessee State,Presbyterian Blue Hose,W,regular,espn
 401928815,2026-12-08,Arkansas,Oakland Golden Grizzlies,W,regular,espn
