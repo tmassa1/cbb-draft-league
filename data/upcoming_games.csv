@@ -8,7 +8,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401918963,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,TENN -1.5,N/A,N/A,Upcoming,0,0
 401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401909803,2026-12-12T01:30:00+00:00,Wichita State Shockers,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -42,7 +42,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919025,2026-12-13T00:00:00+00:00,UAB Blazers,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921690,2026-12-13T00:00:00+00:00,Nebraska Cornhuskers,Missouri Tigers,Will,Racz,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401926118,2026-12-13T00:00:00+00:00,Samford Bulldogs,Presbyterian Blue Hose,Carson,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,KU -1.5,N/A,N/A,Upcoming,0,0
 401924747,2026-12-13T01:00:00+00:00,Yale Bulldogs,UC Santa Barbara Gauchos,Joe,Max,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,N/A,N/A,N/A,Upcoming,0,0
