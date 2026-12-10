@@ -1,12 +1,12 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401921887,2026-12-09T23:30:00+00:00,Michigan Wolverines,Rutgers Scarlet Knights,Sam,,Y,N,N/A,N/A,N/A,Live,52,57
-401909548,2026-12-10T00:00:00+00:00,Purdue Fort Wayne Mastodons,Xavier Musketeers,,Jack,N,Y,N/A,N/A,N/A,Live,30,52
-401918998,2026-12-10T00:00:00+00:00,Jacksonville Dolphins,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,44,41
+401921887,2026-12-09T23:30:00+00:00,Michigan Wolverines,Rutgers Scarlet Knights,Sam,,Y,N,N/A,N/A,N/A,Live,54,62
+401909548,2026-12-10T00:00:00+00:00,Purdue Fort Wayne Mastodons,Xavier Musketeers,,Jack,N,Y,N/A,N/A,N/A,Live,30,58
+401918998,2026-12-10T00:00:00+00:00,Jacksonville Dolphins,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,46,46
 401924746,2026-12-10T00:00:00+00:00,Rhode Island College Anchormen,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,17,48
-401931656,2026-12-10T00:00:00+00:00,Voorhees Tigers,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,29,63
-401909530,2026-12-10T00:30:00+00:00,New Hampshire Wildcats,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Live,9,35
-401909755,2026-12-10T01:00:00+00:00,Queens University Royals,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Live,2,6
-401927384,2026-12-10T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,0,0
+401931656,2026-12-10T00:00:00+00:00,Voorhees Tigers,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,32,69
+401909530,2026-12-10T00:30:00+00:00,New Hampshire Wildcats,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Live,11,41
+401909755,2026-12-10T01:00:00+00:00,Queens University Royals,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Live,5,6
+401927384,2026-12-10T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Live,2,11
 401921886,2026-12-10T01:30:00+00:00,Michigan State Spartans,Maryland Terrapins,Matt,,Y,N,MSU -3.5,N/A,N/A,Upcoming,0,0
 401929188,2026-12-10T02:00:00+00:00,Incarnate Word Cardinals,Gonzaga Bulldogs,,Jack,N,Y,GONZ -35.5,N/A,N/A,Upcoming,0,0
 401911461,2026-12-10T03:00:00+00:00,Loyola Marymount Lions,Nevada Wolf Pack,,Justin,N,Y,NEV -13.5,N/A,N/A,Upcoming,0,0
