@@ -7,10 +7,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909530,2026-12-10T00:30:00+00:00,New Hampshire Wildcats,Marquette Golden Eagles,,Matt,N,Y,N/A,N/A,N/A,Final,45,96
 401909755,2026-12-10T01:00:00+00:00,Queens University Royals,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Final,60,85
 401927384,2026-12-10T01:00:00+00:00,Arkansas-Pine Bluff Golden Lions,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Final,67,103
-401921886,2026-12-10T01:42:00+00:00,Michigan State Spartans,Maryland Terrapins,Matt,,Y,N,N/A,N/A,N/A,Live,72,62
-401929188,2026-12-10T02:00:00+00:00,Incarnate Word Cardinals,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Live,50,81
-401911461,2026-12-10T03:00:00+00:00,Loyola Marymount Lions,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,28,30
-401917564,2026-12-10T03:00:00+00:00,New Mexico State Aggies,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,32,39
+401921886,2026-12-10T01:42:00+00:00,Michigan State Spartans,Maryland Terrapins,Matt,,Y,N,N/A,N/A,N/A,Live,73,64
+401929188,2026-12-10T02:00:00+00:00,Incarnate Word Cardinals,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Live,55,88
+401911461,2026-12-10T03:00:00+00:00,Loyola Marymount Lions,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,28,32
+401917564,2026-12-10T03:00:00+00:00,New Mexico State Aggies,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,33,41
 401921743,2026-12-10T03:00:00+00:00,Utah State Aggies,BYU Cougars,Sam,Miles,Y,Y,N/A,N/A,N/A,Live,40,40
 401909778,2026-12-11T00:00:00+00:00,Iowa State Cyclones,Iowa Hawkeyes,Justin,BFO,Y,Y,ISU -1.5,N/A,N/A,Upcoming,0,0
 401920385,2026-12-11T00:00:00+00:00,Maryland Eastern Shore Hawks,Virginia Tech Hokies,,BFO,N,Y,VT -36.5,N/A,N/A,Upcoming,0,0
