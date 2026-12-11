@@ -3,8 +3,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920385,2026-12-11T00:00:00+00:00,Maryland Eastern Shore Hawks,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Final,51,83
 401920697,2026-12-11T00:00:00+00:00,Vermont Catamounts,Merrimack Warriors,Racz,,Y,N,N/A,N/A,N/A,Final,84,74
 401924269,2026-12-11T00:00:00+00:00,Long Beach State Beach,Illinois State Redbirds,,Aaron,N,Y,N/A,N/A,N/A,Final,54,78
-401925034,2026-12-11T00:30:00+00:00,Southern Miss Golden Eagles,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,68,81
-401927394,2026-12-11T01:00:00+00:00,Loyola Chicago Ramblers,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Live,43,34
+401925034,2026-12-11T00:30:00+00:00,Southern Miss Golden Eagles,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Final,68,83
+401927394,2026-12-11T01:00:00+00:00,Loyola Chicago Ramblers,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Live,45,37
 401918963,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,,Matt,N,Y,NCSU -24.5,N/A,N/A,Upcoming,0,0
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
