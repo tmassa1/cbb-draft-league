@@ -788,6 +788,8 @@ game_id,date,team,opponent,result,phase,source
 401927384,2026-12-09,Murray State,Arkansas-Pine Bluff Golden Lions,W,regular,espn
 401929188,2026-12-09,Gonzaga,Incarnate Word Cardinals,W,regular,espn
 401931656,2026-12-09,Charleston,Voorhees Tigers,W,regular,espn
+401909778,2026-12-10,Iowa,Iowa State Cyclones,L,regular,espn
+401909778,2026-12-10,Iowa State,Iowa Hawkeyes,W,regular,espn
 401920385,2026-12-10,Virginia Tech,Maryland Eastern Shore Hawks,W,regular,espn
 401920697,2026-12-10,Vermont,Merrimack Warriors,W,regular,espn
 401924269,2026-12-10,Illinois State,Long Beach State Beach,W,regular,espn
