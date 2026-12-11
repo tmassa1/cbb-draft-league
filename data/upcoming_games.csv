@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909778,2026-12-11T00:00:00+00:00,Iowa State Cyclones,Iowa Hawkeyes,Justin,BFO,Y,Y,N/A,N/A,N/A,Live,29,22
-401920385,2026-12-11T00:00:00+00:00,Maryland Eastern Shore Hawks,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Live,27,43
-401920697,2026-12-11T00:00:00+00:00,Vermont Catamounts,Merrimack Warriors,Racz,,Y,N,N/A,N/A,N/A,Live,42,35
+401909778,2026-12-11T00:00:00+00:00,Iowa State Cyclones,Iowa Hawkeyes,Justin,BFO,Y,Y,N/A,N/A,N/A,Live,29,23
+401920385,2026-12-11T00:00:00+00:00,Maryland Eastern Shore Hawks,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Live,27,46
+401920697,2026-12-11T00:00:00+00:00,Vermont Catamounts,Merrimack Warriors,Racz,,Y,N,N/A,N/A,N/A,Live,44,35
 401924269,2026-12-11T00:00:00+00:00,Long Beach State Beach,Illinois State Redbirds,,Aaron,N,Y,N/A,N/A,N/A,Live,33,45
-401925034,2026-12-11T00:30:00+00:00,Southern Miss Golden Eagles,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,7,13
+401925034,2026-12-11T00:30:00+00:00,Southern Miss Golden Eagles,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Live,11,19
 401927394,2026-12-11T01:00:00+00:00,Loyola Chicago Ramblers,Howard Bison,,Jack,N,Y,LUC -1.5,N/A,N/A,Upcoming,0,0
 401918963,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,,Matt,N,Y,NCSU -24.5,N/A,N/A,Upcoming,0,0
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
