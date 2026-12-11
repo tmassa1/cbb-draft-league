@@ -13,10 +13,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920897,2026-12-12T17:00:00+00:00,Villanova Wildcats,Wisconsin Badgers,Joe,Joe,Y,Y,VILL -1.5,N/A,N/A,Upcoming,0,0
 401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -29.5,N/A,N/A,Upcoming,0,0
 401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,MSU -27.5,N/A,N/A,Upcoming,0,0
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -7.5,N/A,N/A,Upcoming,0,0
-401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,ARIZ -25.5,N/A,N/A,Upcoming,0,0
 401920205,2026-12-12T19:30:00+00:00,VCU Rams,Florida Atlantic Owls,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -3.5,N/A,N/A,Upcoming,0,0
 401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,SJU -4.5,N/A,N/A,Upcoming,0,0
