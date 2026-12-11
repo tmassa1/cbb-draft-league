@@ -10,7 +10,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -1.5,N/A,N/A,Upcoming,0,0
 401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -13.5,N/A,N/A,Upcoming,0,0
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,FLA -23.5,N/A,N/A,Upcoming,0,0
-401920897,2026-12-12T17:00:00+00:00,Villanova Wildcats,Wisconsin Badgers,Joe,Joe,Y,Y,VILL -1.5,N/A,N/A,Upcoming,0,0
+401920897,2026-12-12T17:00:00+00:00,Villanova Wildcats,Wisconsin Badgers,Joe,Joe,Y,Y,VILL -3.5,N/A,N/A,Upcoming,0,0
 401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -29.5,N/A,N/A,Upcoming,0,0
@@ -41,7 +41,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,GONZ -1.5,N/A,N/A,Upcoming,0,0
 401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,NEV -13.5,N/A,N/A,Upcoming,0,0
 401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401917570,2026-12-13T04:59:00+00:00,Santa Clara Broncos,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401917570,2026-12-13T04:59:00+00:00,Santa Clara Broncos,Murray State Racers,Miles,Matt,Y,Y,MUR -4.5,N/A,N/A,Upcoming,0,0
 401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920386,2026-12-13T18:00:00+00:00,Radford Highlanders,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921136,2026-12-13T19:00:00+00:00,USC Trojans,Texas Tech Red Raiders,Max,Matt,Y,Y,N/A,N/A,N/A,Upcoming,0,0
