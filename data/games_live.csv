@@ -805,6 +805,8 @@ game_id,date,team,opponent,result,phase,source
 401926798,2026-12-11,Liberty,Kentucky Christian Knights,W,regular,espn
 401927355,2026-12-11,Drake,North Carolina Central Eagles,W,regular,espn
 401927391,2026-12-11,UC Irvine,Northern Iowa Panthers,W,regular,espn
+401906765,2026-12-12,Alabama,St. John's Red Storm,W,regular,espn
+401906765,2026-12-12,St. John's,Alabama Crimson Tide,L,regular,espn
 401906811,2026-12-12,Oklahoma,Oklahoma State Cowboys,W,regular,espn
 401909520,2026-12-12,North Carolina,Georgetown Hoyas,W,regular,espn
 401909701,2026-12-12,Florida State,Texas A&M Aggies,L,regular,espn
