@@ -10,7 +10,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -6.5,N/A,N/A,Upcoming,0,0
 401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,ARIZ -23.5,N/A,N/A,Upcoming,0,0
 401920205,2026-12-12T19:30:00+00:00,Florida Atlantic Owls,VCU Rams,,Trevor,N,Y,VCU -10.5,N/A,N/A,Upcoming,0,0
-401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -5.5,N/A,N/A,Upcoming,0,0
+401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -6.5,N/A,N/A,Upcoming,0,0
 401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401918952,2026-12-12T21:00:00+00:00,Louisville Cardinals,Kentucky Wildcats,BFO,Jack,Y,Y,LOU -2.5,N/A,N/A,Upcoming,0,0
 401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,FUR -10.5,N/A,N/A,Upcoming,0,0
@@ -27,7 +27,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919025,2026-12-13T00:00:00+00:00,UAB Blazers,Western Kentucky Hilltoppers,,Trevor,N,Y,WKU -7.5,N/A,N/A,Upcoming,0,0
 401921690,2026-12-13T00:00:00+00:00,Missouri Tigers,Nebraska Cornhuskers,Racz,Will,Y,Y,NEB -5.5,N/A,N/A,Upcoming,0,0
 401926118,2026-12-13T00:00:00+00:00,Samford Bulldogs,Presbyterian Blue Hose,Carson,,Y,N,SAM -1.5,N/A,N/A,Upcoming,0,0
-401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,CONN -3.5,N/A,N/A,Upcoming,0,0
+401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,CONN -4.5,N/A,N/A,Upcoming,0,0
 401924747,2026-12-13T01:00:00+00:00,Yale Bulldogs,UC Santa Barbara Gauchos,Joe,Max,Y,Y,UCSB -7.5,N/A,N/A,Upcoming,0,0
 401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,CREI -1.5,N/A,N/A,Upcoming,0,0
