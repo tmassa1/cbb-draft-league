@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,N/A,N/A,N/A,Live,60,57
-401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,53,58
-401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,45,61
-401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,N/A,N/A,N/A,Live,40,48
-401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Live,30,28
+401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,N/A,N/A,N/A,Live,62,61
+401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,58,60
+401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,48,66
+401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,N/A,N/A,N/A,Live,44,50
+401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Live,32,32
 401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,VAN -40.5,N/A,N/A,Upcoming,0,0
 401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -28.5,N/A,N/A,Upcoming,0,0
 401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,MSU -28.5,N/A,N/A,Upcoming,0,0
@@ -13,7 +13,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -6.5,N/A,N/A,Upcoming,0,0
 401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
 401918952,2026-12-12T21:00:00+00:00,Louisville Cardinals,Kentucky Wildcats,BFO,Jack,Y,Y,LOU -2.5,N/A,N/A,Upcoming,0,0
-401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,FUR -10.5,N/A,N/A,Upcoming,0,0
+401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,FUR -11.5,N/A,N/A,Upcoming,0,0
 401920162,2026-12-12T21:30:00+00:00,Cal State Fullerton Titans,BYU Cougars,,Miles,N,Y,BYU -22.5,N/A,N/A,Upcoming,0,0
 401921889,2026-12-12T21:30:00+00:00,Northwestern Wildcats,Michigan Wolverines,,Sam,N,Y,MICH -17.5,N/A,N/A,Upcoming,0,0
 401921035,2026-12-12T22:00:00+00:00,UNC Wilmington Seahawks,Georgia Southern Eagles,Racz,,Y,N,UNCW -5.5,N/A,N/A,Upcoming,0,0
