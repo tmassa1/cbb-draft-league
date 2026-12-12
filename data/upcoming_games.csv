@@ -3,10 +3,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,47,118
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Final,67,85
 401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,N/A,N/A,N/A,Final,63,90
-401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,69,67
-401909803,2026-12-12T01:30:00+00:00,Wichita State Shockers,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Live,68,70
-401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,11,20
-401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,10,13
+401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,70,69
+401909803,2026-12-12T01:30:00+00:00,Wichita State Shockers,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Live,68,72
+401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,11,25
+401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,16,18
 401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -1.5,N/A,N/A,Upcoming,0,0
 401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -13.5,N/A,N/A,Upcoming,0,0
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,FLA -23.5,N/A,N/A,Upcoming,0,0
@@ -30,7 +30,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909549,2026-12-12T23:00:00+00:00,Florida International Panthers,Xavier Musketeers,,Jack,N,Y,XAV -23.5,N/A,N/A,Upcoming,0,0
 401906797,2026-12-12T23:30:00+00:00,Mississippi State Bulldogs,Marquette Golden Eagles,,Matt,N,Y,MARQ -9.5,N/A,N/A,Upcoming,0,0
 401909510,2026-12-12T23:30:00+00:00,DePaul Blue Demons,Saint Louis Billikens,,Will,N,Y,SLU -2.5,N/A,N/A,Upcoming,0,0
-401917568,2026-12-12T23:30:00+00:00,Saint Mary's Gaels,New Mexico Lobos,Jack,Joe,Y,Y,UNM -4.5,N/A,N/A,Upcoming,0,0
+401917568,2026-12-12T23:30:00+00:00,Saint Mary's Gaels,New Mexico Lobos,Jack,Joe,Y,Y,UNM -5.5,N/A,N/A,Upcoming,0,0
 401911191,2026-12-13T00:00:00+00:00,South Florida Bulls,Dayton Flyers,Will,Max,Y,Y,DAY -2.5,N/A,N/A,Upcoming,0,0
 401919025,2026-12-13T00:00:00+00:00,UAB Blazers,Western Kentucky Hilltoppers,,Trevor,N,Y,WKU -7.5,N/A,N/A,Upcoming,0,0
 401921690,2026-12-13T00:00:00+00:00,Missouri Tigers,Nebraska Cornhuskers,Racz,Will,Y,Y,NEB -4.5,N/A,N/A,Upcoming,0,0
