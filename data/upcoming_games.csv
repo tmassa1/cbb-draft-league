@@ -3,10 +3,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Final,80,82
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Final,77,92
 401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,N/A,N/A,N/A,Final,52,60
-401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Live,54,67
-401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,14,37
-401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Live,8,12
-401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,15,27
+401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Live,55,73
+401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,22,45
+401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Live,10,15
+401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,17,29
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -5.5,N/A,N/A,Upcoming,0,0
 401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,ARIZ -22.5,N/A,N/A,Upcoming,0,0
 401920205,2026-12-12T19:30:00+00:00,Florida Atlantic Owls,VCU Rams,,Trevor,N,Y,VCU -10.5,N/A,N/A,Upcoming,0,0
