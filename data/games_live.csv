@@ -815,6 +815,8 @@ game_id,date,team,opponent,result,phase,source
 401911052,2026-12-12,Miami (OH),High Point Panthers,L,regular,espn
 401916293,2026-12-12,Indiana,UCF Knights,W,regular,espn
 401917908,2026-12-12,Vanderbilt,West Georgia Wolves,W,regular,espn
+401918952,2026-12-12,Kentucky,Louisville Cardinals,W,regular,espn
+401918952,2026-12-12,Louisville,Kentucky Wildcats,L,regular,espn
 401920205,2026-12-12,VCU,Florida Atlantic Owls,W,regular,espn
 401920313,2026-12-12,Florida,Georgia Tech Yellow Jackets,W,regular,espn
 401920897,2026-12-12,Villanova,Wisconsin Badgers,W,regular,espn
