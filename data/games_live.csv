@@ -795,6 +795,8 @@ game_id,date,team,opponent,result,phase,source
 401924269,2026-12-10,Illinois State,Long Beach State Beach,W,regular,espn
 401925034,2026-12-10,McNeese,Southern Miss Golden Eagles,W,regular,espn
 401927394,2026-12-10,Howard,Loyola Chicago Ramblers,L,regular,espn
+401906856,2026-12-11,Purdue,Tennessee Volunteers,W,regular,espn
+401906856,2026-12-11,Tennessee,Purdue Boilermakers,L,regular,espn
 401918963,2026-12-11,NC State,UNC Greensboro Spartans,W,regular,espn
 401926798,2026-12-11,Liberty,Kentucky Christian Knights,W,regular,espn
 401927355,2026-12-11,Drake,North Carolina Central Eagles,W,regular,espn
