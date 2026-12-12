@@ -1,10 +1,10 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -2.5,N/A,N/A,Upcoming,0,0
-401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -13.5,N/A,N/A,Upcoming,0,0
+401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -1.5,N/A,N/A,Upcoming,0,0
+401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -14.5,N/A,N/A,Upcoming,0,0
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,FLA -24.5,N/A,N/A,Upcoming,0,0
 401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,VILL -3.5,N/A,N/A,Upcoming,0,0
 401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,HPU -8.5,N/A,N/A,Upcoming,0,0
-401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,VAN -42.5,N/A,N/A,Upcoming,0,0
+401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,VAN -41.5,N/A,N/A,Upcoming,0,0
 401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -28.5,N/A,N/A,Upcoming,0,0
 401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,MSU -28.5,N/A,N/A,Upcoming,0,0
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -6.5,N/A,N/A,Upcoming,0,0
@@ -26,7 +26,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911191,2026-12-13T00:00:00+00:00,South Florida Bulls,Dayton Flyers,Will,Max,Y,Y,DAY -2.5,N/A,N/A,Upcoming,0,0
 401919025,2026-12-13T00:00:00+00:00,UAB Blazers,Western Kentucky Hilltoppers,,Trevor,N,Y,WKU -7.5,N/A,N/A,Upcoming,0,0
 401921690,2026-12-13T00:00:00+00:00,Missouri Tigers,Nebraska Cornhuskers,Racz,Will,Y,Y,NEB -5.5,N/A,N/A,Upcoming,0,0
-401926118,2026-12-13T00:00:00+00:00,Samford Bulldogs,Presbyterian Blue Hose,Carson,,Y,N,SAM -1.5,N/A,N/A,Upcoming,0,0
+401926118,2026-12-13T00:00:00+00:00,Samford Bulldogs,Presbyterian Blue Hose,Carson,,Y,N,PRES -1.5,N/A,N/A,Upcoming,0,0
 401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,CONN -4.5,N/A,N/A,Upcoming,0,0
 401924747,2026-12-13T01:00:00+00:00,Yale Bulldogs,UC Santa Barbara Gauchos,Joe,Max,Y,Y,UCSB -7.5,N/A,N/A,Upcoming,0,0
 401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
