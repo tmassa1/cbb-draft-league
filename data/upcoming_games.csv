@@ -1,6 +1,6 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401918963,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,0,12
-401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Live,7,21
+401918963,2026-12-12T00:00:00+00:00,UNC Greensboro Spartans,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,4,20
+401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Live,10,28
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,DRKE -17.5,N/A,N/A,Upcoming,0,0
 401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,TENN -3.5,N/A,N/A,Upcoming,0,0
 401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,MEM -1.5,N/A,N/A,Upcoming,0,0
@@ -18,7 +18,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -7.5,N/A,N/A,Upcoming,0,0
 401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,ARIZ -25.5,N/A,N/A,Upcoming,0,0
 401920205,2026-12-12T19:30:00+00:00,VCU Rams,Florida Atlantic Owls,Trevor,,Y,N,VCU -10.5,N/A,N/A,Upcoming,0,0
-401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -3.5,N/A,N/A,Upcoming,0,0
+401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -4.5,N/A,N/A,Upcoming,0,0
 401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,SJU -4.5,N/A,N/A,Upcoming,0,0
 401918952,2026-12-12T21:00:00+00:00,Louisville Cardinals,Kentucky Wildcats,BFO,Jack,Y,Y,LOU -1.5,N/A,N/A,Upcoming,0,0
 401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,FUR -10.5,N/A,N/A,Upcoming,0,0
