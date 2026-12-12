@@ -8,7 +8,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -29.5,N/A,N/A,Upcoming,0,0
 401924813,2026-12-12T19:00:00+00:00,Merrimack Warriors,Michigan State Spartans,,Matt,N,Y,MSU -28.5,N/A,N/A,Upcoming,0,0
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,OKST -6.5,N/A,N/A,Upcoming,0,0
-401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,ARIZ -23.5,N/A,N/A,Upcoming,0,0
 401920205,2026-12-12T19:30:00+00:00,VCU Rams,Florida Atlantic Owls,Trevor,,Y,N,VCU -10.5,N/A,N/A,Upcoming,0,0
 401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,TA&M -5.5,N/A,N/A,Upcoming,0,0
 401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,SJU -3.5,N/A,N/A,Upcoming,0,0
@@ -31,7 +31,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401924747,2026-12-13T01:00:00+00:00,Yale Bulldogs,UC Santa Barbara Gauchos,Joe,Max,Y,Y,UCSB -7.5,N/A,N/A,Upcoming,0,0
 401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,CREI -1.5,N/A,N/A,Upcoming,0,0
-401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,NEV -13.5,N/A,N/A,Upcoming,0,0
+401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,NEV -14.5,N/A,N/A,Upcoming,0,0
 401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,USU -31.5,N/A,N/A,Upcoming,0,0
 401917570,2026-12-13T04:59:00+00:00,Santa Clara Broncos,Murray State Racers,Miles,Matt,Y,Y,MUR -3.5,N/A,N/A,Upcoming,0,0
 401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
