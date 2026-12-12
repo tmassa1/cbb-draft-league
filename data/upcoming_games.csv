@@ -3,10 +3,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,47,118
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Final,67,85
 401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,N/A,N/A,N/A,Final,63,90
-401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,74,72
+401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,78,75
 401909803,2026-12-12T01:30:00+00:00,Wichita State Shockers,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Final,69,75
-401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,23,29
-401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,26,30
+401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,26,36
+401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,28,32
 401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -1.5,N/A,N/A,Upcoming,0,0
 401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -13.5,N/A,N/A,Upcoming,0,0
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,FLA -23.5,N/A,N/A,Upcoming,0,0
@@ -40,7 +40,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,GONZ -1.5,N/A,N/A,Upcoming,0,0
 401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,NEV -13.5,N/A,N/A,Upcoming,0,0
-401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,USU -31.5,N/A,N/A,Upcoming,0,0
 401917570,2026-12-13T04:59:00+00:00,Santa Clara Broncos,Murray State Racers,Miles,Matt,Y,Y,MUR -3.5,N/A,N/A,Upcoming,0,0
 401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920386,2026-12-13T18:00:00+00:00,Radford Highlanders,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
