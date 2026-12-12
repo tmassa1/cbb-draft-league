@@ -3,10 +3,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926798,2026-12-12T00:00:00+00:00,Kentucky Christian Knights,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,47,118
 401927355,2026-12-12T00:30:00+00:00,North Carolina Central Eagles,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Final,67,85
 401906856,2026-12-12T01:00:00+00:00,Tennessee Volunteers,Purdue Boilermakers,Carson,Sam,Y,Y,N/A,N/A,N/A,Final,63,90
-401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,80,76
+401911402,2026-12-12T01:00:00+00:00,Grand Canyon Lopes,Memphis Tigers,Racz,Sam,Y,Y,N/A,N/A,N/A,Live,80,78
 401909803,2026-12-12T01:30:00+00:00,Wichita State Shockers,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Final,69,75
-401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,28,38
-401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,34,36
+401925883,2026-12-12T03:00:00+00:00,Montana State Bobcats,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,28,44
+401927391,2026-12-12T03:00:00+00:00,Northern Iowa Panthers,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,36,37
 401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,GTWN -1.5,N/A,N/A,Upcoming,0,0
 401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,IU -13.5,N/A,N/A,Upcoming,0,0
 401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,FLA -23.5,N/A,N/A,Upcoming,0,0
