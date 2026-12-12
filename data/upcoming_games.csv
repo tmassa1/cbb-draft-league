@@ -10,14 +10,14 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906811,2026-12-12T19:30:00+00:00,Oklahoma State Cowboys,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Final,75,79
 401909746,2026-12-12T19:30:00+00:00,Tennessee Tech Golden Eagles,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Final,101,132
 401920205,2026-12-12T19:30:00+00:00,VCU Rams,Florida Atlantic Owls,Trevor,,Y,N,N/A,N/A,N/A,Final,82,71
-401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,N/A,N/A,N/A,Live,89,94
-401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,N/A,N/A,N/A,Live,68,75
-401918952,2026-12-12T21:00:00+00:00,Louisville Cardinals,Kentucky Wildcats,BFO,Jack,Y,Y,N/A,N/A,N/A,Live,47,45
-401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,51,64
-401920162,2026-12-12T21:30:00+00:00,Cal State Fullerton Titans,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,18,53
-401921889,2026-12-12T21:30:00+00:00,Northwestern Wildcats,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Live,33,43
-401921035,2026-12-12T22:00:00+00:00,UNC Wilmington Seahawks,Georgia Southern Eagles,Racz,,Y,N,N/A,N/A,N/A,Live,21,18
-401926109,2026-12-12T22:00:00+00:00,East Tennessee State Buccaneers,Jacksonville State Gamecocks,Carson,,Y,N,N/A,N/A,N/A,Live,15,12
+401909701,2026-12-12T20:00:00+00:00,Florida State Seminoles,Texas A&M Aggies,Joe,,Y,N,N/A,N/A,N/A,Final,90,95
+401906765,2026-12-12T20:30:00+00:00,St. John's Red Storm,Alabama Crimson Tide,Miles,Trevor,Y,Y,N/A,N/A,N/A,Live,70,80
+401918952,2026-12-12T21:00:00+00:00,Louisville Cardinals,Kentucky Wildcats,BFO,Jack,Y,Y,N/A,N/A,N/A,Live,49,47
+401921162,2026-12-12T21:00:00+00:00,North Carolina A&T Aggies,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,54,64
+401920162,2026-12-12T21:30:00+00:00,Cal State Fullerton Titans,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,22,57
+401921889,2026-12-12T21:30:00+00:00,Northwestern Wildcats,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Live,33,44
+401921035,2026-12-12T22:00:00+00:00,UNC Wilmington Seahawks,Georgia Southern Eagles,Racz,,Y,N,N/A,N/A,N/A,Live,24,18
+401926109,2026-12-12T22:00:00+00:00,East Tennessee State Buccaneers,Jacksonville State Gamecocks,Carson,,Y,N,N/A,N/A,N/A,Live,20,14
 401906872,2026-12-12T22:30:00+00:00,Miami Hurricanes,Texas Longhorns,Aaron,Jack,Y,Y,MIA -1.5,N/A,N/A,Upcoming,0,0
 401909549,2026-12-12T23:00:00+00:00,Florida International Panthers,Xavier Musketeers,,Jack,N,Y,XAV -24.5,N/A,N/A,Upcoming,0,0
 401906797,2026-12-12T23:30:00+00:00,Mississippi State Bulldogs,Marquette Golden Eagles,,Matt,N,Y,MARQ -8.5,N/A,N/A,Upcoming,0,0
@@ -41,12 +41,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921705,2026-12-13T20:30:00+00:00,LSU Tigers,Houston Cougars,,Trevor,N,Y,HOU -11.5,N/A,N/A,Upcoming,0,0
 401920698,2026-12-13T21:00:00+00:00,Northeastern Huskies,Vermont Catamounts,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920801,2026-12-13T21:00:00+00:00,Alabama State Hornets,Auburn Tigers,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401927376,2026-12-13T22:00:00+00:00,North Dakota State Bison,Illinois State Redbirds,Sam,Aaron,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401927376,2026-12-13T22:00:00+00:00,North Dakota State Bison,Illinois State Redbirds,Sam,Aaron,Y,Y,ILST -11.5,N/A,N/A,Upcoming,0,0
 401929360,2026-12-13T22:00:00+00:00,UT Arlington Mavericks,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909779,2026-12-13T23:00:00+00:00,North Carolina Central Eagles,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401920729,2026-12-13T23:00:00+00:00,Western Illinois Leathernecks,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401920729,2026-12-13T23:00:00+00:00,Western Illinois Leathernecks,Iowa Hawkeyes,,BFO,N,Y,IOWA -33.5,N/A,N/A,Upcoming,0,0
 401917571,2026-12-14T00:00:00+00:00,Loyola Marymount Lions,McNeese Cowboys,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401921890,2026-12-14T01:00:00+00:00,UCLA Bruins,Washington Huskies,Justin,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401921890,2026-12-14T01:00:00+00:00,UCLA Bruins,Washington Huskies,Justin,,Y,N,UCLA -7.5,N/A,N/A,Upcoming,0,0
 401921750,2026-12-15T00:00:00+00:00,Stetson Hatters,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926860,2026-12-15T00:00:00+00:00,Towson Tigers,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401919036,2026-12-15T00:30:00+00:00,Cameron Aggies,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
