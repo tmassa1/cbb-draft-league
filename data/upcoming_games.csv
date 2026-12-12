@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,N/A,N/A,N/A,Live,69,65
-401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,69,69
-401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,53,70
-401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,N/A,N/A,N/A,Live,48,54
+401909520,2026-12-12T17:00:00+00:00,North Carolina Tar Heels,Georgetown Hoyas,Max,,Y,N,N/A,N/A,N/A,Live,71,65
+401916293,2026-12-12T17:00:00+00:00,UCF Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,74,73
+401920313,2026-12-12T17:00:00+00:00,Georgia Tech Yellow Jackets,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,60,76
+401920897,2026-12-12T17:00:00+00:00,Wisconsin Badgers,Villanova Wildcats,Joe,Joe,Y,Y,N/A,N/A,N/A,Live,52,54
 401911052,2026-12-12T18:00:00+00:00,Miami (OH) RedHawks,High Point Panthers,BFO,Max,Y,Y,N/A,N/A,N/A,Live,40,42
 401917908,2026-12-12T19:00:00+00:00,West Georgia Wolves,Vanderbilt Commodores,,BFO,N,Y,VAN -40.5,N/A,N/A,Upcoming,0,0
 401921888,2026-12-12T19:00:00+00:00,Penn State Nittany Lions,Illinois Fighting Illini,,Aaron,N,Y,ILL -27.5,N/A,N/A,Upcoming,0,0
