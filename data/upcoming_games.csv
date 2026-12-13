@@ -1,5 +1,5 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,N/A,N/A,N/A,Live,13,16
+401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,N/A,N/A,N/A,Live,14,22
 401920386,2026-12-13T18:00:00+00:00,Radford Highlanders,Virginia Tech Hokies,,BFO,N,Y,VT -19.5,N/A,N/A,Upcoming,0,0
 401921136,2026-12-13T19:00:00+00:00,USC Trojans,Texas Tech Red Raiders,Max,Matt,Y,Y,TTU -6.5,N/A,N/A,Upcoming,0,0
 401928837,2026-12-13T19:00:00+00:00,Frostburg State Bobcats,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -10,7 +10,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401929360,2026-12-13T22:00:00+00:00,UT Arlington Mavericks,Arkansas Razorbacks,,Carson,N,Y,ARK -24.5,N/A,N/A,Upcoming,0,0
 401909779,2026-12-13T23:00:00+00:00,North Carolina Central Eagles,Iowa State Cyclones,,Justin,N,Y,ISU -40.5,N/A,N/A,Upcoming,0,0
 401920729,2026-12-13T23:00:00+00:00,Western Illinois Leathernecks,Iowa Hawkeyes,,BFO,N,Y,IOWA -32.5,N/A,N/A,Upcoming,0,0
-401917571,2026-12-14T00:00:00+00:00,Loyola Marymount Lions,McNeese Cowboys,,Aaron,N,Y,MCN -3.5,N/A,N/A,Upcoming,0,0
+401917571,2026-12-14T00:00:00+00:00,Loyola Marymount Lions,McNeese Cowboys,,Aaron,N,Y,MCN -4.5,N/A,N/A,Upcoming,0,0
 401921890,2026-12-14T01:00:00+00:00,UCLA Bruins,Washington Huskies,Justin,,Y,N,UCLA -9.5,N/A,N/A,Upcoming,0,0
 401921750,2026-12-15T00:00:00+00:00,Stetson Hatters,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926860,2026-12-15T00:00:00+00:00,Towson Tigers,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
