@@ -834,6 +834,8 @@ game_id,date,team,opponent,result,phase,source
 401920897,2026-12-12,Wisconsin,Villanova Wildcats,L,regular,espn
 401921035,2026-12-12,UNC Wilmington,Georgia Southern Eagles,W,regular,espn
 401921162,2026-12-12,Furman,North Carolina A&T Aggies,W,regular,espn
+401921690,2026-12-12,Missouri,Nebraska Cornhuskers,L,regular,espn
+401921690,2026-12-12,Nebraska,Missouri Tigers,W,regular,espn
 401921888,2026-12-12,Illinois,Penn State Nittany Lions,W,regular,espn
 401921889,2026-12-12,Michigan,Northwestern Wildcats,W,regular,espn
 401924813,2026-12-12,Michigan State,Merrimack Warriors,W,regular,espn
