@@ -818,7 +818,11 @@ game_id,date,team,opponent,result,phase,source
 401909746,2026-12-12,Arizona,Tennessee Tech Golden Eagles,W,regular,espn
 401911052,2026-12-12,High Point,Miami (OH) RedHawks,W,regular,espn
 401911052,2026-12-12,Miami (OH),High Point Panthers,L,regular,espn
+401911191,2026-12-12,Dayton,South Florida Bulls,L,regular,espn
+401911191,2026-12-12,South Florida,Dayton Flyers,W,regular,espn
 401916293,2026-12-12,Indiana,UCF Knights,W,regular,espn
+401917568,2026-12-12,New Mexico,Saint Mary's Gaels,W,regular,espn
+401917568,2026-12-12,Saint Mary's,New Mexico Lobos,L,regular,espn
 401917908,2026-12-12,Vanderbilt,West Georgia Wolves,W,regular,espn
 401918952,2026-12-12,Kentucky,Louisville Cardinals,W,regular,espn
 401918952,2026-12-12,Louisville,Kentucky Wildcats,L,regular,espn
