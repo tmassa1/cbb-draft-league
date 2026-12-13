@@ -27,12 +27,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919025,2026-12-13T00:00:00+00:00,UAB Blazers,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Final,68,89
 401921690,2026-12-13T00:00:00+00:00,Missouri Tigers,Nebraska Cornhuskers,Racz,Will,Y,Y,N/A,N/A,N/A,Final,75,83
 401926118,2026-12-13T00:00:00+00:00,Samford Bulldogs,Presbyterian Blue Hose,Carson,,Y,N,N/A,N/A,N/A,Final,57,73
-401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,N/A,N/A,N/A,Live,60,67
+401909792,2026-12-13T01:00:00+00:00,Kansas Jayhawks,UConn Huskies,Miles,Max,Y,Y,N/A,N/A,N/A,Live,63,71
 401924747,2026-12-13T01:00:00+00:00,Yale Bulldogs,UC Santa Barbara Gauchos,Joe,Max,Y,Y,N/A,N/A,N/A,Final,51,60
-401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Live,22,52
+401920374,2026-12-13T02:00:00+00:00,Stanton Elks,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Live,22,54
 401909498,2026-12-13T03:00:00+00:00,Gonzaga Bulldogs,Creighton Bluejays,Jack,,Y,N,CREI -1.5,N/A,N/A,Upcoming,0,0
-401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,NEV -15.5,N/A,N/A,Upcoming,0,0
-401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,USU -32.5,N/A,N/A,Upcoming,0,0
+401911462,2026-12-13T03:00:00+00:00,Sam Houston Bearkats,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,2,3
+401925714,2026-12-13T03:00:00+00:00,Winthrop Eagles,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,3,8
 401917570,2026-12-13T04:59:00+00:00,Santa Clara Broncos,Murray State Racers,Miles,Matt,Y,Y,MUR -3.5,N/A,N/A,Upcoming,0,0
 401920432,2026-12-13T17:00:00+00:00,Western Carolina Catamounts,Virginia Cavaliers,,Justin,N,Y,UVA -28.5,N/A,N/A,Upcoming,0,0
 401920386,2026-12-13T18:00:00+00:00,Radford Highlanders,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
