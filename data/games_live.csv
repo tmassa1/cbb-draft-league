@@ -816,6 +816,8 @@ game_id,date,team,opponent,result,phase,source
 401909549,2026-12-12,Xavier,Florida International Panthers,W,regular,espn
 401909701,2026-12-12,Florida State,Texas A&M Aggies,L,regular,espn
 401909746,2026-12-12,Arizona,Tennessee Tech Golden Eagles,W,regular,espn
+401909792,2026-12-12,Kansas,UConn Huskies,L,regular,espn
+401909792,2026-12-12,UConn,Kansas Jayhawks,W,regular,espn
 401911052,2026-12-12,High Point,Miami (OH) RedHawks,W,regular,espn
 401911052,2026-12-12,Miami (OH),High Point Panthers,L,regular,espn
 401911191,2026-12-12,Dayton,South Florida Bulls,L,regular,espn
