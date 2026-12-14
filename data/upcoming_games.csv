@@ -10,7 +10,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401912713,2026-12-16T00:00:00+00:00,North Carolina Tar Heels,NC State Wolfpack,Max,Matt,Y,Y,UNC -1.5,N/A,N/A,Upcoming,0,0
 401920206,2026-12-16T00:00:00+00:00,Central Connecticut Blue Devils,VCU Rams,,Trevor,N,Y,VCU -27.5,N/A,N/A,Upcoming,0,0
 401920418,2026-12-16T00:00:00+00:00,North Carolina Central Eagles,High Point Panthers,,Max,N,Y,HPU -31.5,N/A,N/A,Upcoming,0,0
-401920689,2026-12-16T00:00:00+00:00,Delaware State Hornets,UConn Huskies,,Max,N,Y,CONN -42.5,N/A,N/A,Upcoming,0,0
+401920689,2026-12-16T00:00:00+00:00,Delaware State Hornets,UConn Huskies,,Max,N,Y,CONN -41.5,N/A,N/A,Upcoming,0,0
 401926110,2026-12-16T00:00:00+00:00,Northern Kentucky Norse,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -6.5,N/A,N/A,Upcoming,0,0
 401921137,2026-12-16T00:30:00+00:00,Incarnate Word Cardinals,Texas Tech Red Raiders,,Matt,N,Y,TTU -35.5,N/A,N/A,Upcoming,0,0
 401911258,2026-12-16T01:00:00+00:00,Florida A&M Rattlers,Saint Louis Billikens,,Will,N,Y,SLU -39.5,N/A,N/A,Upcoming,0,0
@@ -92,7 +92,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401930158,2026-12-21T02:00:00+00:00,Howard Bison,UTEP Miners,Jack,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401921726,2026-12-21T18:00:00+00:00,South Carolina Upstate Spartans,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401909757,2026-12-21T20:00:00+00:00,Ozarks (AR) Eagles,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401909757,2026-12-21T20:00:00+00:00,Ozarks (MO) Bobcats,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401925735,2026-12-21T21:00:00+00:00,Detroit Mercy Titans,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401917583,2026-12-21T22:00:00+00:00,Santa Clara Broncos,Boise State Broncos,Miles,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401921829,2026-12-21T22:00:00+00:00,Milwaukee Panthers,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
