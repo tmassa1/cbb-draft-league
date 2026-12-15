@@ -867,5 +867,7 @@ game_id,date,team,opponent,result,phase,source
 401928837,2026-12-13,Akron,Frostburg State Bobcats,W,regular,espn
 401929360,2026-12-13,Arkansas,UT Arlington Mavericks,W,regular,espn
 401919036,2026-12-14,Wichita State,Cameron Aggies,W,regular,espn
+401920764,2026-12-14,Belmont,Charleston Cougars,W,regular,espn
+401920764,2026-12-14,Charleston,Belmont Bruins,L,regular,espn
 401921750,2026-12-14,Cincinnati,Stetson Hatters,W,regular,espn
 401926860,2026-12-14,Howard,Towson Tigers,L,regular,espn
