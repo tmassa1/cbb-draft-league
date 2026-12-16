@@ -2,18 +2,18 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926119,2026-12-15T17:00:00+00:00,Bryan Lions,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Final,51,86
 401909570,2026-12-16T00:00:00+00:00,Campbell Fighting Camels,Duke Blue Devils,,Racz,N,Y,N/A,N/A,N/A,Final,69,80
 401911192,2026-12-16T00:00:00+00:00,UT Rio Grande Valley Vaqueros,Dayton Flyers,,Max,N,Y,N/A,N/A,N/A,Final,55,67
-401912713,2026-12-16T00:00:00+00:00,North Carolina Tar Heels,NC State Wolfpack,Max,Matt,Y,Y,N/A,N/A,N/A,Live,86,84
+401912713,2026-12-16T00:00:00+00:00,North Carolina Tar Heels,NC State Wolfpack,Max,Matt,Y,Y,N/A,N/A,N/A,Final,86,84
 401920206,2026-12-16T00:00:00+00:00,Central Connecticut Blue Devils,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Final,38,67
 401920418,2026-12-16T00:00:00+00:00,North Carolina Central Eagles,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Final,58,86
 401920689,2026-12-16T00:00:00+00:00,Delaware State Hornets,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Final,54,97
 401926110,2026-12-16T00:00:00+00:00,Northern Kentucky Norse,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Final,66,84
-401921137,2026-12-16T00:30:00+00:00,Incarnate Word Cardinals,Texas Tech Red Raiders,,Matt,N,Y,N/A,N/A,N/A,Live,33,75
-401911258,2026-12-16T01:00:00+00:00,Florida A&M Rattlers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,36,56
-401920375,2026-12-16T01:00:00+00:00,UC San Diego Tritons,St. Thomas Tommies,Justin,,Y,N,N/A,N/A,N/A,Live,32,49
-401920802,2026-12-16T01:00:00+00:00,Auburn Tigers,Middle Tennessee Blue Raiders,Trevor,,Y,N,N/A,N/A,N/A,Live,63,44
-401922511,2026-12-16T01:00:00+00:00,Drake Bulldogs,Evansville Purple Aces,Miles,,Y,N,N/A,N/A,N/A,Live,47,47
-401921744,2026-12-16T02:00:00+00:00,Weber State Wildcats,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,9,23
-401924900,2026-12-16T02:00:00+00:00,Mercer Bears,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Live,10,13
+401921137,2026-12-16T00:30:00+00:00,Incarnate Word Cardinals,Texas Tech Red Raiders,,Matt,N,Y,N/A,N/A,N/A,Final,35,79
+401911258,2026-12-16T01:00:00+00:00,Florida A&M Rattlers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,39,61
+401920375,2026-12-16T01:00:00+00:00,UC San Diego Tritons,St. Thomas Tommies,Justin,,Y,N,N/A,N/A,N/A,Live,36,53
+401920802,2026-12-16T01:00:00+00:00,Auburn Tigers,Middle Tennessee Blue Raiders,Trevor,,Y,N,N/A,N/A,N/A,Live,68,46
+401922511,2026-12-16T01:00:00+00:00,Drake Bulldogs,Evansville Purple Aces,Miles,,Y,N,N/A,N/A,N/A,Live,52,50
+401921744,2026-12-16T02:00:00+00:00,Weber State Wildcats,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,14,24
+401924900,2026-12-16T02:00:00+00:00,Mercer Bears,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Live,13,13
 401911053,2026-12-16T23:30:00+00:00,Akron Zips,Buffalo Bulls,Matt,,Y,N,AKR -4.5,N/A,N/A,Upcoming,0,0
 401926115,2026-12-16T23:30:00+00:00,Tennessee Wesleyan Bulldogs,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401906766,2026-12-17T00:00:00+00:00,Alabama Crimson Tide,South Florida Bulls,Trevor,Will,Y,Y,ALA -6.5,N/A,N/A,Upcoming,0,0
