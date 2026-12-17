@@ -4,11 +4,11 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906766,2026-12-17T00:00:00+00:00,Alabama Crimson Tide,South Florida Bulls,Trevor,Will,Y,Y,N/A,N/A,N/A,Final,102,91
 401909702,2026-12-17T00:00:00+00:00,Jacksonville Dolphins,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Final,71,84
 401911055,2026-12-17T00:00:00+00:00,Miami (OH) RedHawks,Bowling Green Falcons,BFO,,Y,N,N/A,N/A,N/A,Final,86,83
-401921725,2026-12-17T00:00:00+00:00,Alcorn State Braves,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Live,51,112
-401920713,2026-12-17T00:30:00+00:00,Lipscomb Bisons,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,66,84
-401906857,2026-12-17T01:00:00+00:00,Morehead State Eagles,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,21,57
-401918953,2026-12-17T02:00:00+00:00,Long Island University Sharks,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Live,5,6
-401906873,2026-12-17T02:10:00+00:00,Memphis Tigers,Texas Longhorns,Sam,Jack,Y,Y,N/A,N/A,N/A,Live,3,3
+401921725,2026-12-17T00:00:00+00:00,Alcorn State Braves,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Final,56,119
+401920713,2026-12-17T00:30:00+00:00,Lipscomb Bisons,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,71,88
+401906857,2026-12-17T01:00:00+00:00,Morehead State Eagles,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,26,64
+401918953,2026-12-17T02:00:00+00:00,Long Island University Sharks,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Live,12,15
+401906873,2026-12-17T02:10:00+00:00,Memphis Tigers,Texas Longhorns,Sam,Jack,Y,Y,N/A,N/A,N/A,Live,13,11
 401922513,2026-12-17T23:00:00+00:00,Illinois State Redbirds,Murray State Racers,Aaron,Matt,Y,Y,MUR -9.5,N/A,N/A,Upcoming,0,0
 401920927,2026-12-18T00:00:00+00:00,Mount St. Mary's Mountaineers,Nebraska Cornhuskers,,Will,N,Y,NEB -34.5,N/A,N/A,Upcoming,0,0
 401925634,2026-12-18T00:00:00+00:00,Coppin State Eagles,Liberty Flames,,Will,N,Y,LIB -21.5,N/A,N/A,Upcoming,0,0
