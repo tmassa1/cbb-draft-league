@@ -1,11 +1,11 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401911053,2026-12-16T23:30:00+00:00,Akron Zips,Buffalo Bulls,Matt,,Y,N,N/A,N/A,N/A,Final,85,73
 401926115,2026-12-16T23:30:00+00:00,Tennessee Wesleyan Bulldogs,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Final,67,106
-401906766,2026-12-17T00:00:00+00:00,Alabama Crimson Tide,South Florida Bulls,Trevor,Will,Y,Y,N/A,N/A,N/A,Live,88,82
-401909702,2026-12-17T00:00:00+00:00,Jacksonville Dolphins,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,61,72
-401911055,2026-12-17T00:00:00+00:00,Miami (OH) RedHawks,Bowling Green Falcons,BFO,,Y,N,N/A,N/A,N/A,Live,76,75
-401921725,2026-12-17T00:00:00+00:00,Alcorn State Braves,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Live,41,90
-401920713,2026-12-17T00:30:00+00:00,Lipscomb Bisons,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,54,70
+401906766,2026-12-17T00:00:00+00:00,Alabama Crimson Tide,South Florida Bulls,Trevor,Will,Y,Y,N/A,N/A,N/A,Live,92,83
+401909702,2026-12-17T00:00:00+00:00,Jacksonville Dolphins,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,64,74
+401911055,2026-12-17T00:00:00+00:00,Miami (OH) RedHawks,Bowling Green Falcons,BFO,,Y,N,N/A,N/A,N/A,Live,80,77
+401921725,2026-12-17T00:00:00+00:00,Alcorn State Braves,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Live,41,95
+401920713,2026-12-17T00:30:00+00:00,Lipscomb Bisons,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,58,72
 401906857,2026-12-17T01:00:00+00:00,Morehead State Eagles,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,16,47
 401918953,2026-12-17T02:00:00+00:00,Long Island University Sharks,Louisville Cardinals,,BFO,N,Y,LOU -34.5,N/A,N/A,Upcoming,0,0
 401906873,2026-12-17T02:10:00+00:00,Memphis Tigers,Texas Longhorns,Sam,Jack,Y,Y,TEX -16.5,N/A,N/A,Upcoming,0,0
