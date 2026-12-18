@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,70,89
-401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,35,68
+401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,74,91
+401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,36,70
 401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Live,20,46
-401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,16,14
+401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,18,16
 401920562,2026-12-19T00:00:00+00:00,Northern Colorado Bears,Charleston Cougars,,Miles,N,Y,COFC -12.5,N/A,N/A,Upcoming,0,0
 401925777,2026-12-19T00:00:00+00:00,Drake Bulldogs,Davidson Wildcats,Miles,,Y,N,DAV -3.5,N/A,N/A,Upcoming,0,0
 401919037,2026-12-19T00:30:00+00:00,South Carolina State Bulldogs,Wichita State Shockers,,Will,N,Y,WICH -24.5,N/A,N/A,Upcoming,0,0
@@ -13,9 +13,9 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917577,2026-12-19T03:00:00+00:00,Iona Gaels,Saint Mary's Gaels,,Jack,N,Y,SMC -21.5,N/A,N/A,Upcoming,0,0
 401929626,2026-12-19T03:00:00+00:00,New Mexico Lobos,UC Irvine Anteaters,Joe,Trevor,Y,Y,UNM -4.5,N/A,N/A,Upcoming,0,0
 401909793,2026-12-19T17:00:00+00:00,Kansas Jayhawks,Ohio State Buckeyes,Miles,,Y,N,KU -7.5,N/A,N/A,Upcoming,0,0
-401911058,2026-12-19T18:00:00+00:00,Ball State Cardinals,Miami (OH) RedHawks,,BFO,N,Y,M-OH -11.5,N/A,N/A,Upcoming,0,0
-401921189,2026-12-19T18:00:00+00:00,Monmouth Hawks,Pennsylvania Quakers,,Aaron,N,Y,PENN -8.5,N/A,N/A,Upcoming,0,0
-401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,MUR -15.5,N/A,N/A,Upcoming,0,0
+401911058,2026-12-19T18:00:00+00:00,Ball State Cardinals,Miami (OH) RedHawks,,BFO,N,Y,M-OH -12.5,N/A,N/A,Upcoming,0,0
+401921189,2026-12-19T18:00:00+00:00,Monmouth Hawks,Pennsylvania Quakers,,Aaron,N,Y,PENN -9.5,N/A,N/A,Upcoming,0,0
+401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,MUR -16.5,N/A,N/A,Upcoming,0,0
 401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,LOU -23.5,N/A,N/A,Upcoming,0,0
 401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,AKR -8.5,N/A,N/A,Upcoming,0,0
 401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,USF -9.5,N/A,N/A,Upcoming,0,0
