@@ -901,3 +901,5 @@ game_id,date,team,opponent,result,phase,source
 401920713,2026-12-16,Western Kentucky,Lipscomb Bisons,W,regular,espn
 401921725,2026-12-16,Miami (FL),Alcorn State Braves,W,regular,espn
 401926115,2026-12-16,Furman,Tennessee Wesleyan Bulldogs,W,regular,espn
+401922513,2026-12-17,Illinois State,Murray State Racers,L,regular,espn
+401922513,2026-12-17,Murray State,Illinois State Redbirds,W,regular,espn
