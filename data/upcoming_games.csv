@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Final,83,96
-401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,48,84
-401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Live,20,46
-401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,25,21
+401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,55,86
+401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Live,27,57
+401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,27,27
 401920562,2026-12-19T00:00:00+00:00,Northern Colorado Bears,Charleston Cougars,,Miles,N,Y,COFC -12.5,N/A,N/A,Upcoming,0,0
 401925777,2026-12-19T00:00:00+00:00,Drake Bulldogs,Davidson Wildcats,Miles,,Y,N,DAV -3.5,N/A,N/A,Upcoming,0,0
 401919037,2026-12-19T00:30:00+00:00,South Carolina State Bulldogs,Wichita State Shockers,,Will,N,Y,WICH -24.5,N/A,N/A,Upcoming,0,0
@@ -22,7 +22,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401912714,2026-12-19T19:30:00+00:00,North Carolina Tar Heels,Kentucky Wildcats,Max,Jack,Y,Y,UNC -1.5,N/A,N/A,Upcoming,0,0
 401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,VCU -1.5,N/A,N/A,Upcoming,0,0
-401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -9.5,N/A,N/A,Upcoming,0,0
+401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -8.5,N/A,N/A,Upcoming,0,0
 401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,FUR -6.5,N/A,N/A,Upcoming,0,0
 401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,AUB -6.5,N/A,N/A,Upcoming,0,0
 401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
