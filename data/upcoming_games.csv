@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,61,87
-401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,27,59
-401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Live,18,46
-401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,14,11
+401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,70,89
+401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Live,35,68
+401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Live,20,46
+401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,16,14
 401920562,2026-12-19T00:00:00+00:00,Northern Colorado Bears,Charleston Cougars,,Miles,N,Y,COFC -12.5,N/A,N/A,Upcoming,0,0
 401925777,2026-12-19T00:00:00+00:00,Drake Bulldogs,Davidson Wildcats,Miles,,Y,N,DAV -3.5,N/A,N/A,Upcoming,0,0
 401919037,2026-12-19T00:30:00+00:00,South Carolina State Bulldogs,Wichita State Shockers,,Will,N,Y,WICH -24.5,N/A,N/A,Upcoming,0,0
@@ -33,7 +33,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911829,2026-12-19T22:00:00+00:00,Wofford Terriers,Samford Bulldogs,,Carson,N,Y,SAM -4.5,N/A,N/A,Upcoming,0,0
 401921675,2026-12-19T22:00:00+00:00,Gonzaga Bulldogs,Michigan State Spartans,Jack,Matt,Y,Y,MSU -1.5,N/A,N/A,Upcoming,0,0
 401909768,2026-12-19T22:30:00+00:00,Colorado Buffaloes,Purdue Boilermakers,,Sam,N,Y,PUR -5.5,N/A,N/A,Upcoming,0,0
-401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,DAY -1.5,N/A,N/A,Upcoming,0,0
+401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,LIB -1.5,N/A,N/A,Upcoming,0,0
 401909747,2026-12-19T23:30:00+00:00,Arkansas Razorbacks,Arizona Wildcats,Carson,Will,Y,Y,ARIZ -7.5,N/A,N/A,Upcoming,0,0
 401920573,2026-12-19T23:30:00+00:00,Xavier Musketeers,Marquette Golden Eagles,Jack,Matt,Y,Y,MARQ -7.5,N/A,N/A,Upcoming,0,0
 401918964,2026-12-20T00:00:00+00:00,NC State Wolfpack,Ole Miss Rebels,Matt,,Y,N,MISS -5.5,N/A,N/A,Upcoming,0,0
