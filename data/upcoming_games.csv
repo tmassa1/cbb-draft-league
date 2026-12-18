@@ -15,9 +15,9 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909793,2026-12-19T17:00:00+00:00,Kansas Jayhawks,Ohio State Buckeyes,Miles,,Y,N,KU -7.5,N/A,N/A,Upcoming,0,0
 401911058,2026-12-19T18:00:00+00:00,Ball State Cardinals,Miami (OH) RedHawks,,BFO,N,Y,M-OH -11.5,N/A,N/A,Upcoming,0,0
 401921189,2026-12-19T18:00:00+00:00,Monmouth Hawks,Pennsylvania Quakers,,Aaron,N,Y,PENN -8.5,N/A,N/A,Upcoming,0,0
-401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,MUR -15.5,N/A,N/A,Upcoming,0,0
+401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,LOU -23.5,N/A,N/A,Upcoming,0,0
+401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,AKR -8.5,N/A,N/A,Upcoming,0,0
 401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401912714,2026-12-19T19:30:00+00:00,North Carolina Tar Heels,Kentucky Wildcats,Max,Jack,Y,Y,UK -1.5,N/A,N/A,Upcoming,0,0
