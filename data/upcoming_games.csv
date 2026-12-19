@@ -3,12 +3,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911058,2026-12-19T18:00:00+00:00,Ball State Cardinals,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Final,54,85
 401921189,2026-12-19T18:00:00+00:00,Monmouth Hawks,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Final,59,73
 401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,N/A,N/A,N/A,Final,99,72
-401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Live,48,52
-401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Live,50,60
-401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,55,58
-401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Live,35,65
-401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Live,27,33
-401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Live,25,24
+401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Live,51,54
+401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Live,57,66
+401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,59,62
+401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Live,39,67
+401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Live,37,38
+401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Live,31,31
 401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -9.5,N/A,N/A,Upcoming,0,0
 401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,FUR -4.5,N/A,N/A,Upcoming,0,0
 401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,AUB -6.5,N/A,N/A,Upcoming,0,0
