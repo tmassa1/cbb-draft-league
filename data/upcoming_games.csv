@@ -9,16 +9,16 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Final,64,92
 401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Final,105,74
 401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Final,86,90
-401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,43,47
-401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,36,56
-401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,N/A,N/A,N/A,Live,49,31
-401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,43,83
-401920407,2026-12-19T21:30:00+00:00,Virginia Tech Hokies,UCF Knights,BFO,,Y,N,N/A,N/A,N/A,Live,29,29
+401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,46,49
+401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,38,58
+401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,N/A,N/A,N/A,Live,52,37
+401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,47,88
+401920407,2026-12-19T21:30:00+00:00,Virginia Tech Hokies,UCF Knights,BFO,,Y,N,N/A,N/A,N/A,Live,31,32
 401920883,2026-12-19T21:30:00+00:00,Jacksonville Dolphins,USC Trojans,,Max,N,Y,N/A,N/A,N/A,Live,23,45
 401924862,2026-12-19T21:30:00+00:00,Quinnipiac Bobcats,UCLA Bruins,,Justin,N,Y,N/A,N/A,N/A,Live,20,54
 401925035,2026-12-19T21:30:00+00:00,McNeese Cowboys,Northwestern State Demons,Aaron,,Y,N,N/A,N/A,N/A,Live,33,36
-401911829,2026-12-19T22:00:00+00:00,Wofford Terriers,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Live,21,21
-401921675,2026-12-19T22:00:00+00:00,Gonzaga Bulldogs,Michigan State Spartans,Jack,Matt,Y,Y,N/A,N/A,N/A,Live,13,7
+401911829,2026-12-19T22:00:00+00:00,Wofford Terriers,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Live,24,32
+401921675,2026-12-19T22:00:00+00:00,Gonzaga Bulldogs,Michigan State Spartans,Jack,Matt,Y,Y,N/A,N/A,N/A,Live,18,7
 401909768,2026-12-19T22:30:00+00:00,Colorado Buffaloes,Purdue Boilermakers,,Sam,N,Y,PUR -6.5,N/A,N/A,Upcoming,0,0
 401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,LIB -1.5,N/A,N/A,Upcoming,0,0
 401909747,2026-12-19T23:30:00+00:00,Arkansas Razorbacks,Arizona Wildcats,Carson,Will,Y,Y,ARIZ -6.5,N/A,N/A,Upcoming,0,0
@@ -34,10 +34,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,CONN -2.5,N/A,N/A,Upcoming,0,0
+401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,CONN -1.5,N/A,N/A,Upcoming,0,0
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,ILL -19.5,N/A,N/A,Upcoming,0,0
+401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,ILL -20.5,N/A,N/A,Upcoming,0,0
 401911236,2026-12-21T01:30:00+00:00,Nevada Wolf Pack,Loyola Chicago Ramblers,Justin,,Y,N,NEV -8.5,N/A,N/A,Upcoming,0,0
 401930158,2026-12-21T02:00:00+00:00,Howard Bison,UTEP Miners,Jack,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
