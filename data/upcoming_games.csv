@@ -4,15 +4,15 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921189,2026-12-19T18:00:00+00:00,Monmouth Hawks,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Final,59,73
 401922516,2026-12-19T18:00:00+00:00,Murray State Racers,Indiana State Sycamores,Matt,,Y,N,N/A,N/A,N/A,Final,99,72
 401918954,2026-12-19T18:30:00+00:00,Eastern Michigan Eagles,Louisville Cardinals,,BFO,N,Y,N/A,N/A,N/A,Final,55,61
-401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Live,77,91
-401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,71,73
-401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Live,56,83
+401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Final,77,91
+401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Live,78,75
+401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Live,62,90
 401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Live,42,42
 401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Live,43,44
-401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,ETSU -9.5,N/A,N/A,Upcoming,0,0
-401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,FUR -4.5,N/A,N/A,Upcoming,0,0
-401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,AUB -6.5,N/A,N/A,Upcoming,0,0
-401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,0,0
+401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,2,5
+401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,N/A,N/A,N/A,Live,5,5
+401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,0,3
 401920407,2026-12-19T21:30:00+00:00,Virginia Tech Hokies,UCF Knights,BFO,,Y,N,VT -2.5,N/A,N/A,Upcoming,0,0
 401920883,2026-12-19T21:30:00+00:00,Jacksonville Dolphins,USC Trojans,,Max,N,Y,USC -27.5,N/A,N/A,Upcoming,0,0
 401924862,2026-12-19T21:30:00+00:00,Quinnipiac Bobcats,UCLA Bruins,,Justin,N,Y,UCLA -32.5,N/A,N/A,Upcoming,0,0
