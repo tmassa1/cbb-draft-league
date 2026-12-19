@@ -2,12 +2,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911463,2026-12-18T21:30:00+00:00,Colorado State Rams,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Final,83,96
 401921828,2026-12-18T22:00:00+00:00,Southern Indiana Screaming Eagles,Vanderbilt Commodores,,BFO,N,Y,N/A,N/A,N/A,Final,66,93
 401916294,2026-12-18T22:30:00+00:00,Missouri Tigers,Indiana Hoosiers,Racz,Aaron,Y,Y,N/A,N/A,N/A,Final,57,92
-401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,66,75
+401911353,2026-12-18T23:00:00+00:00,Grand Canyon Lopes,Florida Gators,Racz,Joe,Y,Y,N/A,N/A,N/A,Live,70,80
 401920562,2026-12-19T00:00:00+00:00,Northern Colorado Bears,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,28,49
 401925777,2026-12-19T00:00:00+00:00,Drake Bulldogs,Davidson Wildcats,Miles,,Y,N,N/A,N/A,N/A,Live,25,21
-401919037,2026-12-19T00:30:00+00:00,South Carolina State Bulldogs,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Live,16,22
-401920419,2026-12-19T01:00:00+00:00,High Point Panthers,LSU Tigers,Max,,Y,N,LSU -8.5,N/A,N/A,Upcoming,0,0
-401922514,2026-12-19T01:00:00+00:00,Belmont Bruins,Bradley Braves,BFO,,Y,N,BEL -1.5,N/A,N/A,Upcoming,0,0
+401919037,2026-12-19T00:30:00+00:00,South Carolina State Bulldogs,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Live,16,31
+401920419,2026-12-19T01:00:00+00:00,High Point Panthers,LSU Tigers,Max,,Y,N,N/A,N/A,N/A,Live,3,5
+401922514,2026-12-19T01:00:00+00:00,Belmont Bruins,Bradley Braves,BFO,,Y,N,N/A,N/A,N/A,Live,1,8
 401925952,2026-12-19T02:00:00+00:00,Weber State Wildcats,UC Santa Barbara Gauchos,,Max,N,Y,UCSB -19.5,N/A,N/A,Upcoming,0,0
 401909780,2026-12-19T02:30:00+00:00,Iowa State Cyclones,Missouri State Bears,Justin,,Y,N,ISU -30.5,N/A,N/A,Upcoming,0,0
 401917577,2026-12-19T03:00:00+00:00,Iona Gaels,Saint Mary's Gaels,,Jack,N,Y,SMC -21.5,N/A,N/A,Upcoming,0,0
