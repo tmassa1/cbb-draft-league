@@ -928,6 +928,8 @@ game_id,date,team,opponent,result,phase,source
 401909793,2026-12-19,Kansas,Ohio State Buckeyes,W,regular,espn
 401911056,2026-12-19,Akron,Bowling Green Falcons,W,regular,espn
 401911058,2026-12-19,Miami (OH),Ball State Cardinals,W,regular,espn
+401912714,2026-12-19,Kentucky,North Carolina Tar Heels,W,regular,espn
+401912714,2026-12-19,North Carolina,Kentucky Wildcats,L,regular,espn
 401918954,2026-12-19,Louisville,Eastern Michigan Eagles,W,regular,espn
 401918999,2026-12-19,South Florida,Kennesaw State Owls,L,regular,espn
 401921189,2026-12-19,Penn,Monmouth Hawks,W,regular,espn
