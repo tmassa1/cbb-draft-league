@@ -7,12 +7,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911056,2026-12-19T19:00:00+00:00,Bowling Green Falcons,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Final,77,91
 401918999,2026-12-19T19:00:00+00:00,Kennesaw State Owls,South Florida Bulls,,Will,N,Y,N/A,N/A,N/A,Final,90,82
 401922058,2026-12-19T19:00:00+00:00,Radford Highlanders,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Final,64,92
-401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Live,67,53
-401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Live,55,59
-401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,18,16
-401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,18,21
-401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,N/A,N/A,N/A,Live,20,15
-401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,12,29
+401912714,2026-12-19T19:45:00+00:00,Kentucky Wildcats,North Carolina Tar Heels,Jack,Max,Y,Y,N/A,N/A,N/A,Live,73,55
+401920207,2026-12-19T20:00:00+00:00,VCU Rams,Mississippi State Bulldogs,Trevor,,Y,N,N/A,N/A,N/A,Live,57,62
+401911826,2026-12-19T21:00:00+00:00,UNC Greensboro Spartans,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Live,18,24
+401911827,2026-12-19T21:00:00+00:00,Western Carolina Catamounts,Furman Paladins,,Sam,N,Y,N/A,N/A,N/A,Live,23,26
+401920803,2026-12-19T21:00:00+00:00,Wisconsin Badgers,Auburn Tigers,Joe,Trevor,Y,Y,N/A,N/A,N/A,Live,24,15
+401924748,2026-12-19T21:00:00+00:00,St. Joseph's Brooklyn Bears,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Live,12,35
 401920407,2026-12-19T21:30:00+00:00,Virginia Tech Hokies,UCF Knights,BFO,,Y,N,VT -3.5,N/A,N/A,Upcoming,0,0
 401920883,2026-12-19T21:30:00+00:00,Jacksonville Dolphins,USC Trojans,,Max,N,Y,USC -26.5,N/A,N/A,Upcoming,0,0
 401924862,2026-12-19T21:30:00+00:00,Quinnipiac Bobcats,UCLA Bruins,,Justin,N,Y,UCLA -32.5,N/A,N/A,Upcoming,0,0
