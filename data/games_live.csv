@@ -923,3 +923,5 @@ game_id,date,team,opponent,result,phase,source
 401922514,2026-12-18,Belmont,Bradley Braves,W,regular,espn
 401925777,2026-12-18,Drake,Davidson Wildcats,L,regular,espn
 401925952,2026-12-18,UC Santa Barbara,Weber State Wildcats,W,regular,espn
+401929626,2026-12-18,New Mexico,UC Irvine Anteaters,L,regular,espn
+401929626,2026-12-18,UC Irvine,New Mexico Lobos,W,regular,espn
