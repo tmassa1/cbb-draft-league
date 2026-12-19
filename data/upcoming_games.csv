@@ -23,7 +23,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,LIB -1.5,N/A,N/A,Upcoming,0,0
 401909747,2026-12-19T23:30:00+00:00,Arkansas Razorbacks,Arizona Wildcats,Carson,Will,Y,Y,ARIZ -6.5,N/A,N/A,Upcoming,0,0
 401920573,2026-12-19T23:30:00+00:00,Xavier Musketeers,Marquette Golden Eagles,Jack,Matt,Y,Y,MARQ -6.5,N/A,N/A,Upcoming,0,0
-401918964,2026-12-20T00:00:00+00:00,NC State Wolfpack,Ole Miss Rebels,Matt,,Y,N,MISS -6.5,N/A,N/A,Upcoming,0,0
+401918964,2026-12-20T00:00:00+00:00,NC State Wolfpack,Ole Miss Rebels,Matt,,Y,N,MISS -5.5,N/A,N/A,Upcoming,0,0
 401920572,2026-12-20T01:00:00+00:00,Villanova Wildcats,Creighton Bluejays,Joe,,Y,N,CREI -5.5,N/A,N/A,Upcoming,0,0
 401920466,2026-12-20T01:30:00+00:00,DePaul Blue Demons,St. John's Red Storm,,Miles,N,Y,SJU -11.5,N/A,N/A,Upcoming,0,0
 401925870,2026-12-20T01:30:00+00:00,Utah State Aggies,Tulsa Golden Hurricane,Sam,,Y,N,USU -12.5,N/A,N/A,Upcoming,0,0
