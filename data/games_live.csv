@@ -941,6 +941,8 @@ game_id,date,team,opponent,result,phase,source
 401920803,2026-12-19,Wisconsin,Auburn Tigers,W,regular,espn
 401920883,2026-12-19,USC,Jacksonville Dolphins,W,regular,espn
 401921189,2026-12-19,Penn,Monmouth Hawks,W,regular,espn
+401921675,2026-12-19,Gonzaga,Michigan State Spartans,L,regular,espn
+401921675,2026-12-19,Michigan State,Gonzaga Bulldogs,W,regular,espn
 401922058,2026-12-19,UNC Wilmington,Radford Highlanders,W,regular,espn
 401922516,2026-12-19,Murray State,Indiana State Sycamores,W,regular,espn
 401924748,2026-12-19,Yale,St. Joseph's Brooklyn Bears,W,regular,espn
