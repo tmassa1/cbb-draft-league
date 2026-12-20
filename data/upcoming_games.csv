@@ -12,13 +12,13 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,HAW -1.5,N/A,N/A,Upcoming,0,0
 401921726,2026-12-21T18:00:00+00:00,South Carolina Upstate Spartans,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909757,2026-12-21T20:00:00+00:00,Ozarks (MO) Bobcats,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401925735,2026-12-21T21:00:00+00:00,Detroit Mercy Titans,Michigan Wolverines,,Sam,N,Y,MICH -37.5,N/A,N/A,Upcoming,0,0
+401925735,2026-12-21T21:00:00+00:00,Detroit Mercy Titans,Michigan Wolverines,,Sam,N,Y,MICH -36.5,N/A,N/A,Upcoming,0,0
 401921829,2026-12-21T22:00:00+00:00,Milwaukee Panthers,Vanderbilt Commodores,,BFO,N,Y,VAN -32.5,N/A,N/A,Upcoming,0,0
 401917583,2026-12-21T22:30:00+00:00,Santa Clara Broncos,Boise State Broncos,Miles,,Y,N,BOIS -4.5,N/A,N/A,Upcoming,0,0
 401909781,2026-12-21T23:00:00+00:00,Northern Arizona Lumberjacks,Iowa State Cyclones,,Justin,N,Y,ISU -29.5,N/A,N/A,Upcoming,0,0
 401920347,2026-12-21T23:00:00+00:00,California Baptist Lancers,Purdue Boilermakers,,Sam,N,Y,PUR -23.5,N/A,N/A,Upcoming,0,0
 401920408,2026-12-21T23:00:00+00:00,VMI Keydets,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401911216,2026-12-21T23:30:00+00:00,Utah State Aggies,George Washington Revolutionaries,Sam,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401911216,2026-12-21T23:30:00+00:00,Utah State Aggies,George Washington Revolutionaries,Sam,,Y,N,USU -8.5,N/A,N/A,Upcoming,0,0
 401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,DUKE -3.5,N/A,N/A,Upcoming,0,0
