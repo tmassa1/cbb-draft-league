@@ -2,8 +2,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Final,81,70
 401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Final,74,43
 401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Final,68,89
-401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,63,77
-401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,52,62
+401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Final,63,79
+401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,54,64
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,18,25
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Live,31,50
 401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,ILL -19.5,N/A,N/A,Upcoming,0,0
@@ -17,7 +17,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917583,2026-12-21T22:30:00+00:00,Santa Clara Broncos,Boise State Broncos,Miles,,Y,N,BOIS -4.5,N/A,N/A,Upcoming,0,0
 401909781,2026-12-21T23:00:00+00:00,Northern Arizona Lumberjacks,Iowa State Cyclones,,Justin,N,Y,ISU -29.5,N/A,N/A,Upcoming,0,0
 401920347,2026-12-21T23:00:00+00:00,California Baptist Lancers,Purdue Boilermakers,,Sam,N,Y,PUR -23.5,N/A,N/A,Upcoming,0,0
-401920408,2026-12-21T23:00:00+00:00,VMI Keydets,Virginia Tech Hokies,,BFO,N,Y,VT -24.5,N/A,N/A,Upcoming,0,0
+401920408,2026-12-21T23:00:00+00:00,VMI Keydets,Virginia Tech Hokies,,BFO,N,Y,VT -25.5,N/A,N/A,Upcoming,0,0
 401911216,2026-12-21T23:30:00+00:00,Utah State Aggies,George Washington Revolutionaries,Sam,,Y,N,USU -8.5,N/A,N/A,Upcoming,0,0
 401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
