@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Live,66,53
-401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,29,24
-401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,26,42
+401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Live,71,58
+401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,29,26
+401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,28,42
 401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,SLU -29.5,N/A,N/A,Upcoming,0,0
 401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,CONN -3.5,N/A,N/A,Upcoming,0,0
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,TENN -28.5,N/A,N/A,Upcoming,0,0
@@ -19,9 +19,9 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920347,2026-12-21T23:00:00+00:00,California Baptist Lancers,Purdue Boilermakers,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920408,2026-12-21T23:00:00+00:00,VMI Keydets,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911216,2026-12-21T23:30:00+00:00,Utah State Aggies,George Washington Revolutionaries,Sam,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,DUKE -2.5,N/A,N/A,Upcoming,0,0
 401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920420,2026-12-22T00:00:00+00:00,Loyola Maryland Greyhounds,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920987,2026-12-22T00:30:00+00:00,McNeese Cowboys,East Texas A&M Lions,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
