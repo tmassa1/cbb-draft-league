@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Final,81,70
-401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,57,32
-401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,54,64
-401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,8,22
-401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,16,20
+401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,66,36
+401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,58,71
+401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,8,24
+401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,18,22
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,TENN -28.5,N/A,N/A,Upcoming,0,0
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,NEB -33.5,N/A,N/A,Upcoming,0,0
 401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,ILL -19.5,N/A,N/A,Upcoming,0,0
@@ -22,7 +22,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,DUKE -3.5,N/A,N/A,Upcoming,0,0
-401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,WICH -15.5,N/A,N/A,Upcoming,0,0
 401920420,2026-12-22T00:00:00+00:00,Loyola Maryland Greyhounds,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401920987,2026-12-22T00:30:00+00:00,McNeese Cowboys,East Texas A&M Lions,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401906874,2026-12-22T01:00:00+00:00,Prairie View A&M Panthers,Texas Longhorns,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
