@@ -1,6 +1,6 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Live,48,35
-401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,UVM -1.5,N/A,N/A,Upcoming,0,0
+401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,2,0
 401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,NDSU -7.5,N/A,N/A,Upcoming,0,0
 401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,SLU -29.5,N/A,N/A,Upcoming,0,0
 401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,CONN -3.5,N/A,N/A,Upcoming,0,0
