@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401909703,2026-12-20T18:00:00+00:00,Houston Cougars,Florida State Seminoles,Trevor,Joe,Y,Y,N/A,N/A,N/A,Final,81,70
-401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,66,36
-401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,58,71
-401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,8,24
-401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,18,22
+401920699,2026-12-20T19:00:00+00:00,Vermont Catamounts,Robert Morris Colonials,Racz,,Y,N,N/A,N/A,N/A,Live,68,38
+401922026,2026-12-20T19:00:00+00:00,Idaho State Bengals,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Live,63,82
+401911259,2026-12-20T20:00:00+00:00,Jackson State Tigers,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Live,13,31
+401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Live,18,24
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,TENN -28.5,N/A,N/A,Upcoming,0,0
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,NEB -33.5,N/A,N/A,Upcoming,0,0
 401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,ILL -19.5,N/A,N/A,Upcoming,0,0
@@ -28,7 +28,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906874,2026-12-22T01:00:00+00:00,Prairie View A&M Panthers,Texas Longhorns,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401913103,2026-12-22T01:00:00+00:00,The Citadel Bulldogs,North Carolina Tar Heels,,Max,N,Y,UNC -27.5,N/A,N/A,Upcoming,0,0
 401929194,2026-12-22T01:00:00+00:00,New Mexico Lobos,Oregon State Beavers,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401909748,2026-12-22T02:00:00+00:00,Northern Illinois Huskies,Arizona Wildcats,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401909748,2026-12-22T02:00:00+00:00,Northern Illinois Huskies,Arizona Wildcats,,Will,N,Y,ARIZ -28.5,N/A,N/A,Upcoming,0,0
 401922517,2026-12-22T02:00:00+00:00,Belmont Bruins,Illinois State Redbirds,BFO,Aaron,Y,Y,ILST -6.5,N/A,N/A,Upcoming,0,0
 401919013,2026-12-22T17:00:00+00:00,Western Kentucky Hilltoppers,Tulane Green Wave,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401918965,2026-12-22T18:00:00+00:00,Alabama A&M Bulldogs,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
