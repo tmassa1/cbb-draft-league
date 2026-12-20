@@ -19,11 +19,11 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401925035,2026-12-19T21:30:00+00:00,McNeese Cowboys,Northwestern State Demons,Aaron,,Y,N,N/A,N/A,N/A,Final,73,70
 401911829,2026-12-19T22:00:00+00:00,Wofford Terriers,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Final,74,72
 401921675,2026-12-19T22:00:00+00:00,Gonzaga Bulldogs,Michigan State Spartans,Jack,Matt,Y,Y,N/A,N/A,N/A,Final,74,76
-401909768,2026-12-19T22:30:00+00:00,Colorado Buffaloes,Purdue Boilermakers,,Sam,N,Y,N/A,N/A,N/A,Live,53,56
-401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,N/A,N/A,N/A,Live,60,71
+401909768,2026-12-19T22:30:00+00:00,Colorado Buffaloes,Purdue Boilermakers,,Sam,N,Y,N/A,N/A,N/A,Live,55,58
+401911193,2026-12-19T23:00:00+00:00,Dayton Flyers,Liberty Flames,Max,Will,Y,Y,N/A,N/A,N/A,Live,67,75
 401909747,2026-12-19T23:30:00+00:00,Arkansas Razorbacks,Arizona Wildcats,Carson,Will,Y,Y,N/A,N/A,N/A,Live,37,44
 401920573,2026-12-19T23:30:00+00:00,Xavier Musketeers,Marquette Golden Eagles,Jack,Matt,Y,Y,N/A,N/A,N/A,Live,19,40
-401918964,2026-12-20T00:00:00+00:00,NC State Wolfpack,Ole Miss Rebels,Matt,,Y,N,N/A,N/A,N/A,Live,4,16
+401918964,2026-12-20T00:00:00+00:00,NC State Wolfpack,Ole Miss Rebels,Matt,,Y,N,N/A,N/A,N/A,Live,9,21
 401920572,2026-12-20T01:00:00+00:00,Villanova Wildcats,Creighton Bluejays,Joe,,Y,N,CREI -5.5,N/A,N/A,Upcoming,0,0
 401920466,2026-12-20T01:30:00+00:00,DePaul Blue Demons,St. John's Red Storm,,Miles,N,Y,SJU -11.5,N/A,N/A,Upcoming,0,0
 401925870,2026-12-20T01:30:00+00:00,Utah State Aggies,Tulsa Golden Hurricane,Sam,,Y,N,USU -11.5,N/A,N/A,Upcoming,0,0
