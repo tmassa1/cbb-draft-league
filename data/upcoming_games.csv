@@ -8,8 +8,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Final,57,99
 401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,N/A,N/A,N/A,Final,103,91
 401911236,2026-12-21T01:30:00+00:00,Nevada Wolf Pack,Loyola Chicago Ramblers,Justin,,Y,N,N/A,N/A,N/A,Final,89,86
-401930158,2026-12-21T02:30:00+00:00,Howard Bison,UTEP Miners,Jack,,Y,N,N/A,N/A,N/A,Live,59,72
-401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,N/A,N/A,N/A,Live,49,46
+401930158,2026-12-21T02:30:00+00:00,Howard Bison,UTEP Miners,Jack,,Y,N,N/A,N/A,N/A,Live,64,76
+401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,N/A,N/A,N/A,Live,51,50
 401921726,2026-12-21T18:00:00+00:00,South Carolina Upstate Spartans,Miami Hurricanes,,Aaron,N,Y,MIA -41.5,N/A,N/A,Upcoming,0,0
 401909757,2026-12-21T20:00:00+00:00,Ozarks (MO) Bobcats,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401925735,2026-12-21T21:00:00+00:00,Detroit Mercy Titans,Michigan Wolverines,,Sam,N,Y,MICH -36.5,N/A,N/A,Upcoming,0,0
@@ -19,7 +19,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920347,2026-12-21T23:00:00+00:00,California Baptist Lancers,Purdue Boilermakers,,Sam,N,Y,PUR -23.5,N/A,N/A,Upcoming,0,0
 401920408,2026-12-21T23:00:00+00:00,VMI Keydets,Virginia Tech Hokies,,BFO,N,Y,VT -26.5,N/A,N/A,Upcoming,0,0
 401911216,2026-12-21T23:30:00+00:00,Utah State Aggies,George Washington Revolutionaries,Sam,,Y,N,USU -9.5,N/A,N/A,Upcoming,0,0
-401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
+401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -1.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,FLA -48.5,N/A,N/A,Upcoming,0,0
 401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,DUKE -3.5,N/A,N/A,Upcoming,0,0
 401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,WICH -16.5,N/A,N/A,Upcoming,0,0
