@@ -6,8 +6,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920433,2026-12-20T20:00:00+00:00,UConn Huskies,Virginia Cavaliers,Max,Justin,Y,Y,N/A,N/A,N/A,Final,59,70
 401906858,2026-12-20T21:00:00+00:00,Marist Red Foxes,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Final,33,62
 401919766,2026-12-20T21:00:00+00:00,Fairleigh Dickinson Knights,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Final,57,99
-401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,N/A,N/A,N/A,Live,70,63
-401911236,2026-12-21T01:30:00+00:00,Nevada Wolf Pack,Loyola Chicago Ramblers,Justin,,Y,N,N/A,N/A,N/A,Live,39,23
+401913533,2026-12-21T00:30:00+00:00,Illinois Fighting Illini,Missouri Tigers,Aaron,Racz,Y,Y,N/A,N/A,N/A,Live,74,68
+401911236,2026-12-21T01:30:00+00:00,Nevada Wolf Pack,Loyola Chicago Ramblers,Justin,,Y,N,N/A,N/A,N/A,Live,42,30
 401930158,2026-12-21T02:30:00+00:00,Howard Bison,UTEP Miners,Jack,,Y,N,UTEP -6.5,N/A,N/A,Upcoming,0,0
 401929008,2026-12-21T03:00:00+00:00,UC Irvine Anteaters,Hawai'i Rainbow Warriors,Trevor,,Y,N,HAW -1.5,N/A,N/A,Upcoming,0,0
 401921726,2026-12-21T18:00:00+00:00,South Carolina Upstate Spartans,Miami Hurricanes,,Aaron,N,Y,MIA -41.5,N/A,N/A,Upcoming,0,0
@@ -22,9 +22,9 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401906767,2026-12-22T00:00:00+00:00,Alabama Crimson Tide,Iowa Hawkeyes,Trevor,BFO,Y,Y,ALA -2.5,N/A,N/A,Upcoming,0,0
 401906777,2026-12-22T00:00:00+00:00,Florida A&M Rattlers,Florida Gators,,Joe,N,Y,FLA -49.5,N/A,N/A,Upcoming,0,0
 401909692,2026-12-22T00:00:00+00:00,Texas Tech Red Raiders,Duke Blue Devils,Matt,Racz,Y,Y,DUKE -3.5,N/A,N/A,Upcoming,0,0
-401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,WICH -17.5,N/A,N/A,Upcoming,0,0
+401919038,2026-12-22T00:00:00+00:00,Jacksonville State Gamecocks,Wichita State Shockers,,Will,N,Y,WICH -16.5,N/A,N/A,Upcoming,0,0
 401920420,2026-12-22T00:00:00+00:00,Loyola Maryland Greyhounds,High Point Panthers,,Max,N,Y,HPU -31.5,N/A,N/A,Upcoming,0,0
-401920987,2026-12-22T00:30:00+00:00,McNeese Cowboys,East Texas A&M Lions,Aaron,,Y,N,MCN -10.5,N/A,N/A,Upcoming,0,0
+401920987,2026-12-22T00:30:00+00:00,McNeese Cowboys,East Texas A&M Lions,Aaron,,Y,N,MCN -9.5,N/A,N/A,Upcoming,0,0
 401906874,2026-12-22T01:00:00+00:00,Prairie View A&M Panthers,Texas Longhorns,,Jack,N,Y,TEX -38.5,N/A,N/A,Upcoming,0,0
 401913103,2026-12-22T01:00:00+00:00,The Citadel Bulldogs,North Carolina Tar Heels,,Max,N,Y,UNC -27.5,N/A,N/A,Upcoming,0,0
 401929194,2026-12-22T01:00:00+00:00,New Mexico Lobos,Oregon State Beavers,Joe,,Y,N,UNM -1.5,N/A,N/A,Upcoming,0,0
