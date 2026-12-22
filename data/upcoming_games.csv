@@ -5,10 +5,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401925844,2026-12-22T21:00:00+00:00,Maryland Eastern Shore Hawks,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,50,97
 401926139,2026-12-22T21:00:00+00:00,UC Riverside Highlanders,UCLA Bruins,,Justin,N,Y,N/A,N/A,N/A,Final,50,82
 401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,13,14
-401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,14,24
-401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,6,14
-401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,16,14
-401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,11,16
+401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,19,29
+401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,7,16
+401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,18,19
+401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,13,18
 401920575,2026-12-22T23:30:00+00:00,Providence Friars,Villanova Wildcats,,Joe,N,Y,VILL -1.5,N/A,N/A,Upcoming,0,0
 401911063,2026-12-23T00:00:00+00:00,Central Michigan Chippewas,Arkansas Razorbacks,,Carson,N,Y,ARK -29.5,N/A,N/A,Upcoming,0,0
 401911064,2026-12-23T00:00:00+00:00,Wright State Raiders,Miami (OH) RedHawks,,BFO,N,Y,M-OH -4.5,N/A,N/A,Upcoming,0,0
