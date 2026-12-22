@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401919013,2026-12-22T17:00:00+00:00,Western Kentucky Hilltoppers,Tulane Green Wave,Trevor,,Y,N,N/A,N/A,N/A,Live,72,71
+401919013,2026-12-22T17:00:00+00:00,Western Kentucky Hilltoppers,Tulane Green Wave,Trevor,,Y,N,N/A,N/A,N/A,Live,76,75
 401918965,2026-12-22T18:00:00+00:00,Alabama A&M Bulldogs,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Live,17,33
-401921807,2026-12-22T18:00:00+00:00,Sacred Heart Pioneers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,26,20
+401921807,2026-12-22T18:00:00+00:00,Sacred Heart Pioneers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,29,24
 401925844,2026-12-22T21:00:00+00:00,Maryland Eastern Shore Hawks,Liberty Flames,,Will,N,Y,LIB -25.5,N/A,N/A,Upcoming,0,0
 401926139,2026-12-22T21:00:00+00:00,UC Riverside Highlanders,UCLA Bruins,,Justin,N,Y,UCLA -28.5,N/A,N/A,Upcoming,0,0
 401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,,Joe,N,Y,FSU -21.5,N/A,N/A,Upcoming,0,0
