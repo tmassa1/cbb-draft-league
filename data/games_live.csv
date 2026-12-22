@@ -977,6 +977,8 @@ game_id,date,team,opponent,result,phase,source
 401922026,2026-12-20,North Dakota State,Idaho State Bengals,W,regular,espn
 401929008,2026-12-20,UC Irvine,Hawai'i Rainbow Warriors,W,regular,espn
 401930158,2026-12-20,Howard,UTEP Miners,L,regular,espn
+401906767,2026-12-21,Alabama,Iowa Hawkeyes,L,regular,espn
+401906767,2026-12-21,Iowa,Alabama Crimson Tide,W,regular,espn
 401906777,2026-12-21,Florida,Florida A&M Rattlers,W,regular,espn
 401909692,2026-12-21,Duke,Texas Tech Red Raiders,W,regular,espn
 401909692,2026-12-21,Texas Tech,Duke Blue Devils,L,regular,espn
@@ -984,6 +986,7 @@ game_id,date,team,opponent,result,phase,source
 401909781,2026-12-21,Iowa State,Northern Arizona Lumberjacks,W,regular,espn
 401911216,2026-12-21,Utah State,George Washington Revolutionaries,L,regular,espn
 401917583,2026-12-21,Santa Clara,Boise State Broncos,W,regular,espn
+401919038,2026-12-21,Wichita State,Jacksonville State Gamecocks,L,regular,espn
 401920347,2026-12-21,Purdue,California Baptist Lancers,W,regular,espn
 401920408,2026-12-21,Virginia Tech,VMI Keydets,W,regular,espn
 401920420,2026-12-21,High Point,Loyola Maryland Greyhounds,W,regular,espn
