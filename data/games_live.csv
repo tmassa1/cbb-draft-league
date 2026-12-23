@@ -1005,6 +1005,7 @@ game_id,date,team,opponent,result,phase,source
 401909794,2026-12-22,Kansas,Indiana State Sycamores,W,regular,espn
 401911063,2026-12-22,Arkansas,Central Michigan Chippewas,W,regular,espn
 401911064,2026-12-22,Miami (OH),Wright State Raiders,W,regular,espn
+401911354,2026-12-22,Grand Canyon,UMBC Retrievers,W,regular,espn
 401911478,2026-12-22,UC San Diego,San José State Spartans,L,regular,espn
 401911830,2026-12-22,East Tennessee State,Furman Paladins,W,regular,espn
 401911830,2026-12-22,Furman,East Tennessee State Buccaneers,L,regular,espn
@@ -1015,6 +1016,7 @@ game_id,date,team,opponent,result,phase,source
 401919000,2026-12-22,Charleston,South Florida Bulls,L,regular,espn
 401919000,2026-12-22,South Florida,Charleston Cougars,W,regular,espn
 401919013,2026-12-22,Western Kentucky,Tulane Green Wave,W,regular,espn
+401919742,2026-12-22,Missouri,Chicago State Cougars,W,regular,espn
 401919814,2026-12-22,San Diego State,Long Island University Sharks,W,regular,espn
 401920208,2026-12-22,VCU,Morgan State Bears,W,regular,espn
 401920575,2026-12-22,Villanova,Providence Friars,W,regular,espn
