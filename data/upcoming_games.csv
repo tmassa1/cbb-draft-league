@@ -26,12 +26,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401919742,2026-12-23T01:00:00+00:00,Chicago State Cougars,Missouri Tigers,,Racz,N,Y,N/A,N/A,N/A,Final,48,71
 401920898,2026-12-23T01:00:00+00:00,Purdue Fort Wayne Mastodons,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Final,40,71
 401906813,2026-12-23T01:30:00+00:00,Oklahoma Sooners,SMU Mustangs,Justin,,Y,N,N/A,N/A,N/A,Final,51,73
-401920574,2026-12-23T01:30:00+00:00,Creighton Bluejays,Xavier Musketeers,,Jack,N,Y,N/A,N/A,N/A,Live,63,69
+401920574,2026-12-23T01:30:00+00:00,Creighton Bluejays,Xavier Musketeers,,Jack,N,Y,N/A,N/A,N/A,Final,65,71
 401920804,2026-12-23T01:30:00+00:00,Lehigh Mountain Hawks,Auburn Tigers,,Trevor,N,Y,N/A,N/A,N/A,Final,59,90
-401917585,2026-12-23T02:00:00+00:00,Harvard Crimson,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,68,85
-401921745,2026-12-23T02:00:00+00:00,La Salle Explorers,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Live,40,73
+401917585,2026-12-23T02:00:00+00:00,Harvard Crimson,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,72,87
+401921745,2026-12-23T02:00:00+00:00,La Salle Explorers,BYU Cougars,,Miles,N,Y,N/A,N/A,N/A,Final,49,78
 401920303,2026-12-23T03:00:00+00:00,North Dakota State Bison,Cal State Northridge Matadors,Sam,,Y,N,N/A,N/A,N/A,Live,35,55
-401926775,2026-12-23T03:00:00+00:00,Western Michigan Broncos,USC Trojans,,Max,N,Y,N/A,N/A,N/A,Live,19,30
+401926775,2026-12-23T03:00:00+00:00,Western Michigan Broncos,USC Trojans,,Max,N,Y,N/A,N/A,N/A,Live,22,32
 401920578,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,,Max,N,Y,CONN -14.5,N/A,N/A,Upcoming,0,0
 401929173,2026-12-23T20:30:00+00:00,New Mexico Lobos,Boise State Broncos,Joe,,Y,N,UNM -2.5,N/A,N/A,Upcoming,0,0
 401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,ORST -2.5,N/A,N/A,Upcoming,0,0
