@@ -4,22 +4,22 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921807,2026-12-22T18:00:00+00:00,Sacred Heart Pioneers,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Final,66,91
 401925844,2026-12-22T21:00:00+00:00,Maryland Eastern Shore Hawks,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Final,50,97
 401926139,2026-12-22T21:00:00+00:00,UC Riverside Highlanders,UCLA Bruins,,Justin,N,Y,N/A,N/A,N/A,Final,50,82
-401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,29,33
-401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,34,50
-401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,29,33
-401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,34,46
-401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,23,51
-401920575,2026-12-22T23:30:00+00:00,Providence Friars,Villanova Wildcats,,Joe,N,Y,N/A,N/A,N/A,Live,19,21
-401911063,2026-12-23T00:00:00+00:00,Central Michigan Chippewas,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Live,10,5
-401911064,2026-12-23T00:00:00+00:00,Wright State Raiders,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Live,9,8
-401911830,2026-12-23T00:00:00+00:00,Furman Paladins,East Tennessee State Buccaneers,Sam,Carson,Y,Y,N/A,N/A,N/A,Live,7,11
-401911832,2026-12-23T00:00:00+00:00,Samford Bulldogs,Chattanooga Mocs,Carson,,Y,N,N/A,N/A,N/A,Live,12,10
-401916295,2026-12-23T00:00:00+00:00,Fairleigh Dickinson Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,4,8
-401919000,2026-12-23T00:00:00+00:00,South Florida Bulls,Charleston Cougars,Will,Miles,Y,Y,N/A,N/A,N/A,Live,7,11
-401920208,2026-12-23T00:00:00+00:00,Morgan State Bears,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Live,0,8
-401921751,2026-12-23T00:00:00+00:00,Marist Red Foxes,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Live,0,7
-401922519,2026-12-23T00:00:00+00:00,Southern Illinois Salukis,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Live,8,5
-401928355,2026-12-23T00:00:00+00:00,UC Santa Barbara Gauchos,Fresno State Bulldogs,Max,,Y,N,UCSB -4.5,N/A,N/A,Upcoming,0,0
+401909704,2026-12-22T23:00:00+00:00,Bethune-Cookman Wildcats,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,35,34
+401909794,2026-12-22T23:00:00+00:00,Indiana State Sycamores,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Live,36,50
+401912219,2026-12-22T23:00:00+00:00,American University Eagles,Pennsylvania Quakers,,Aaron,N,Y,N/A,N/A,N/A,Live,29,35
+401919814,2026-12-22T23:00:00+00:00,Long Island University Sharks,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,36,50
+401925759,2026-12-22T23:00:00+00:00,Oakland Golden Grizzlies,Michigan State Spartans,,Matt,N,Y,N/A,N/A,N/A,Live,25,56
+401920575,2026-12-22T23:30:00+00:00,Providence Friars,Villanova Wildcats,,Joe,N,Y,N/A,N/A,N/A,Live,21,21
+401911063,2026-12-23T00:00:00+00:00,Central Michigan Chippewas,Arkansas Razorbacks,,Carson,N,Y,N/A,N/A,N/A,Live,14,14
+401911064,2026-12-23T00:00:00+00:00,Wright State Raiders,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Live,11,11
+401911830,2026-12-23T00:00:00+00:00,Furman Paladins,East Tennessee State Buccaneers,Sam,Carson,Y,Y,N/A,N/A,N/A,Live,9,16
+401911832,2026-12-23T00:00:00+00:00,Samford Bulldogs,Chattanooga Mocs,Carson,,Y,N,N/A,N/A,N/A,Live,17,10
+401916295,2026-12-23T00:00:00+00:00,Fairleigh Dickinson Knights,Indiana Hoosiers,,Aaron,N,Y,N/A,N/A,N/A,Live,5,11
+401919000,2026-12-23T00:00:00+00:00,South Florida Bulls,Charleston Cougars,Will,Miles,Y,Y,N/A,N/A,N/A,Live,12,13
+401920208,2026-12-23T00:00:00+00:00,Morgan State Bears,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Live,4,14
+401921751,2026-12-23T00:00:00+00:00,Marist Red Foxes,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Live,2,9
+401922519,2026-12-23T00:00:00+00:00,Southern Illinois Salukis,Drake Bulldogs,,Miles,N,Y,N/A,N/A,N/A,Live,10,9
+401928355,2026-12-23T00:00:00+00:00,UC Santa Barbara Gauchos,Fresno State Bulldogs,Max,,Y,N,N/A,N/A,N/A,Live,17,11
 401911478,2026-12-23T00:30:00+00:00,UC San Diego Tritons,San José State Spartans,Justin,,Y,N,SJSU -7.5,N/A,N/A,Upcoming,0,0
 401911354,2026-12-23T01:00:00+00:00,UMBC Retrievers,Grand Canyon Lopes,,Racz,N,Y,GCU -28.5,N/A,N/A,Upcoming,0,0
 401918990,2026-12-23T01:00:00+00:00,Little Rock Trojans,Memphis Tigers,,Sam,N,Y,MEM -16.5,N/A,N/A,Upcoming,0,0
