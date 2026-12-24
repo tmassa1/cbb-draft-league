@@ -1,9 +1,9 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401920578,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Final,63,87
 401929173,2026-12-23T20:30:00+00:00,New Mexico Lobos,Boise State Broncos,Joe,,Y,N,N/A,N/A,N/A,Final,73,61
-401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,N/A,N/A,N/A,Live,54,60
-401920576,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,Matt,,Y,N,N/A,N/A,N/A,Live,58,54
-401911194,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,,Max,N,Y,N/A,N/A,N/A,Live,24,29
+401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,N/A,N/A,N/A,Live,57,60
+401920576,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,Matt,,Y,N,N/A,N/A,N/A,Live,61,54
+401911194,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,,Max,N,Y,N/A,N/A,N/A,Live,26,29
 401920577,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,Miles,,Y,N,SJU -8.5,N/A,N/A,Upcoming,0,0
 401911260,2026-12-27T20:00:00+00:00,Missouri Baptist Spartans,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926866,2026-12-28T22:00:00+00:00,Columbia (SC) Fighting Koalas,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
