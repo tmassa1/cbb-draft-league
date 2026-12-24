@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401920578,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Final,63,87
 401929173,2026-12-23T20:30:00+00:00,New Mexico Lobos,Boise State Broncos,Joe,,Y,N,N/A,N/A,N/A,Final,73,61
-401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,N/A,N/A,N/A,Live,35,34
+401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,N/A,N/A,N/A,Live,37,41
 401920576,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,Matt,,Y,N,N/A,N/A,N/A,Live,38,32
 401911194,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,,Max,N,Y,DAY -16.5,N/A,N/A,Upcoming,0,0
 401920577,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,Miles,,Y,N,SJU -7.5,N/A,N/A,Upcoming,0,0
