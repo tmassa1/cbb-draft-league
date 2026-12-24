@@ -1,10 +1,4 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401920578,2026-12-23T20:00:00+00:00,Georgetown Hoyas,UConn Huskies,,Max,N,Y,N/A,N/A,N/A,Final,63,87
-401929173,2026-12-23T20:30:00+00:00,New Mexico Lobos,Boise State Broncos,Joe,,Y,N,N/A,N/A,N/A,Final,73,61
-401917589,2026-12-23T23:00:00+00:00,Santa Clara Broncos,Oregon State Beavers,Miles,,Y,N,N/A,N/A,N/A,Final,100,85
-401920576,2026-12-23T23:00:00+00:00,Marquette Golden Eagles,Butler Bulldogs,Matt,,Y,N,N/A,N/A,N/A,Final,80,77
-401911194,2026-12-24T00:00:00+00:00,SE Louisiana Lions,Dayton Flyers,,Max,N,Y,N/A,N/A,N/A,Final,54,71
-401920577,2026-12-24T01:00:00+00:00,St. John's Red Storm,Seton Hall Pirates,Miles,,Y,N,N/A,N/A,N/A,Final,75,68
 401911260,2026-12-27T20:00:00+00:00,Missouri Baptist Spartans,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401926866,2026-12-28T22:00:00+00:00,Columbia (SC) Fighting Koalas,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911400,2026-12-29T00:00:00+00:00,Gardner-Webb Runnin' Bulldogs,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -65,3 +59,16 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401927340,2026-12-31T01:00:00+00:00,VCU Rams,St. Bonaventure Bonnies,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401932056,2026-12-31T05:00:00+00:00,Bowie State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401905211,2026-12-31T21:00:00+00:00,Northeastern Huskies,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401917387,2026-12-31T22:00:00+00:00,UC San Diego Tritons,Cal State Fullerton Titans,Justin,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401920582,2026-12-31T22:00:00+00:00,Marquette Golden Eagles,Creighton Bluejays,Matt,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401929147,2026-12-31T22:00:00+00:00,Life Pacific Warriors,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401905605,2026-12-31T23:00:00+00:00,Western Kentucky Hilltoppers,Kennesaw State Owls,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401920583,2027-01-01T00:00:00+00:00,UConn Huskies,Butler Bulldogs,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401924727,2027-01-01T01:00:00+00:00,Cornell Big Red,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927753,2027-01-01T01:00:00+00:00,North Texas Mean Green,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401917388,2027-01-01T02:00:00+00:00,UC Irvine Anteaters,Long Beach State Beach,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401917389,2027-01-01T02:00:00+00:00,UC Santa Barbara Gauchos,California Baptist Lancers,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
