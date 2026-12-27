@@ -75,7 +75,6 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401925929,2027-01-02T05:00:00+00:00,South Carolina State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401902306,2027-01-02T17:00:00+00:00,Kentucky Wildcats,Oklahoma Sooners,Jack,Justin,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -103,6 +102,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917395,2027-01-02T21:00:00+00:00,UC Santa Barbara Gauchos,UC Riverside Highlanders,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401918107,2027-01-02T21:00:00+00:00,North Carolina Tar Heels,Boston College Eagles,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401927222,2027-01-02T21:00:00+00:00,St. Bonaventure Bonnies,Saint Louis Billikens,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401925929,2027-01-02T21:30:00+00:00,South Carolina State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401905609,2027-01-02T22:00:00+00:00,Western Kentucky Hilltoppers,Jacksonville State Gamecocks,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911840,2027-01-02T22:00:00+00:00,East Tennessee State Buccaneers,Samford Bulldogs,Carson,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401922529,2027-01-02T22:00:00+00:00,Indiana State Sycamores,Illinois State Redbirds,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
