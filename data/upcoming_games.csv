@@ -84,7 +84,6 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401927217,2027-01-02T17:30:00+00:00,Duquesne Dukes,VCU Rams,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918104,2027-01-02T18:00:00+00:00,Clemson Tigers,NC State Wolfpack,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401922776,2027-01-02T18:30:00+00:00,West Virginia Mountaineers,Kansas Jayhawks,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401902309,2027-01-02T19:00:00+00:00,Vanderbilt Commodores,Tennessee Volunteers,BFO,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401911071,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911072,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401913272,2027-01-02T19:00:00+00:00,Vermont Catamounts,Binghamton Bearcats,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
@@ -114,6 +113,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401905216,2027-01-03T00:00:00+00:00,Northeastern Huskies,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401917394,2027-01-03T00:00:00+00:00,UC Irvine Anteaters,Cal State Fullerton Titans,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401917597,2027-01-03T00:00:00+00:00,Santa Clara Broncos,Pacific Tigers,Miles,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401902309,2027-01-03T01:00:00+00:00,Vanderbilt Commodores,Tennessee Volunteers,BFO,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401911403,2027-01-03T01:00:00+00:00,Grand Canyon Lopes,UC Davis Aggies,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911537,2027-01-03T01:00:00+00:00,New Mexico Lobos,UTEP Miners,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401921836,2027-01-03T01:00:00+00:00,Illinois Fighting Illini,Wisconsin Badgers,Aaron,Joe,Y,Y,N/A,N/A,N/A,Upcoming,0,0
