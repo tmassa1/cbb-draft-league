@@ -2,8 +2,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,N/A,N/A,N/A,Final,74,65
 401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Final,58,95
 401921752,2026-12-29T22:00:00+00:00,Bethune-Cookman Wildcats,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Live,25,44
-401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,FLA -41.5,N/A,N/A,Upcoming,0,0
-401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,SYR -1.5,N/A,N/A,Upcoming,0,0
+401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,3,4
+401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,5,1
 401906859,2026-12-30T00:00:00+00:00,Norfolk State Spartans,Tennessee Volunteers,,Carson,N,Y,TENN -29.5,N/A,N/A,Upcoming,0,0
 401909758,2026-12-30T00:00:00+00:00,Mississippi Valley State Delta Devils,Baylor Bears,,Carson,N,Y,BAY -36.5,N/A,N/A,Upcoming,0,0
 401913534,2026-12-30T00:00:00+00:00,Seattle U Redhawks,Illinois Fighting Illini,,Aaron,N,Y,ILL -27.5,N/A,N/A,Upcoming,0,0
@@ -22,7 +22,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921830,2026-12-30T01:00:00+00:00,Alcorn State Braves,Vanderbilt Commodores,,BFO,N,Y,VAN -48.5,N/A,N/A,Upcoming,0,0
 401922522,2026-12-30T01:00:00+00:00,Illinois State Redbirds,Evansville Purple Aces,Aaron,,Y,N,ILST -6.5,N/A,N/A,Upcoming,0,0
 401922523,2026-12-30T01:00:00+00:00,UIC Flames,Murray State Racers,,Matt,N,Y,MUR -11.5,N/A,N/A,Upcoming,0,0
-401925111,2026-12-30T01:00:00+00:00,UT Rio Grande Valley Vaqueros,Arkansas Razorbacks,,Carson,N,Y,ARK -22.5,N/A,N/A,Upcoming,0,0
+401925111,2026-12-30T01:00:00+00:00,UT Rio Grande Valley Vaqueros,Arkansas Razorbacks,,Carson,N,Y,ARK -23.5,N/A,N/A,Upcoming,0,0
 401920731,2026-12-30T01:30:00+00:00,South Dakota Coyotes,Iowa Hawkeyes,,BFO,N,Y,IOWA -21.5,N/A,N/A,Upcoming,0,0
 401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,AUB -40.5,N/A,N/A,Upcoming,0,0
 401917592,2026-12-30T02:00:00+00:00,Pacific Tigers,Utah State Aggies,,Sam,N,Y,USU -21.5,N/A,N/A,Upcoming,0,0
