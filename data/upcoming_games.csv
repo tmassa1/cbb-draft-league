@@ -24,7 +24,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922523,2026-12-30T01:00:00+00:00,UIC Flames,Murray State Racers,,Matt,N,Y,MUR -11.5,N/A,N/A,Upcoming,0,0
 401925111,2026-12-30T01:00:00+00:00,UT Rio Grande Valley Vaqueros,Arkansas Razorbacks,,Carson,N,Y,ARK -23.5,N/A,N/A,Upcoming,0,0
 401920731,2026-12-30T01:30:00+00:00,South Dakota Coyotes,Iowa Hawkeyes,,BFO,N,Y,IOWA -21.5,N/A,N/A,Upcoming,0,0
-401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,AUB -39.5,N/A,N/A,Upcoming,0,0
+401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,AUB -40.5,N/A,N/A,Upcoming,0,0
 401917592,2026-12-30T02:00:00+00:00,Pacific Tigers,Utah State Aggies,,Sam,N,Y,USU -21.5,N/A,N/A,Upcoming,0,0
 401929183,2026-12-30T02:00:00+00:00,Fresno State Bulldogs,UC Irvine Anteaters,,Trevor,N,Y,UCI -11.5,N/A,N/A,Upcoming,0,0
 401944365,2026-12-30T02:00:00+00:00,Northern New Mexico Eagles,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
@@ -47,10 +47,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,LOU -1.5,N/A,N/A,Upcoming,0,0
 401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,XAV -2.5,N/A,N/A,Upcoming,0,0
-401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,WIS -9.5,N/A,N/A,Upcoming,0,0
 401927340,2026-12-31T01:00:00+00:00,VCU Rams,St. Bonaventure Bonnies,Trevor,,Y,N,VCU -6.5,N/A,N/A,Upcoming,0,0
-401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,TLSA -4.5,N/A,N/A,Upcoming,0,0
+401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,MEM -19.5,N/A,N/A,Upcoming,0,0
 401932056,2026-12-31T18:00:00+00:00,Bowie State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
