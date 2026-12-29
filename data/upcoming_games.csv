@@ -1,6 +1,6 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,N/A,N/A,N/A,Live,19,18
-401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,HOU -34.5,N/A,N/A,Upcoming,0,0
+401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,N/A,N/A,N/A,Live,19,21
+401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,HOU -33.5,N/A,N/A,Upcoming,0,0
 401921752,2026-12-29T22:00:00+00:00,Bethune-Cookman Wildcats,Cincinnati Bearcats,,Racz,N,Y,CIN -22.5,N/A,N/A,Upcoming,0,0
 401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,FLA -40.5,N/A,N/A,Upcoming,0,0
 401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,SYR -2.5,N/A,N/A,Upcoming,0,0
@@ -24,7 +24,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922523,2026-12-30T01:00:00+00:00,UIC Flames,Murray State Racers,,Matt,N,Y,MUR -11.5,N/A,N/A,Upcoming,0,0
 401925111,2026-12-30T01:00:00+00:00,UT Rio Grande Valley Vaqueros,Arkansas Razorbacks,,Carson,N,Y,ARK -22.5,N/A,N/A,Upcoming,0,0
 401920731,2026-12-30T01:30:00+00:00,South Dakota Coyotes,Iowa Hawkeyes,,BFO,N,Y,IOWA -21.5,N/A,N/A,Upcoming,0,0
-401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,AUB -38.5,N/A,N/A,Upcoming,0,0
+401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,AUB -39.5,N/A,N/A,Upcoming,0,0
 401917592,2026-12-30T02:00:00+00:00,Pacific Tigers,Utah State Aggies,,Sam,N,Y,USU -21.5,N/A,N/A,Upcoming,0,0
 401929183,2026-12-30T02:00:00+00:00,Fresno State Bulldogs,UC Irvine Anteaters,,Trevor,N,Y,UCI -11.5,N/A,N/A,Upcoming,0,0
 401944365,2026-12-30T02:00:00+00:00,Northern New Mexico Eagles,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
