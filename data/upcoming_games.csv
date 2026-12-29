@@ -1,10 +1,10 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401926866,2026-12-28T22:00:00+00:00,Columbia (SC) Fighting Koalas,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Final,54,101
-401911400,2026-12-29T00:00:00+00:00,Gardner-Webb Runnin' Bulldogs,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,48,59
-401920421,2026-12-29T00:00:00+00:00,Pfeiffer Falcons,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,42,99
-401921138,2026-12-29T00:30:00+00:00,Mississippi Valley State Delta Devils,Texas Tech Red Raiders,,Matt,N,Y,N/A,N/A,N/A,Live,26,45
-401928803,2026-12-29T00:30:00+00:00,Bethel (TN) Wildcats,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,39,50
-401906814,2026-12-29T01:00:00+00:00,UL Monroe Warhawks,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,19,29
+401911400,2026-12-29T00:00:00+00:00,Gardner-Webb Runnin' Bulldogs,Kentucky Wildcats,,Jack,N,Y,N/A,N/A,N/A,Live,48,61
+401920421,2026-12-29T00:00:00+00:00,Pfeiffer Falcons,High Point Panthers,,Max,N,Y,N/A,N/A,N/A,Live,43,103
+401921138,2026-12-29T00:30:00+00:00,Mississippi Valley State Delta Devils,Texas Tech Red Raiders,,Matt,N,Y,N/A,N/A,N/A,Live,30,47
+401928803,2026-12-29T00:30:00+00:00,Bethel (TN) Wildcats,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Live,44,56
+401906814,2026-12-29T01:00:00+00:00,UL Monroe Warhawks,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Live,22,29
 401909749,2026-12-29T02:00:00+00:00,Incarnate Word Cardinals,Arizona Wildcats,,Will,N,Y,ARIZ -37.5,N/A,N/A,Upcoming,0,0
 401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,UVA -9.5,N/A,N/A,Upcoming,0,0
 401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,HOU -35.5,N/A,N/A,Upcoming,0,0
