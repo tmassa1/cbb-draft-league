@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,N/A,N/A,N/A,Final,74,65
 401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Final,58,95
-401921752,2026-12-29T22:00:00+00:00,Bethune-Cookman Wildcats,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Live,0,8
+401921752,2026-12-29T22:00:00+00:00,Bethune-Cookman Wildcats,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Live,7,13
 401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,FLA -40.5,N/A,N/A,Upcoming,0,0
 401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,SYR -2.5,N/A,N/A,Upcoming,0,0
 401906859,2026-12-30T00:00:00+00:00,Norfolk State Spartans,Tennessee Volunteers,,Carson,N,Y,TENN -30.5,N/A,N/A,Upcoming,0,0
@@ -43,7 +43,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921892,2026-12-30T23:00:00+00:00,USC Trojans,Purdue Boilermakers,Max,Sam,Y,Y,PUR -2.5,N/A,N/A,Upcoming,0,0
 401927336,2026-12-31T00:00:00+00:00,La Salle Explorers,Dayton Flyers,,Max,N,Y,DAY -10.5,N/A,N/A,Upcoming,0,0
 401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,SLU -5.5,N/A,N/A,Upcoming,0,0
-401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,DUKE -20.5,N/A,N/A,Upcoming,0,0
+401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,DUKE -19.5,N/A,N/A,Upcoming,0,0
 401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,LOU -1.5,N/A,N/A,Upcoming,0,0
 401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,XAV -2.5,N/A,N/A,Upcoming,0,0
