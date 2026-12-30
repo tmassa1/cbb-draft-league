@@ -1060,6 +1060,8 @@ game_id,date,team,opponent,result,phase,source
 401913534,2026-12-29,Illinois,Seattle U Redhawks,W,regular,espn
 401917593,2026-12-29,Santa Clara,Dominican (CA) Penguins,W,regular,espn
 401918093,2026-12-29,Florida State,Syracuse Orange,W,regular,espn
+401918094,2026-12-29,Miami (FL),NC State Wolfpack,W,regular,espn
+401918094,2026-12-29,NC State,Miami Hurricanes,L,regular,espn
 401918095,2026-12-29,Virginia,Clemson Tigers,W,regular,espn
 401920700,2026-12-29,Vermont,Western New England Golden Bears,W,regular,espn
 401921190,2026-12-29,Michigan State,Pennsylvania Quakers,W,regular,espn
@@ -1068,6 +1070,7 @@ game_id,date,team,opponent,result,phase,source
 401921830,2026-12-29,Vanderbilt,Alcorn State Braves,W,regular,espn
 401922521,2026-12-29,Drake,Indiana State Sycamores,L,regular,espn
 401922522,2026-12-29,Illinois State,Evansville Purple Aces,W,regular,espn
+401922523,2026-12-29,Murray State,UIC Flames,W,regular,espn
 401922524,2026-12-29,Belmont,Northern Iowa Panthers,L,regular,espn
 401925102,2026-12-29,Houston,Texas A&M-Corpus Christi Islanders,W,regular,espn
 401925111,2026-12-29,Arkansas,UT Rio Grande Valley Vaqueros,W,regular,espn
