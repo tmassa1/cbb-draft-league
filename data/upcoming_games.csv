@@ -26,13 +26,13 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920731,2026-12-30T01:30:00+00:00,South Dakota Coyotes,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Final,45,72
 401920805,2026-12-30T01:30:00+00:00,Morgan State Bears,Auburn Tigers,,Trevor,N,Y,N/A,N/A,N/A,Final,56,109
 401917592,2026-12-30T02:00:00+00:00,Pacific Tigers,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Final,53,81
-401929183,2026-12-30T02:00:00+00:00,Fresno State Bulldogs,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Live,48,94
+401929183,2026-12-30T02:00:00+00:00,Fresno State Bulldogs,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Final,48,94
 401944365,2026-12-30T02:00:00+00:00,Northern New Mexico Eagles,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Final,58,120
-401906768,2026-12-30T03:00:00+00:00,Samford Bulldogs,Alabama Crimson Tide,Carson,Trevor,Y,Y,N/A,N/A,N/A,Live,35,56
-401911464,2026-12-30T03:00:00+00:00,South Dakota State Jackrabbits,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,31,37
-401917591,2026-12-30T03:00:00+00:00,Princeton Tigers,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,35,51
-401921070,2026-12-30T03:00:00+00:00,Yale Bulldogs,San Francisco Dons,Joe,,Y,N,N/A,N/A,N/A,Live,28,37
-401926140,2026-12-30T03:00:00+00:00,San Diego State Aztecs,UCLA Bruins,Carson,Justin,Y,Y,N/A,N/A,N/A,Live,27,33
+401906768,2026-12-30T03:00:00+00:00,Samford Bulldogs,Alabama Crimson Tide,Carson,Trevor,Y,Y,N/A,N/A,N/A,Live,36,58
+401911464,2026-12-30T03:00:00+00:00,South Dakota State Jackrabbits,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Live,33,37
+401917591,2026-12-30T03:00:00+00:00,Princeton Tigers,Saint Mary's Gaels,,Jack,N,Y,N/A,N/A,N/A,Live,39,51
+401921070,2026-12-30T03:00:00+00:00,Yale Bulldogs,San Francisco Dons,Joe,,Y,N,N/A,N/A,N/A,Live,31,37
+401926140,2026-12-30T03:00:00+00:00,San Diego State Aztecs,UCLA Bruins,Carson,Justin,Y,Y,N/A,N/A,N/A,Live,31,38
 401925736,2026-12-30T17:00:00+00:00,Toledo Rockets,Michigan Wolverines,,Sam,N,Y,MICH -23.5,N/A,N/A,Upcoming,0,0
 401926066,2026-12-30T19:00:00+00:00,New Haven Chargers,Nebraska Cornhuskers,,Will,N,Y,NEB -38.5,N/A,N/A,Upcoming,0,0
 401918096,2026-12-30T21:00:00+00:00,California Golden Bears,North Carolina Tar Heels,,Max,N,Y,UNC -5.5,N/A,N/A,Upcoming,0,0
@@ -43,7 +43,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401921892,2026-12-30T23:00:00+00:00,USC Trojans,Purdue Boilermakers,Max,Sam,Y,Y,PUR -2.5,N/A,N/A,Upcoming,0,0
 401927336,2026-12-31T00:00:00+00:00,La Salle Explorers,Dayton Flyers,,Max,N,Y,DAY -10.5,N/A,N/A,Upcoming,0,0
 401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,SLU -5.5,N/A,N/A,Upcoming,0,0
-401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,DUKE -19.5,N/A,N/A,Upcoming,0,0
+401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,DUKE -20.5,N/A,N/A,Upcoming,0,0
 401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,LOU -1.5,N/A,N/A,Upcoming,0,0
 401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,XAV -2.5,N/A,N/A,Upcoming,0,0
