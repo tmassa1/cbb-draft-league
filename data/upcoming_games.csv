@@ -2,16 +2,16 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401918095,2026-12-29T17:00:00+00:00,Virginia Cavaliers,Clemson Tigers,Justin,,Y,N,N/A,N/A,N/A,Final,74,65
 401925102,2026-12-29T19:00:00+00:00,Texas A&M-Corpus Christi Islanders,Houston Cougars,,Trevor,N,Y,N/A,N/A,N/A,Final,58,95
 401921752,2026-12-29T22:00:00+00:00,Bethune-Cookman Wildcats,Cincinnati Bearcats,,Racz,N,Y,N/A,N/A,N/A,Final,59,94
-401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,21,42
-401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,23,26
-401906859,2026-12-30T00:00:00+00:00,Norfolk State Spartans,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,0,6
-401909758,2026-12-30T00:00:00+00:00,Mississippi Valley State Delta Devils,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Live,3,6
-401913534,2026-12-30T00:00:00+00:00,Seattle U Redhawks,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Live,2,6
-401920700,2026-12-30T00:00:00+00:00,Western New England Golden Bears,Vermont Catamounts,,Racz,N,Y,N/A,N/A,N/A,Live,0,8
-401922521,2026-12-30T00:00:00+00:00,Drake Bulldogs,Indiana State Sycamores,Miles,,Y,N,N/A,N/A,N/A,Live,0,3
-401922524,2026-12-30T00:00:00+00:00,Northern Iowa Panthers,Belmont Bruins,,BFO,N,Y,BEL -6.5,N/A,N/A,Upcoming,0,0
-401928839,2026-12-30T00:00:00+00:00,Fairleigh Dickinson Knights,Villanova Wildcats,,Joe,N,Y,N/A,N/A,N/A,Live,2,2
-401928844,2026-12-30T00:00:00+00:00,Union Commonwealth (KY) Bulldogs,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Live,3,0
+401906778,2026-12-29T23:00:00+00:00,Long Island University Sharks,Florida Gators,,Joe,N,Y,N/A,N/A,N/A,Live,24,42
+401918093,2026-12-29T23:00:00+00:00,Syracuse Orange,Florida State Seminoles,,Joe,N,Y,N/A,N/A,N/A,Live,23,28
+401906859,2026-12-30T00:00:00+00:00,Norfolk State Spartans,Tennessee Volunteers,,Carson,N,Y,N/A,N/A,N/A,Live,8,9
+401909758,2026-12-30T00:00:00+00:00,Mississippi Valley State Delta Devils,Baylor Bears,,Carson,N,Y,N/A,N/A,N/A,Live,5,8
+401913534,2026-12-30T00:00:00+00:00,Seattle U Redhawks,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Live,4,10
+401920700,2026-12-30T00:00:00+00:00,Western New England Golden Bears,Vermont Catamounts,,Racz,N,Y,N/A,N/A,N/A,Live,2,15
+401922521,2026-12-30T00:00:00+00:00,Drake Bulldogs,Indiana State Sycamores,Miles,,Y,N,N/A,N/A,N/A,Live,2,9
+401922524,2026-12-30T00:00:00+00:00,Northern Iowa Panthers,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Live,2,2
+401928839,2026-12-30T00:00:00+00:00,Fairleigh Dickinson Knights,Villanova Wildcats,,Joe,N,Y,N/A,N/A,N/A,Live,7,10
+401928844,2026-12-30T00:00:00+00:00,Union Commonwealth (KY) Bulldogs,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Live,7,11
 401906875,2026-12-30T01:00:00+00:00,East Texas A&M Lions,Texas Longhorns,,Jack,N,Y,TEX -36.5,N/A,N/A,Upcoming,0,0
 401909782,2026-12-30T01:00:00+00:00,New Hampshire Wildcats,Iowa State Cyclones,,Justin,N,Y,ISU -36.5,N/A,N/A,Upcoming,0,0
 401909795,2026-12-30T01:00:00+00:00,LSU New Orleans Privateers,Kansas Jayhawks,,Miles,N,Y,KU -37.5,N/A,N/A,Upcoming,0,0
