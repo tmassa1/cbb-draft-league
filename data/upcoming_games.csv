@@ -1,13 +1,13 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
 401925736,2026-12-30T17:00:00+00:00,Toledo Rockets,Michigan Wolverines,,Sam,N,Y,MICH -24.5,N/A,N/A,Upcoming,0,0
-401926066,2026-12-30T19:00:00+00:00,New Haven Chargers,Nebraska Cornhuskers,,Will,N,Y,NEB -37.5,N/A,N/A,Upcoming,0,0
+401926066,2026-12-30T19:00:00+00:00,New Haven Chargers,Nebraska Cornhuskers,,Will,N,Y,NEB -38.5,N/A,N/A,Upcoming,0,0
 401918096,2026-12-30T21:00:00+00:00,California Golden Bears,North Carolina Tar Heels,,Max,N,Y,UNC -5.5,N/A,N/A,Upcoming,0,0
 401911067,2026-12-30T23:00:00+00:00,Akron Zips,Massachusetts Minutemen,Matt,,Y,N,AKR -3.5,N/A,N/A,Upcoming,0,0
 401911835,2026-12-30T23:00:00+00:00,East Tennessee State Buccaneers,Mercer Bears,Carson,,Y,N,MER -1.5,N/A,N/A,Upcoming,0,0
 401911836,2026-12-30T23:00:00+00:00,Furman Paladins,VMI Keydets,Sam,,Y,N,FUR -6.5,N/A,N/A,Upcoming,0,0
 401920581,2026-12-30T23:00:00+00:00,St. John's Red Storm,Providence Friars,Miles,,Y,N,SJU -3.5,N/A,N/A,Upcoming,0,0
 401921892,2026-12-30T23:00:00+00:00,USC Trojans,Purdue Boilermakers,Max,Sam,Y,Y,PUR -2.5,N/A,N/A,Upcoming,0,0
-401927336,2026-12-31T00:00:00+00:00,La Salle Explorers,Dayton Flyers,,Max,N,Y,DAY -10.5,N/A,N/A,Upcoming,0,0
+401927336,2026-12-31T00:00:00+00:00,La Salle Explorers,Dayton Flyers,,Max,N,Y,DAY -11.5,N/A,N/A,Upcoming,0,0
 401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,SLU -5.5,N/A,N/A,Upcoming,0,0
 401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,DUKE -19.5,N/A,N/A,Upcoming,0,0
 401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
