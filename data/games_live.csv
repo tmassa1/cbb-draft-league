@@ -1058,6 +1058,7 @@ game_id,date,team,opponent,result,phase,source
 401909795,2026-12-29,Kansas,LSU New Orleans Privateers,W,regular,espn
 401911355,2026-12-29,Grand Canyon,Justice Lions,W,regular,espn
 401913534,2026-12-29,Illinois,Seattle U Redhawks,W,regular,espn
+401917592,2026-12-29,Utah State,Pacific Tigers,W,regular,espn
 401917593,2026-12-29,Santa Clara,Dominican (CA) Penguins,W,regular,espn
 401918093,2026-12-29,Florida State,Syracuse Orange,W,regular,espn
 401918094,2026-12-29,Miami (FL),NC State Wolfpack,W,regular,espn
@@ -1078,3 +1079,4 @@ game_id,date,team,opponent,result,phase,source
 401925111,2026-12-29,Arkansas,UT Rio Grande Valley Vaqueros,W,regular,espn
 401928839,2026-12-29,Villanova,Fairleigh Dickinson Knights,W,regular,espn
 401928844,2026-12-29,Miami (OH),Union Commonwealth (KY) Bulldogs,W,regular,espn
+401944365,2026-12-29,New Mexico,Northern New Mexico Eagles,W,regular,espn
