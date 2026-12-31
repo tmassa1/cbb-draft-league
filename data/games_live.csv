@@ -1093,6 +1093,9 @@ game_id,date,team,opponent,result,phase,source
 401911836,2026-12-30,Furman,VMI Keydets,W,regular,espn
 401918096,2026-12-30,North Carolina,California Golden Bears,W,regular,espn
 401918098,2026-12-30,Duke,Georgia Tech Yellow Jackets,W,regular,espn
+401918099,2026-12-30,Louisville,Virginia Tech Hokies,W,regular,espn
+401918099,2026-12-30,Virginia Tech,Louisville Cardinals,L,regular,espn
+401920579,2026-12-30,Xavier,Georgetown Hoyas,L,regular,espn
 401920581,2026-12-30,St. John's,Providence Friars,L,regular,espn
 401920899,2026-12-30,Wisconsin,Colorado State Rams,W,regular,espn
 401921892,2026-12-30,Purdue,USC Trojans,W,regular,espn
