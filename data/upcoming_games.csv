@@ -15,8 +15,8 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,N/A,N/A,N/A,Final,83,85
 401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Final,61,69
 401927340,2026-12-31T01:00:00+00:00,VCU Rams,St. Bonaventure Bonnies,Trevor,,Y,N,N/A,N/A,N/A,Final,64,78
-401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Live,85,86
-401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Live,28,35
+401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Final,88,87
+401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Live,30,41
 401932056,2026-12-31T18:00:00+00:00,Bowie State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,UNCW -8.5,N/A,N/A,Upcoming,0,0
 401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
