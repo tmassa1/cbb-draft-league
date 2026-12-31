@@ -11,12 +11,12 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,N/A,N/A,N/A,Final,82,91
 401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,N/A,N/A,N/A,Final,80,60
 401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Final,79,108
-401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,N/A,N/A,N/A,Live,70,67
-401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,N/A,N/A,N/A,Live,58,70
-401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Live,50,57
-401927340,2026-12-31T01:00:00+00:00,VCU Rams,St. Bonaventure Bonnies,Trevor,,Y,N,N/A,N/A,N/A,Live,55,68
-401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Live,63,67
-401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Live,17,15
+401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,N/A,N/A,N/A,Live,71,70
+401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,N/A,N/A,N/A,Live,65,73
+401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Live,57,60
+401927340,2026-12-31T01:00:00+00:00,VCU Rams,St. Bonaventure Bonnies,Trevor,,Y,N,N/A,N/A,N/A,Live,57,70
+401927751,2026-12-31T01:00:00+00:00,South Florida Bulls,Tulsa Golden Hurricane,Will,,Y,N,N/A,N/A,N/A,Live,66,73
+401927749,2026-12-31T02:30:00+00:00,East Carolina Pirates,Memphis Tigers,,Sam,N,Y,N/A,N/A,N/A,Live,19,19
 401932056,2026-12-31T18:00:00+00:00,Bowie State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,UNCW -8.5,N/A,N/A,Upcoming,0,0
 401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
