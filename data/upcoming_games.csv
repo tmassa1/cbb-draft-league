@@ -3,9 +3,9 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Final,78,85
 401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Final,65,83
 401905211,2026-12-31T21:00:00+00:00,Northeastern Huskies,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Final,79,102
-401917387,2026-12-31T22:00:00+00:00,UC San Diego Tritons,Cal State Fullerton Titans,Justin,,Y,N,N/A,N/A,N/A,Live,76,75
-401920582,2026-12-31T22:00:00+00:00,Marquette Golden Eagles,Creighton Bluejays,Matt,,Y,N,N/A,N/A,N/A,Live,65,78
-401929147,2026-12-31T22:00:00+00:00,Life Pacific Warriors,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,58,87
+401917387,2026-12-31T22:00:00+00:00,UC San Diego Tritons,Cal State Fullerton Titans,Justin,,Y,N,N/A,N/A,N/A,Live,80,77
+401920582,2026-12-31T22:00:00+00:00,Marquette Golden Eagles,Creighton Bluejays,Matt,,Y,N,N/A,N/A,N/A,Live,66,78
+401929147,2026-12-31T22:00:00+00:00,Life Pacific Warriors,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Live,63,94
 401905605,2026-12-31T23:00:00+00:00,Western Kentucky Hilltoppers,Kennesaw State Owls,Trevor,,Y,N,N/A,N/A,N/A,Live,24,26
 401917388,2026-12-31T23:00:00+00:00,UC Irvine Anteaters,Long Beach State Beach,Trevor,,Y,N,N/A,N/A,N/A,Live,32,20
 401920583,2027-01-01T00:00:00+00:00,UConn Huskies,Butler Bulldogs,Max,,Y,N,CONN -10.5,N/A,N/A,Upcoming,0,0
