@@ -2,15 +2,15 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401925736,2026-12-30T17:00:00+00:00,Toledo Rockets,Michigan Wolverines,,Sam,N,Y,N/A,N/A,N/A,Final,61,86
 401926066,2026-12-30T19:00:00+00:00,New Haven Chargers,Nebraska Cornhuskers,,Will,N,Y,N/A,N/A,N/A,Final,53,93
 401918096,2026-12-30T21:00:00+00:00,California Golden Bears,North Carolina Tar Heels,,Max,N,Y,N/A,N/A,N/A,Final,62,79
-401911067,2026-12-30T23:00:00+00:00,Akron Zips,Massachusetts Minutemen,Matt,,Y,N,N/A,N/A,N/A,Live,73,66
-401911835,2026-12-30T23:00:00+00:00,East Tennessee State Buccaneers,Mercer Bears,Carson,,Y,N,N/A,N/A,N/A,Live,71,72
-401911836,2026-12-30T23:00:00+00:00,Furman Paladins,VMI Keydets,Sam,,Y,N,N/A,N/A,N/A,Live,75,66
-401920581,2026-12-30T23:00:00+00:00,St. John's Red Storm,Providence Friars,Miles,,Y,N,N/A,N/A,N/A,Live,49,72
-401921892,2026-12-30T23:00:00+00:00,USC Trojans,Purdue Boilermakers,Max,Sam,Y,Y,N/A,N/A,N/A,Live,53,60
+401911067,2026-12-30T23:00:00+00:00,Akron Zips,Massachusetts Minutemen,Matt,,Y,N,N/A,N/A,N/A,Live,75,70
+401911835,2026-12-30T23:00:00+00:00,East Tennessee State Buccaneers,Mercer Bears,Carson,,Y,N,N/A,N/A,N/A,Live,74,74
+401911836,2026-12-30T23:00:00+00:00,Furman Paladins,VMI Keydets,Sam,,Y,N,N/A,N/A,N/A,Live,76,66
+401920581,2026-12-30T23:00:00+00:00,St. John's Red Storm,Providence Friars,Miles,,Y,N,N/A,N/A,N/A,Live,54,74
+401921892,2026-12-30T23:00:00+00:00,USC Trojans,Purdue Boilermakers,Max,Sam,Y,Y,N/A,N/A,N/A,Live,60,64
 401927336,2026-12-31T00:00:00+00:00,La Salle Explorers,Dayton Flyers,,Max,N,Y,N/A,N/A,N/A,Live,30,40
-401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,N/A,N/A,N/A,Live,12,25
-401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,N/A,N/A,N/A,Live,20,14
-401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Live,18,31
+401927339,2026-12-31T00:00:00+00:00,Saint Louis Billikens,Fordham Rams,Will,,Y,N,N/A,N/A,N/A,Live,23,29
+401918098,2026-12-31T00:30:00+00:00,Duke Blue Devils,Georgia Tech Yellow Jackets,Racz,,Y,N,N/A,N/A,N/A,Live,26,14
+401926160,2026-12-31T00:30:00+00:00,Covenant Fighting Scots,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Live,22,33
 401918099,2026-12-31T01:00:00+00:00,Louisville Cardinals,Virginia Tech Hokies,BFO,BFO,Y,Y,LOU -1.5,N/A,N/A,Upcoming,0,0
 401920579,2026-12-31T01:00:00+00:00,Xavier Musketeers,Georgetown Hoyas,Jack,,Y,N,XAV -1.5,N/A,N/A,Upcoming,0,0
 401920899,2026-12-31T01:00:00+00:00,Colorado State Rams,Wisconsin Badgers,,Joe,N,Y,WIS -11.5,N/A,N/A,Upcoming,0,0
