@@ -1,8 +1,8 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,17,19
-401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,16,24
+401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,19,19
+401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,17,29
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,UIC -1.5,N/A,N/A,Upcoming,0,0
-401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -7.5,N/A,N/A,Upcoming,0,0
+401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -6.5,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,IOWA -3.5,N/A,N/A,Upcoming,0,0
 401921898,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,,Sam,N,Y,PUR -8.5,N/A,N/A,Upcoming,0,0
 401922769,2027-01-02T17:00:00+00:00,Arizona Wildcats,Iowa State Cyclones,Will,Justin,Y,Y,ISU -1.5,N/A,N/A,Upcoming,0,0
@@ -14,7 +14,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911071,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911072,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401913272,2027-01-02T19:00:00+00:00,Vermont Catamounts,Binghamton Bearcats,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -6.5,N/A,N/A,Upcoming,0,0
+401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -5.5,N/A,N/A,Upcoming,0,0
 401921782,2027-01-02T19:00:00+00:00,USC Trojans,Indiana Hoosiers,Max,Aaron,Y,Y,IU -6.5,N/A,N/A,Upcoming,0,0
 401921895,2027-01-02T19:00:00+00:00,Washington Huskies,Michigan Wolverines,,Sam,N,Y,MICH -11.5,N/A,N/A,Upcoming,0,0
 401918100,2027-01-02T19:15:00+00:00,California Golden Bears,Duke Blue Devils,,Racz,N,Y,DUKE -16.5,N/A,N/A,Upcoming,0,0
@@ -35,7 +35,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401902305,2027-01-02T23:00:00+00:00,Alabama Crimson Tide,Mississippi State Bulldogs,Trevor,,Y,N,ALA -1.5,N/A,N/A,Upcoming,0,0
 401902310,2027-01-02T23:00:00+00:00,Florida Gators,Texas Longhorns,Joe,Jack,Y,Y,TEX -2.5,N/A,N/A,Upcoming,0,0
 401905607,2027-01-02T23:00:00+00:00,Delaware Blue Hens,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401918101,2027-01-02T23:00:00+00:00,Stanford Cardinal,Louisville Cardinals,,BFO,N,Y,LOU -10.5,N/A,N/A,Upcoming,0,0
+401918101,2027-01-02T23:00:00+00:00,Stanford Cardinal,Louisville Cardinals,,BFO,N,Y,LOU -11.5,N/A,N/A,Upcoming,0,0
 401918102,2027-01-02T23:00:00+00:00,SMU Mustangs,Virginia Cavaliers,,Justin,N,Y,UVA -14.5,N/A,N/A,Upcoming,0,0
 401921894,2027-01-02T23:00:00+00:00,UCLA Bruins,Maryland Terrapins,Justin,,Y,N,UCLA -5.5,N/A,N/A,Upcoming,0,0
 401905216,2027-01-03T00:00:00+00:00,Northeastern Huskies,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
