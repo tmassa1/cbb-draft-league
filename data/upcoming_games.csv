@@ -1,5 +1,5 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,67,86
+401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Final,67,88
 401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Final,57,87
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Live,32,31
 401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -7.5,N/A,N/A,Upcoming,0,0
@@ -37,11 +37,11 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401905607,2027-01-02T23:00:00+00:00,Delaware Blue Hens,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918101,2027-01-02T23:00:00+00:00,Stanford Cardinal,Louisville Cardinals,,BFO,N,Y,LOU -11.5,N/A,N/A,Upcoming,0,0
 401918102,2027-01-02T23:00:00+00:00,SMU Mustangs,Virginia Cavaliers,,Justin,N,Y,UVA -14.5,N/A,N/A,Upcoming,0,0
-401921894,2027-01-02T23:00:00+00:00,UCLA Bruins,Maryland Terrapins,Justin,,Y,N,UCLA -5.5,N/A,N/A,Upcoming,0,0
+401921894,2027-01-02T23:00:00+00:00,UCLA Bruins,Maryland Terrapins,Justin,,Y,N,UCLA -4.5,N/A,N/A,Upcoming,0,0
 401905216,2027-01-03T00:00:00+00:00,Northeastern Huskies,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401917394,2027-01-03T00:00:00+00:00,UC Irvine Anteaters,Cal State Fullerton Titans,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401917597,2027-01-03T00:00:00+00:00,Santa Clara Broncos,Pacific Tigers,Miles,,Y,N,SCU -4.5,N/A,N/A,Upcoming,0,0
-401902309,2027-01-03T01:00:00+00:00,Vanderbilt Commodores,Tennessee Volunteers,BFO,Carson,Y,Y,VAN -2.5,N/A,N/A,Upcoming,0,0
+401902309,2027-01-03T01:00:00+00:00,Vanderbilt Commodores,Tennessee Volunteers,BFO,Carson,Y,Y,VAN -3.5,N/A,N/A,Upcoming,0,0
 401911403,2027-01-03T01:00:00+00:00,Grand Canyon Lopes,UC Davis Aggies,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911537,2027-01-03T01:00:00+00:00,New Mexico Lobos,UTEP Miners,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401921836,2027-01-03T01:00:00+00:00,Illinois Fighting Illini,Wisconsin Badgers,Aaron,Joe,Y,Y,ILL -13.5,N/A,N/A,Upcoming,0,0
