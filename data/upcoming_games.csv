@@ -1,20 +1,20 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,29,29
+401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,42,39
 401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,28,38
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,UIC -1.5,N/A,N/A,Upcoming,0,0
 401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -8.5,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,IOWA -3.5,N/A,N/A,Upcoming,0,0
 401921898,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,,Sam,N,Y,PUR -8.5,N/A,N/A,Upcoming,0,0
 401922769,2027-01-02T17:00:00+00:00,Arizona Wildcats,Iowa State Cyclones,Will,Justin,Y,Y,ISU -4.5,N/A,N/A,Upcoming,0,0
-401922772,2027-01-02T17:00:00+00:00,Kansas State Wildcats,Baylor Bears,,Carson,N,Y,BAY -15.5,N/A,N/A,Upcoming,0,0
+401922772,2027-01-02T17:00:00+00:00,Kansas State Wildcats,Baylor Bears,,Carson,N,Y,BAY -14.5,N/A,N/A,Upcoming,0,0
 401922774,2027-01-02T17:00:00+00:00,Texas Tech Red Raiders,Cincinnati Bearcats,Matt,Racz,Y,Y,CIN -1.5,N/A,N/A,Upcoming,0,0
 401927217,2027-01-02T17:30:00+00:00,Duquesne Dukes,VCU Rams,,Trevor,N,Y,VCU -13.5,N/A,N/A,Upcoming,0,0
 401918104,2027-01-02T18:00:00+00:00,Clemson Tigers,NC State Wolfpack,,Matt,N,Y,NCSU -7.5,N/A,N/A,Upcoming,0,0
-401922776,2027-01-02T18:30:00+00:00,West Virginia Mountaineers,Kansas Jayhawks,,Miles,N,Y,KU -7.5,N/A,N/A,Upcoming,0,0
+401922776,2027-01-02T18:30:00+00:00,West Virginia Mountaineers,Kansas Jayhawks,,Miles,N,Y,KU -8.5,N/A,N/A,Upcoming,0,0
 401911071,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911072,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401913272,2027-01-02T19:00:00+00:00,Vermont Catamounts,Binghamton Bearcats,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -5.5,N/A,N/A,Upcoming,0,0
+401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -7.5,N/A,N/A,Upcoming,0,0
 401921782,2027-01-02T19:00:00+00:00,USC Trojans,Indiana Hoosiers,Max,Aaron,Y,Y,IU -6.5,N/A,N/A,Upcoming,0,0
 401921895,2027-01-02T19:00:00+00:00,Washington Huskies,Michigan Wolverines,,Sam,N,Y,MICH -11.5,N/A,N/A,Upcoming,0,0
 401918100,2027-01-02T19:15:00+00:00,California Golden Bears,Duke Blue Devils,,Racz,N,Y,DUKE -16.5,N/A,N/A,Upcoming,0,0
@@ -50,7 +50,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911438,2027-01-03T01:15:00+00:00,Nevada Wolf Pack,Wyoming Cowboys,Justin,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401902307,2027-01-03T01:30:00+00:00,Auburn Tigers,Texas A&M Aggies,Trevor,,Y,N,TA&M -4.5,N/A,N/A,Upcoming,0,0
 401917396,2027-01-03T02:00:00+00:00,UC San Diego Tritons,Long Beach State Beach,Justin,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401917595,2027-01-03T03:00:00+00:00,San Diego Toreros,Saint Mary's Gaels,,Jack,N,Y,SMC -11.5,N/A,N/A,Upcoming,0,0
+401917595,2027-01-03T03:00:00+00:00,San Diego Toreros,Saint Mary's Gaels,,Jack,N,Y,SMC -10.5,N/A,N/A,Upcoming,0,0
 401922770,2027-01-03T03:00:00+00:00,BYU Cougars,Arizona State Sun Devils,Miles,,Y,N,BYU -1.5,N/A,N/A,Upcoming,0,0
 401920588,2027-01-03T17:00:00+00:00,Villanova Wildcats,Georgetown Hoyas,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401927641,2027-01-03T18:00:00+00:00,Memphis Tigers,South Florida Bulls,Sam,Will,Y,Y,N/A,N/A,N/A,Upcoming,0,0
