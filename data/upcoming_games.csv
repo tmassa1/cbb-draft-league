@@ -1,7 +1,7 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,63,77
-401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,54,85
-401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Live,28,27
+401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,66,80
+401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Final,57,87
+401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Live,32,31
 401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -7.5,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,IOWA -3.5,N/A,N/A,Upcoming,0,0
 401921898,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,,Sam,N,Y,PUR -8.5,N/A,N/A,Upcoming,0,0
@@ -32,7 +32,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401905609,2027-01-02T22:00:00+00:00,Western Kentucky Hilltoppers,Jacksonville State Gamecocks,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
 401911840,2027-01-02T22:00:00+00:00,East Tennessee State Buccaneers,Samford Bulldogs,Carson,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401922529,2027-01-02T22:00:00+00:00,Indiana State Sycamores,Illinois State Redbirds,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
-401902305,2027-01-02T23:00:00+00:00,Alabama Crimson Tide,Mississippi State Bulldogs,Trevor,,Y,N,ALA -1.5,N/A,N/A,Upcoming,0,0
+401902305,2027-01-02T23:00:00+00:00,Alabama Crimson Tide,Mississippi State Bulldogs,Trevor,,Y,N,ALA -2.5,N/A,N/A,Upcoming,0,0
 401902310,2027-01-02T23:00:00+00:00,Florida Gators,Texas Longhorns,Joe,Jack,Y,Y,TEX -2.5,N/A,N/A,Upcoming,0,0
 401905607,2027-01-02T23:00:00+00:00,Delaware Blue Hens,Liberty Flames,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401918101,2027-01-02T23:00:00+00:00,Stanford Cardinal,Louisville Cardinals,,BFO,N,Y,LOU -11.5,N/A,N/A,Upcoming,0,0
