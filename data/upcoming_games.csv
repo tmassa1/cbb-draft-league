@@ -1,17 +1,4 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401932056,2026-12-31T18:00:00+00:00,Bowie State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Final,69,100
-401905215,2026-12-31T19:00:00+00:00,Campbell Fighting Camels,UNC Wilmington Seahawks,,Racz,N,Y,N/A,N/A,N/A,Final,78,85
-401929393,2026-12-31T19:00:00+00:00,Concordia (NE) Clippers,North Dakota State Bison,,Sam,N,Y,N/A,N/A,N/A,Final,65,83
-401905211,2026-12-31T21:00:00+00:00,Northeastern Huskies,Charleston Cougars,,Miles,N,Y,N/A,N/A,N/A,Final,79,102
-401917387,2026-12-31T22:00:00+00:00,UC San Diego Tritons,Cal State Fullerton Titans,Justin,,Y,N,N/A,N/A,N/A,Final,101,92
-401920582,2026-12-31T22:00:00+00:00,Marquette Golden Eagles,Creighton Bluejays,Matt,,Y,N,N/A,N/A,N/A,Final,81,91
-401929147,2026-12-31T22:00:00+00:00,Life Pacific Warriors,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Final,67,99
-401905605,2026-12-31T23:00:00+00:00,Western Kentucky Hilltoppers,Kennesaw State Owls,Trevor,,Y,N,N/A,N/A,N/A,Final,65,61
-401917388,2026-12-31T23:00:00+00:00,UC Irvine Anteaters,Long Beach State Beach,Trevor,,Y,N,N/A,N/A,N/A,Final,59,51
-401920583,2027-01-01T00:00:00+00:00,UConn Huskies,Butler Bulldogs,Max,,Y,N,N/A,N/A,N/A,Final,72,60
-401924727,2027-01-01T01:00:00+00:00,Cornell Big Red,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Final,66,112
-401927753,2027-01-01T01:00:00+00:00,North Texas Mean Green,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Final,78,80
-401917389,2027-01-01T02:00:00+00:00,UC Santa Barbara Gauchos,California Baptist Lancers,Max,,Y,N,N/A,N/A,N/A,Final,64,57
 401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,MUR -16.5,N/A,N/A,Upcoming,0,0
 401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,UIC -1.5,N/A,N/A,Upcoming,0,0
@@ -133,3 +120,10 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401917399,2027-01-08T03:00:00+00:00,Sacramento State Hornets,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401917402,2027-01-08T03:00:00+00:00,Utah Valley Wolverines,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401917602,2027-01-08T04:00:00+00:00,San Francisco Dons,Santa Clara Broncos,,Miles,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401911081,2027-01-09T00:00:00+00:00,Miami (OH) RedHawks,Akron Zips,BFO,Matt,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401911320,2027-01-09T00:00:00+00:00,Pennsylvania Quakers,Brown Bears,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401921908,2027-01-09T00:00:00+00:00,USC Trojans,Rutgers Scarlet Knights,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401921907,2027-01-09T01:00:00+00:00,Purdue Boilermakers,Michigan Wolverines,Sam,Sam,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401922536,2027-01-09T01:00:00+00:00,Illinois State Redbirds,Belmont Bruins,Aaron,BFO,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401911424,2027-01-09T02:00:00+00:00,Hawai'i Rainbow Warriors,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927649,2027-01-09T02:00:00+00:00,UAB Blazers,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
