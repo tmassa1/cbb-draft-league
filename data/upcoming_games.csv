@@ -1,15 +1,15 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,19,19
-401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,17,29
+401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Live,24,27
+401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Live,20,31
 401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,UIC -1.5,N/A,N/A,Upcoming,0,0
-401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -6.5,N/A,N/A,Upcoming,0,0
+401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -7.5,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,IOWA -3.5,N/A,N/A,Upcoming,0,0
 401921898,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,,Sam,N,Y,PUR -8.5,N/A,N/A,Upcoming,0,0
-401922769,2027-01-02T17:00:00+00:00,Arizona Wildcats,Iowa State Cyclones,Will,Justin,Y,Y,ISU -1.5,N/A,N/A,Upcoming,0,0
+401922769,2027-01-02T17:00:00+00:00,Arizona Wildcats,Iowa State Cyclones,Will,Justin,Y,Y,ISU -4.5,N/A,N/A,Upcoming,0,0
 401922772,2027-01-02T17:00:00+00:00,Kansas State Wildcats,Baylor Bears,,Carson,N,Y,BAY -15.5,N/A,N/A,Upcoming,0,0
 401922774,2027-01-02T17:00:00+00:00,Texas Tech Red Raiders,Cincinnati Bearcats,Matt,Racz,Y,Y,CIN -1.5,N/A,N/A,Upcoming,0,0
-401927217,2027-01-02T17:30:00+00:00,Duquesne Dukes,VCU Rams,,Trevor,N,Y,VCU -14.5,N/A,N/A,Upcoming,0,0
-401918104,2027-01-02T18:00:00+00:00,Clemson Tigers,NC State Wolfpack,,Matt,N,Y,NCSU -8.5,N/A,N/A,Upcoming,0,0
+401927217,2027-01-02T17:30:00+00:00,Duquesne Dukes,VCU Rams,,Trevor,N,Y,VCU -13.5,N/A,N/A,Upcoming,0,0
+401918104,2027-01-02T18:00:00+00:00,Clemson Tigers,NC State Wolfpack,,Matt,N,Y,NCSU -7.5,N/A,N/A,Upcoming,0,0
 401922776,2027-01-02T18:30:00+00:00,West Virginia Mountaineers,Kansas Jayhawks,,Miles,N,Y,KU -8.5,N/A,N/A,Upcoming,0,0
 401911071,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401911072,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
