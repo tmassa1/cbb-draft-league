@@ -14,7 +14,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401911071,2027-01-02T19:00:00+00:00,Eastern Michigan Eagles,Miami (OH) RedHawks,,BFO,N,Y,M-OH -8.5,N/A,N/A,Upcoming,0,0
 401911072,2027-01-02T19:00:00+00:00,Western Michigan Broncos,Akron Zips,,Matt,N,Y,AKR -9.5,N/A,N/A,Upcoming,0,0
 401913272,2027-01-02T19:00:00+00:00,Vermont Catamounts,Binghamton Bearcats,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
-401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -6.5,N/A,N/A,Upcoming,0,0
+401918103,2027-01-02T19:00:00+00:00,Miami Hurricanes,Pittsburgh Panthers,Aaron,,Y,N,MIA -5.5,N/A,N/A,Upcoming,0,0
 401921782,2027-01-02T19:00:00+00:00,USC Trojans,Indiana Hoosiers,Max,Aaron,Y,Y,IU -6.5,N/A,N/A,Upcoming,0,0
 401921895,2027-01-02T19:00:00+00:00,Washington Huskies,Michigan Wolverines,,Sam,N,Y,MICH -11.5,N/A,N/A,Upcoming,0,0
 401918100,2027-01-02T19:15:00+00:00,California Golden Bears,Duke Blue Devils,,Racz,N,Y,DUKE -16.5,N/A,N/A,Upcoming,0,0
@@ -30,7 +30,7 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401927222,2027-01-02T21:00:00+00:00,St. Bonaventure Bonnies,Saint Louis Billikens,,Will,N,Y,SLU -10.5,N/A,N/A,Upcoming,0,0
 401925929,2027-01-02T21:30:00+00:00,South Carolina State Bulldogs,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401905609,2027-01-02T22:00:00+00:00,Western Kentucky Hilltoppers,Jacksonville State Gamecocks,Trevor,,Y,N,WKU -7.5,N/A,N/A,Upcoming,0,0
-401911840,2027-01-02T22:00:00+00:00,East Tennessee State Buccaneers,Samford Bulldogs,Carson,Carson,Y,Y,ETSU -1.5,N/A,N/A,Upcoming,0,0
+401911840,2027-01-02T22:00:00+00:00,East Tennessee State Buccaneers,Samford Bulldogs,Carson,Carson,Y,Y,SAM -1.5,N/A,N/A,Upcoming,0,0
 401922529,2027-01-02T22:00:00+00:00,Indiana State Sycamores,Illinois State Redbirds,,Aaron,N,Y,ILST -12.5,N/A,N/A,Upcoming,0,0
 401902305,2027-01-02T23:00:00+00:00,Alabama Crimson Tide,Mississippi State Bulldogs,Trevor,,Y,N,ALA -1.5,N/A,N/A,Upcoming,0,0
 401902310,2027-01-02T23:00:00+00:00,Florida Gators,Texas Longhorns,Joe,Jack,Y,Y,TEX -1.5,N/A,N/A,Upcoming,0,0
