@@ -1,7 +1,4 @@
 game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,home_drafted,spread,away_ml,home_ml,status,away_score,home_score
-401922526,2027-01-01T21:00:00+00:00,Drake Bulldogs,Murray State Racers,Miles,Matt,Y,Y,N/A,N/A,N/A,Final,67,88
-401929294,2027-01-01T21:00:00+00:00,Westminster (UT) Griffins,Utah State Aggies,,Sam,N,Y,N/A,N/A,N/A,Final,57,87
-401922527,2027-01-01T22:00:00+00:00,UIC Flames,Belmont Bruins,,BFO,N,Y,N/A,N/A,N/A,Final,66,78
 401920585,2027-01-02T17:00:00+00:00,Seton Hall Pirates,Xavier Musketeers,,Jack,N,Y,XAV -7.5,N/A,N/A,Upcoming,0,0
 401921893,2027-01-02T17:00:00+00:00,Ohio State Buckeyes,Iowa Hawkeyes,,BFO,N,Y,IOWA -3.5,N/A,N/A,Upcoming,0,0
 401921898,2027-01-02T17:00:00+00:00,Rutgers Scarlet Knights,Purdue Boilermakers,,Sam,N,Y,PUR -8.5,N/A,N/A,Upcoming,0,0
@@ -127,3 +124,50 @@ game_id,start_utc,away_team,home_team,away_manager,home_manager,away_drafted,hom
 401922536,2027-01-09T01:00:00+00:00,Illinois State Redbirds,Belmont Bruins,Aaron,BFO,Y,Y,N/A,N/A,N/A,Upcoming,0,0
 401911424,2027-01-09T02:00:00+00:00,Hawai'i Rainbow Warriors,Nevada Wolf Pack,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
 401927649,2027-01-09T02:00:00+00:00,UAB Blazers,Wichita State Shockers,,Will,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401925846,2027-01-09T05:00:00+00:00,Maryland Eastern Shore Hawks,Howard Bison,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401902324,2027-01-09T16:00:00+00:00,Vanderbilt Commodores,Florida Gators,BFO,Joe,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401902325,2027-01-09T17:00:00+00:00,Texas Longhorns,Ole Miss Rebels,Jack,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918124,2027-01-09T17:00:00+00:00,NC State Wolfpack,North Carolina Tar Heels,Matt,Max,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401921838,2027-01-09T17:00:00+00:00,Minnesota Golden Gophers,Wisconsin Badgers,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401922785,2027-01-09T17:00:00+00:00,Arizona Wildcats,Kansas State Wildcats,Will,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401902320,2027-01-09T18:00:00+00:00,Georgia Bulldogs,Auburn Tigers,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401905233,2027-01-09T18:00:00+00:00,Charleston Cougars,Monmouth Hawks,Miles,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401920598,2027-01-09T18:00:00+00:00,Xavier Musketeers,Providence Friars,Jack,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401922788,2027-01-09T18:00:00+00:00,Kansas Jayhawks,BYU Cougars,Miles,Miles,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401902319,2027-01-09T19:00:00+00:00,Alabama Crimson Tide,Arkansas Razorbacks,Trevor,Carson,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401905701,2027-01-09T19:00:00+00:00,North Dakota State Bison,Omaha Mavericks,Sam,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918120,2027-01-09T19:00:00+00:00,Pittsburgh Panthers,Duke Blue Devils,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401922789,2027-01-09T19:00:00+00:00,Oklahoma State Cowboys,Iowa State Cyclones,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401922790,2027-01-09T19:00:00+00:00,Texas Tech Red Raiders,TCU Horned Frogs,Matt,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401924741,2027-01-09T19:00:00+00:00,Princeton Tigers,Yale Bulldogs,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927236,2027-01-09T19:00:00+00:00,VCU Rams,George Washington Revolutionaries,Trevor,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918119,2027-01-09T19:15:00+00:00,Louisville Cardinals,SMU Mustangs,BFO,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401924045,2027-01-09T19:30:00+00:00,High Point Panthers,Radford Highlanders,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401905618,2027-01-09T20:00:00+00:00,Liberty Flames,Missouri State Bears,Will,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918121,2027-01-09T20:00:00+00:00,Syracuse Orange,Miami Hurricanes,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401921784,2027-01-09T20:00:00+00:00,Indiana Hoosiers,Washington Huskies,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401902322,2027-01-09T21:00:00+00:00,Kentucky Wildcats,Missouri Tigers,Jack,Racz,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401905620,2027-01-09T21:00:00+00:00,Sam Houston Bearkats,Western Kentucky Hilltoppers,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401911850,2027-01-09T21:00:00+00:00,Western Carolina Catamounts,East Tennessee State Buccaneers,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401918117,2027-01-09T21:00:00+00:00,Virginia Cavaliers,California Golden Bears,Justin,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401921909,2027-01-09T21:00:00+00:00,Ohio State Buckeyes,Illinois Fighting Illini,,Aaron,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401911358,2027-01-09T21:30:00+00:00,Wyoming Cowboys,Grand Canyon Lopes,,Racz,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401920826,2027-01-09T21:30:00+00:00,McNeese Cowboys,SE Louisiana Lions,Aaron,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401911849,2027-01-09T22:00:00+00:00,The Citadel Bulldogs,Samford Bulldogs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401920597,2027-01-09T22:00:00+00:00,Marquette Golden Eagles,Villanova Wildcats,Matt,Joe,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401918118,2027-01-09T22:30:00+00:00,Florida State Seminoles,Stanford Cardinal,Joe,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401902323,2027-01-09T23:00:00+00:00,Mississippi State Bulldogs,Oklahoma Sooners,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401921910,2027-01-09T23:00:00+00:00,Maryland Terrapins,Iowa Hawkeyes,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927230,2027-01-09T23:00:00+00:00,Dayton Flyers,Saint Louis Billikens,Max,Will,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401927760,2027-01-09T23:30:00+00:00,Colorado State Rams,Gonzaga Bulldogs,,Jack,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401924901,2027-01-09T23:45:00+00:00,UC Davis Aggies,New Mexico Lobos,,Joe,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401920595,2027-01-10T00:00:00+00:00,UConn Huskies,Seton Hall Pirates,Max,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401922787,2027-01-10T00:00:00+00:00,Cincinnati Bearcats,Utah Utes,Racz,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401918122,2027-01-10T01:00:00+00:00,Boston College Eagles,Virginia Tech Hokies,,BFO,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401921911,2027-01-10T01:00:00+00:00,Michigan State Spartans,UCLA Bruins,Matt,Justin,Y,Y,N/A,N/A,N/A,Upcoming,0,0
+401922538,2027-01-10T01:00:00+00:00,Evansville Purple Aces,Murray State Racers,,Matt,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401902321,2027-01-10T01:30:00+00:00,Tennessee Volunteers,LSU Tigers,Carson,,Y,N,N/A,N/A,N/A,Upcoming,0,0
+401917404,2027-01-10T02:00:00+00:00,Long Beach State Beach,UC Santa Barbara Gauchos,,Max,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401917406,2027-01-10T02:00:00+00:00,Sacramento State Hornets,UC San Diego Tritons,,Justin,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401917405,2027-01-10T03:00:00+00:00,Utah Valley Wolverines,UC Irvine Anteaters,,Trevor,N,Y,N/A,N/A,N/A,Upcoming,0,0
+401927761,2027-01-10T03:30:00+00:00,Fresno State Bulldogs,San Diego State Aztecs,,Carson,N,Y,N/A,N/A,N/A,Upcoming,0,0
